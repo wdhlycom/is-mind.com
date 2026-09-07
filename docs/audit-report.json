@@ -1,13 +1,30 @@
 {
-  "total": 43,
+  "total": 47,
   "authors": {
-    "Sage Mercer": 16,
+    "Sage Mercer": 20,
     "Wren Hollow": 4,
     "Luna Vale": 9,
     "Iris Calder": 5,
     "Seraphina Cole": 9
   },
-  "tag_out": [],
+  "tag_out": [
+    [
+      "Psych/The Unautomatable Self/ai-tarot-vs-human-readers/index.md",
+      "ai"
+    ],
+    [
+      "Psych/The Unautomatable Self/algorithm-knows-your-pattern/index.md",
+      "self-awareness"
+    ],
+    [
+      "Psych/The Unautomatable Self/dark-traits-at-scale/index.md",
+      "dark triad"
+    ],
+    [
+      "Psych/The Unautomatable Self/people-choose-human-empathy/index.md",
+      "empathy"
+    ]
+  ],
   "tag_count": {
     "astrology basics": 1,
     "dream interpretation": 1,
@@ -24,6 +41,10 @@
     "narcissism": 1,
     "carl jung": 2,
     "shadow work": 3,
+    "ai": 1,
+    "self-awareness": 1,
+    "dark triad": 1,
+    "empathy": 1,
     "tarot deck reviews": 1,
     "psychic site reviews": 4,
     "tarot spreads": 1,
@@ -41,12 +62,9 @@
   "no_author": [],
   "banned": [],
   "no_image": [
-    "astrology/astrology-101-sun-moon-rising/index.md",
-    "energy/energy-body-101/index.md",
     "Psych/Relationship/attachment-styles/index.md",
     "reviews/kasamba/index.md",
-    "reviews/oranum/index.md",
-    "tarot/fools-journey-complete-guide/index.md"
+    "reviews/oranum/index.md"
   ],
   "pillars": {
     "tarot/tarot-for-beginners": "OK",
@@ -74,7 +92,7 @@
       "has_faq": false,
       "has_tldr": true,
       "has_tldr_heading": true,
-      "has_image": false,
+      "has_image": true,
       "banned": [
         "crucial"
       ],
@@ -209,7 +227,7 @@
       "has_faq": false,
       "has_tldr": true,
       "has_tldr_heading": true,
-      "has_image": false,
+      "has_image": true,
       "banned": [
         "landscape"
       ],
@@ -301,7 +319,7 @@
       "tags": [
         "book insights"
       ],
-      "words": 1550,
+      "words": 1755,
       "links": 5,
       "has_faq": false,
       "has_tldr": true,
@@ -377,7 +395,7 @@
       "tags": [
         "gaslighting"
       ],
-      "words": 1692,
+      "words": 1918,
       "links": 4,
       "has_faq": false,
       "has_tldr": true,
@@ -396,7 +414,7 @@
       "tags": [
         "narcissism"
       ],
-      "words": 1893,
+      "words": 2156,
       "links": 6,
       "has_faq": true,
       "has_tldr": true,
@@ -434,8 +452,8 @@
       "tags": [
         "carl jung"
       ],
-      "words": 1954,
-      "links": 14,
+      "words": 2182,
+      "links": 16,
       "has_faq": true,
       "has_tldr": true,
       "has_tldr_heading": true,
@@ -502,6 +520,82 @@
       "banned": [],
       "path": "Psych/Shadow Work/shadow-work-guide/index.md",
       "slug": "/psych/shadow-work/shadow-work-guide/"
+    },
+    {
+      "title": "AI Tarot vs Human Readers: What the Research Actually Shows",
+      "author": "Sage Mercer",
+      "date": "2026-09-05",
+      "directory": "the-unautomatable-self",
+      "summary": "Can an algorithm pull cards as well as a person can? The closest research we have doesn't study tarot directly, but it answers the question underneath it: when a machine and a human both offer understanding, which one do people actually reach for — and why.",
+      "tags": [
+        "ai"
+      ],
+      "words": 1460,
+      "links": 6,
+      "has_faq": true,
+      "has_tldr": true,
+      "has_tldr_heading": true,
+      "has_image": true,
+      "banned": [],
+      "path": "Psych/The Unautomatable Self/ai-tarot-vs-human-readers/index.md",
+      "slug": "/psych/the-unautomatable-self/ai-tarot-vs-human-readers/"
+    },
+    {
+      "title": "What an Algorithm Knows About You (And What It Never Will)",
+      "author": "Sage Mercer",
+      "date": "2026-09-05",
+      "directory": "the-unautomatable-self",
+      "summary": "A recommendation engine knows your patterns better than most people you love. It also knows nothing about your meaning. The difference between pattern and meaning is the difference between being predicted and being known — and it's the most useful distinction in the age of AI.",
+      "tags": [
+        "self-awareness"
+      ],
+      "words": 1328,
+      "links": 6,
+      "has_faq": true,
+      "has_tldr": true,
+      "has_tldr_heading": true,
+      "has_image": true,
+      "banned": [],
+      "path": "Psych/The Unautomatable Self/algorithm-knows-your-pattern/index.md",
+      "slug": "/psych/the-unautomatable-self/algorithm-knows-your-pattern/"
+    },
+    {
+      "title": "Dark Traits at Scale: How AI Makes Manipulation Cheaper",
+      "author": "Sage Mercer",
+      "date": "2026-09-05",
+      "directory": "the-unautomatable-self",
+      "summary": "The dark triad — Machiavellianism, narcissism, psychopathy — used to require a face and a charm offensive. Now the same manipulation runs through feeds, chatbots, and generated flattery at a scale no human manipulator could reach. Understanding the mechanism is how you stop mistaking it for connection.",
+      "tags": [
+        "dark triad"
+      ],
+      "words": 1427,
+      "links": 7,
+      "has_faq": true,
+      "has_tldr": true,
+      "has_tldr_heading": true,
+      "has_image": true,
+      "banned": [],
+      "path": "Psych/The Unautomatable Self/dark-traits-at-scale/index.md",
+      "slug": "/psych/the-unautomatable-self/dark-traits-at-scale/"
+    },
+    {
+      "title": "People Choose Human Empathy Even When AI Ranks Higher",
+      "author": "Sage Mercer",
+      "date": "2026-09-05",
+      "directory": "the-unautomatable-self",
+      "summary": "A 2026 study found something odd: people rate AI empathy as higher quality, then still ask for a human when they're hurting. The reason isn't about accuracy. It's about what we're actually looking for when we reach out.",
+      "tags": [
+        "empathy"
+      ],
+      "words": 1251,
+      "links": 5,
+      "has_faq": true,
+      "has_tldr": true,
+      "has_tldr_heading": true,
+      "has_image": true,
+      "banned": [],
+      "path": "Psych/The Unautomatable Self/people-choose-human-empathy/index.md",
+      "slug": "/psych/the-unautomatable-self/people-choose-human-empathy/"
     },
     {
       "title": "Best Tarot Decks for Beginners: 2026 Review",
@@ -664,7 +758,7 @@
       "tags": [
         "intuition"
       ],
-      "words": 2910,
+      "words": 3060,
       "links": 4,
       "has_faq": false,
       "has_tldr": true,
@@ -747,7 +841,7 @@
       "has_faq": false,
       "has_tldr": false,
       "has_tldr_heading": false,
-      "has_image": false,
+      "has_image": true,
       "banned": [],
       "path": "tarot/fools-journey-complete-guide/index.md",
       "slug": "/tarot/fools-journey-complete-guide/"
@@ -799,7 +893,7 @@
       "tags": [
         "intuition"
       ],
-      "words": 1258,
+      "words": 1510,
       "links": 3,
       "has_faq": false,
       "has_tldr": true,
