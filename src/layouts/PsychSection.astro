@@ -120,6 +120,9 @@ const { title, summary, isParent, theme = '', subs = [], items = [] } = Astro.pr
     .theme-books .orb-left { background: #059669; }
     .theme-books .orb-right { background: #1e40af; }
     .theme-books .orb-center { background: #0f766e; }
+    .theme-awareness .orb-left { background: #0ea5e9; }
+    .theme-awareness .orb-right { background: #8b5cf6; }
+    .theme-awareness .orb-center { background: #6366f1; }
 
     /* ===== Three-column grid ===== */
     .psych-columns { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
@@ -223,6 +226,9 @@ const { title, summary, isParent, theme = '', subs = [], items = [] } = Astro.pr
     html:not(.dark) .theme-books .orb-left { background: #6ee7b7; }
     html:not(.dark) .theme-books .orb-right { background: #a5b4fc; }
     html:not(.dark) .theme-books .orb-center { background: #99f6e4; }
+    html:not(.dark) .theme-awareness .orb-left { background: #7dd3fc; }
+    html:not(.dark) .theme-awareness .orb-right { background: #c4b5fd; }
+    html:not(.dark) .theme-awareness .orb-center { background: #a5b4fc; }
     html:not(.dark) .psych-card { background: rgba(255, 255, 255, 0.62) !important; border-color: rgba(168, 85, 247, 0.25) !important; }
     html:not(.dark) .psych-article-card { background: rgba(255, 255, 255, 0.62) !important; border-color: rgba(168, 85, 247, 0.25) !important; }
     html:not(.dark) .psych-article { background: rgba(168, 85, 247, 0.06); border-color: rgba(168, 85, 247, 0.12); }
@@ -303,6 +309,16 @@ const { title, summary, isParent, theme = '', subs = [], items = [] } = Astro.pr
                   <svg class="mystic-icon-svg" viewBox="0 0 24 24">
                     <circle cx="12" cy="12" r="5" stroke-dasharray="2 2" />
                     <path class="anim-eclipse" d="M12 2a10 10 0 1 0 10 10 10.3 10.3 0 0 1-10-10z" fill="rgba(168, 85, 247, 0.1)" stroke-width="2" />
+                  </svg>
+                )}
+                {sub.icon === 'circuit' && (
+                  <svg class="mystic-icon-svg" viewBox="0 0 24 24">
+                    <circle cx="7" cy="7" r="1.6" />
+                    <circle cx="17" cy="7" r="1.6" />
+                    <circle cx="7" cy="17" r="1.6" />
+                    <circle cx="17" cy="17" r="1.6" />
+                    <circle cx="12" cy="12" r="1.2" fill="rgba(168, 85, 247, 0.3)" />
+                    <path d="M7 8.6V11h10V8.6M7 15.4V13h10v2.4M8.6 7H11v3H8.6zM15.4 7H13v3h2.4zM8.6 17H11v-3H8.6zM15.4 17H13v-3h2.4z" />
                   </svg>
                 )}
               </div>

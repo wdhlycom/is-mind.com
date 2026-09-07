@@ -271,6 +271,35 @@ Right now, without overthinking:
 
 ---
 
+## 📡 Why Your Gut Still Matters When Algorithms Predict Everything
+
+An algorithm can guess what you'll buy tomorrow.
+It can serve you the song you didn't know you wanted,
+the face you lingered on half a second longer.
+
+What it can't do is sit with you in the quiet
+and notice that your shoulders just released.
+
+The machine reads your history.
+Your body reads the room —
+the one nobody typed anything into.
+
+It doesn't predict. It *senses.*
+A stomach drop before the phone rings.
+A throat that closes around a half-truth.
+A warmth when someone tells you the truth,
+before you've even decided to believe them.
+
+The algorithm is always a little late,
+working from what already happened.
+The body is early — sometimes by six seconds,
+sometimes by a whole season.
+
+So keep the phone. Keep the spreadsheets.
+Just remember which one of you has a pulse.
+
+---
+
 ## 🧭 Where This Leaves Us
 
 So we've got twelve signals, each with its own signature:

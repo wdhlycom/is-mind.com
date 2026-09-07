@@ -102,6 +102,16 @@ The tarot works the same way: the cards don't predict, they surface the pattern 
 
 ---
 
+## ⚙️ AI Has Data. It Doesn't Have a Gut.
+
+There's a useful comparison hiding in all of this, and it matters more every year. An algorithm can read your ten thousand past clicks and predict your next one with unnerving accuracy. It holds more of your behavioral history than you can consciously recall. What it does not have is a palm that sweats before the bad deck is rigged, or a heart that registers an image six seconds early.
+
+That distinction is the whole story in miniature. Both intuition and machine learning are pattern-matching. The difference is *where the pattern comes from*. An algorithm's patterns are built from your recorded past — the things you clicked, bought, searched, and stopped to look at. Your intuition is built from a life the algorithm has never seen: the way a room shifted when someone walked in, the tone behind a sentence, the tightness in your chest that preceded a decision you later wished you'd made differently.
+
+This is why the Iowa Gambling Task and its descendants matter beyond the lab. They show that the body assembles conclusions from signals the conscious mind can't even name — and that an algorithm, for all its data, is still only ever working with the signals that can be recorded. Some of what you know lives below the level of what can be typed into a box. That residue is not a bug in your thinking. It's the part of the system no dataset can reach.
+
+---
+
 ## 🔮 When You Want to Test This For Yourself
 
 Reading about intuition is one thing. Experiencing it in a context where someone else can reflect your patterns back to you is another entirely.

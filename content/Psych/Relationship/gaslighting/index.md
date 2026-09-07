@@ -118,6 +118,16 @@ There's also a quieter cognitive layer. In *Thinking, Fast and Slow*, Daniel Kah
 
 The deepest damage gaslighting inflicts isn't making you believe the lies. **It's making you stop believing yourself.** Recovery isn't about proving the manipulator wrong. It's about rebuilding your relationship with your own perception.
 
+## The machine version
+
+There's a new player in this game, and it's worth a minute, because it wears the same costume with none of the tells.
+
+An algorithm doesn't have to lie to rewrite your reality. It just curates it. It decides what you see, in what order, and what you never see at all. Feed enough of your attention into that loop and a strange thing happens: your "consensus" stops coming from the people around you and starts coming from a ranking system you never chose. What gets amplified feels like what everyone thinks. What gets buried starts to feel like it never happened.
+
+Sound familiar? **That's gaslighting's core mechanism — one perception overwritten by a narrative it never agreed to — running quietly at the scale of your whole information diet.** Nobody is gaslighting you personally. That's what makes it hard to notice. The denial isn't "you're remembering wrong." It's "this is what everyone's talking about," and the machinery decides who "everyone" is.
+
+The defense is the same as the human version: **rebuild an external reference point the loop can't edit.** Talk to a person who isn't behind a ranking. Write down what actually happened, where the algorithm can't touch it. The goal was never to win the argument with the machine. It's to keep your own version of events from being quietly replaced.
+
 ## One thing you can do tonight
 
 Pick one recent disagreement you keep replaying. Within ten minutes of it happening tonight — or, if it's already older, right now — write down **your version** in plain language, in a place they can't see. Not to win anything. Not to send to anyone. Just to give your account a place to land that isn't being edited by them.

@@ -91,6 +91,18 @@ There's also a distinction worth knowing: **grandiose vs. covert narcissism.** G
 
 ---
 
+## Digital manipulation: the same game, new costume
+
+There's a version of this dynamic that didn't exist a generation ago, and it's worth naming because it's easier to miss. The tools changed. The pattern didn't.
+
+**An algorithm learns your insecurities faster than a partner can.** It watches what you linger on, what you stop scrolling to read, what you buy at 2 a.m. Then it feeds you exactly the validation-and-comparison cycle that keeps a fragile self seeking. It's not malevolent. It doesn't need to be. Attention is the fuel, and the machine is just better at pumping it than any human ever was.
+
+**AI-generated sweetness is cheap now.** The kind of charm that used to take a person — the mirroring, the "I understand you like no one else," the perfectly tuned flattery — can be produced at scale, instantly, with no one on the other end getting tired. Which makes the real tell even more important: *is there someone here who can actually be hurt, or just a mirror that reflects what I paid it to reflect?*
+
+The giveaway hasn't changed. A narcissistic pattern — human or algorithmic — does the same two things: it **needs your attention continuously**, and it **can't tolerate you having an interior it doesn't control**. Whether that shows up as a partner who one-ups your good news, or a feed that's learned to always keep you slightly hungry, the signature is identical. If something in your life only ever makes you feel good when you're giving it your attention, ask whose fuel you're running on.
+
+---
+
 ## What if you're not sure whether it's them or you?
 
 This is the question that keeps people stuck. A useful test:

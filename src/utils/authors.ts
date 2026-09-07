@@ -79,15 +79,15 @@ export const AUTHORS: Record<string, Author> = {
     xHandle: '@ismindSeraphinaCole',
     url: '/about/editorial-team/',
   },
-  'Holive Hu': {
-    name: 'Holive Hu',
+  'Master': {
+    name: 'Master',
     persona: 'Founder & Editor',
     column: 'Editorial direction',
-    bio: "Holive founded is-mind.com to explore where modern psychology and ancient symbolic systems meet. Every article here is researched with AI assistance, then reviewed and edited by him before publication. He is not a licensed therapist, and nothing on this site is medical or clinical advice.",
-    avatar: '/avatars/Holive%20Hu.jpg',
+    bio: "Master founded is-mind.com to explore where modern psychology and ancient symbolic systems meet. Every article here is researched with AI assistance, then reviewed and edited by him before publication. He is not a licensed therapist, and nothing on this site is medical or clinical advice.",
+    avatar: '/avatars/Master.jpg',
     x: '',
     xHandle: '',
-    url: '/about/holive-hu/',
+    url: '/about/master/',
   },
 };
 

@@ -21,7 +21,7 @@ is-mind.com exists to help people make sense of their inner life — using tarot
 
 ## How content is produced
 
-Articles are drafted with AI assistance and then **reviewed, fact-checked, and edited by a human editor (Holive Hu)** before publication. AI is a drafting tool; editorial judgment and accountability are human.
+Articles are drafted with AI assistance and then **reviewed, fact-checked, and edited by a human editor (Master)** before publication. AI is a drafting tool; editorial judgment and accountability are human.
 
 ## Affiliate relationships
 

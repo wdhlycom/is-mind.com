@@ -51,4 +51,4 @@ Welcome back.
 
 is-mind.com is written and reviewed by a small team of five writers, each with a distinct voice — from the cards to the shadow to the stars. Every article is researched with AI assistance, then read, fact-checked, and edited by a human before it goes live. [Meet the editorial team →](/about/editorial-team/)
 
-*Written by **Holive Hu** — founder & editor. [Read his full bio →](/about/holive-hu/)*
+*Written by **Master** — founder & editor. [Read his full bio →](/about/master/)*

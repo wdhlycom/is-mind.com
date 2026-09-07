@@ -95,6 +95,16 @@ Gary Klein developed this as the **pre-mortem**, and Kahneman championed it in t
 
 Two minutes. It won't make you rational. It'll make you one beat slower, which is usually the same thing.
 
+## System 1 in the age of the feed
+
+Kahneman wrote this book in 2011, before your phone was a slot machine. Which is why this part is worth adding yourself, because the book only half predicted it.
+
+**The feed is System 1's dream environment.** It's fast, it's visual, it never asks you to compute anything, and it delivers the next stimulus the instant the last one lands. Everything in it is engineered for the autopilot — the autoplay, the infinite scroll, the notification shaped to hijack attention before System 2 can even consider clocking in.
+
+Here's the uncomfortable part. The algorithm doesn't just *exploit* your biases. It **learns them and feeds them back to you.** Every hesitation, every linger, every "one more video" is a data point. Over time the feed stops showing you reality and starts showing you the version of reality your System 1 already finds easiest to believe. Anchoring, availability, WYSIATI — all of it gets automated.
+
+That's the difference between the book's world and yours. Kahneman's biases fired when you weren't paying attention. Now there's a machine whose entire job is to make sure you never start. **The pause is still the defense.** It just has a much better-funded opponent now.
+
 ## FAQ
 
 **Is System 1 always wrong?**

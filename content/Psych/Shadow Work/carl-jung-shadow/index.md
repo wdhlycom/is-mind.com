@@ -56,6 +56,16 @@ The shadow won't announce itself. But it leaves a trail.
 
 **Pay attention to the jokes that land.** The thing someone laughs at, the cartoon they share, the sitcom character they quote — these are often small windows into traits the conscious self is happy to enjoy from a safe distance. Noticing them is data.
 
+### The shadow at scale
+
+Jung's shadow is a private, internal matter. But it has a public face, and psychology has a name for it: the **dark triad** — Machiavellianism, narcissism, and psychopathy. The overlap isn't a coincidence. All three are what happen when disowned shadow material hardens into a way of operating on other people.
+
+Machiavellianism is the shadow's capacity for **instrumental manipulation** — treating people as tools, computing relationships by what they can be made to yield. Narcissism is the shadow's need for **external validation** — a self too fragile to hold together without a constant feed of admiration. Psychopathy is the shadow's **absence of remorse** — the part that can hurt someone and register no debt for it.
+
+Jung would have called these unexamined shadow, lived out loud instead of looked at. What's new is the *scale*. The same manipulation that once required a face-to-face charm offensive can now be automated, laundered through a feed, and aimed at thousands of people at once. That's not a new kind of evil. It's the old shadow wearing new machinery.
+
+The recognition signals are the same ones you'd use on your own shadow — follow the overreaction, notice who you judge, watch what returns. The [narcissist signs](/psych/relationship/narcissist-signs/) piece maps the personal version in detail, and [gaslighting](/psych/relationship/gaslighting/) covers the tactic that most reliably makes you doubt the recognition itself.
+
 ## What do you do once you recognize the shadow?
 
 Nothing dramatic. You don't need to integrate, heal, or transform anything. **The single most powerful thing you can do with shadow material is acknowledge that it's yours.**

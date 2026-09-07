@@ -8,6 +8,8 @@ tags:
   - archetypes
 directory: "shadow-work"
 summary: "A beginner-friendly overview of the 12 Jungian archetypes that shape personality, motivation, and the stories we tell ourselves — from the Innocent to the Ruler. Includes a short note on the framework's history, what each archetype costs you, and what to do with the one that bothers you most."
+pin_a: "Every archetype has a dark side. It's usually the one you can't see in yourself."
+pin_b: "Two or three of these twelve patterns are running your life right now. Which ones?"
 ---
 
 ## TL;DR

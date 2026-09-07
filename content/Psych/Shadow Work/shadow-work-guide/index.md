@@ -9,6 +9,8 @@ directory: "shadow-work"
 summary: "A practical, no-nonsense introduction to shadow work — Carl Jung's method
   for facing the parts of yourself you've hidden, rejected, or denied. Includes
   10 guided self-reflection questions to start your own shadow work practice tonight."
+pin_a: "The shadow doesn't disappear when you ignore it. It leaks out."
+pin_b: "What have you been hiding from yourself — and what is it costing you?"
 ---
 
 ## TL;DR

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Mandala">
+  <defs>
+    <radialGradient id="mg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F3E5AB" stop-opacity="0.30"/>
+      <stop offset="42%" stop-color="#E8A4B0" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#C8B6FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="200" cy="200" r="160" fill="url(#mg)"/>
+  <g style="transform-origin:200px 200px;animation:mt 120s linear infinite">
+    <g fill="none" stroke="#E8A4B0" stroke-opacity="0.30" stroke-width="1.7">
+      <ellipse cx="200" cy="74" rx="23" ry="68"/>
+      <ellipse cx="200" cy="74" rx="23" ry="68" transform="rotate(30 200 200)"/>
+      <ellipse cx="200" cy="74" rx="23" ry="68" transform="rotate(60 200 200)"/>
+      <ellipse cx="200" cy="74" rx="23" ry="68" transform="rotate(90 200 200)"/>
+      <ellipse cx="200" cy="74" rx="23" ry="68" transform="rotate(120 200 200)"/>
+      <ellipse cx="200" cy="74" rx="23" ry="68" transform="rotate(150 200 200)"/>
+      <ellipse cx="200" cy="74" rx="23" ry="68" transform="rotate(180 200 200)"/>
+      <ellipse cx="200" cy="74" rx="23" ry="68" transform="rotate(210 200 200)"/>
+      <ellipse cx="200" cy="74" rx="23" ry="68" transform="rotate(240 200 200)"/>
+      <ellipse cx="200" cy="74" rx="23" ry="68" transform="rotate(270 200 200)"/>
+      <ellipse cx="200" cy="74" rx="23" ry="68" transform="rotate(300 200 200)"/>
+      <ellipse cx="200" cy="74" rx="23" ry="68" transform="rotate(330 200 200)"/>
+    </g>
+  </g>
+  <g style="transform-origin:200px 200px;animation:mt 80s linear infinite reverse">
+    <g fill="#F6E8B2" fill-opacity="0.72">
+      <circle cx="200" cy="46" r="3"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(15 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(30 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(45 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(60 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(75 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(90 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(105 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(120 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(135 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(150 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(165 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(180 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(195 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(210 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(225 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(240 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(255 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(270 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(285 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(300 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(315 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(330 200 200)"/>
+      <circle cx="200" cy="46" r="3" transform="rotate(345 200 200)"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#C8B6FF" stroke-opacity="0.24" stroke-width="1.4">
+    <circle cx="200" cy="200" r="132"/>
+    <circle cx="200" cy="200" r="88"/>
+    <circle cx="200" cy="200" r="42"/>
+  </g>
+  <style>@keyframes mt{from{transform:rotate(0)}to{transform:rotate(360deg)}}</style>
+</svg>
