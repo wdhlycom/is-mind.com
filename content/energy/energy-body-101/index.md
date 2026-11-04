@@ -34,8 +34,7 @@ The subtle energy system isn't a New Age invention. It's one of the oldest maps 
 ![A woman at her office desk with her hand on her chest as thin strands of energy drift away toward an empty chair](energy-body-101-01.png)
 
 
-### 🫀 Your Body Has a Second Anatomy
-
+### Your Body Has a Second Anatomy
 Western medicine maps the physical body: organs, bones, blood, nerves. The subtle energy traditions map a second anatomy layered over the first — **a field of life force** that flows through and around you.
 
 - **The aura** — the field of energy extending beyond your physical body.
@@ -48,8 +47,7 @@ You can understand the system literally or metaphorically — the framework work
 
 ---
 
-### 🌈 The Aura: Your Energy Field
-
+### The Aura: Your Energy Field
 The aura is the layer of energy that surrounds your body — like a subtle atmosphere you carry into every room. You've experienced it constantly without naming it:
 
 - The person whose presence feels warm and steady.
@@ -65,8 +63,7 @@ The aura is the layer of energy that surrounds your body — like a subtle atmos
 
 ---
 
-### 🌈 The Seven Chakras: Your Energy Anatomy in One Table
-
+### The Seven Chakras: Your Energy Anatomy in One Table
 The chakras are seven energy centers stacked along the spine, each governing a dimension of physical, emotional, and spiritual life. Think of them as **dials** — when a dial is spinning freely, that dimension flows; when it's stuck, that dimension shows symptoms.
 
 | Chakra | Location | Governs | When blocked, you feel |
@@ -88,8 +85,7 @@ The chakras are seven energy centers stacked along the spine, each governing a d
 
 ---
 
-### ⚡ How Energy Gets Blocked — and How It Flows
-
+### How Energy Gets Blocked — and How It Flows
 Energy isn't mysterious in how it behaves. It follows patterns you already know:
 
 **What blocks energy:**
@@ -108,8 +104,7 @@ Energy isn't mysterious in how it behaves. It follows patterns you already know:
 
 ---
 
-### 🌿 Four Simple Practices to Keep the Energy Moving
-
+### Four Simple Practices to Keep the Energy Moving
 You don't need an altar, a teacher, or an hour a day. Four practices, five minutes each:
 
 **1. Grounding (root chakra).** Stand barefoot on grass or earth. Feel the ground. Imagine roots extending from your feet into the soil. Five minutes of this resets the nervous system faster than almost anything else. No grass? Sit with both feet flat, hands on thighs, and breathe into the base of your spine.
@@ -122,8 +117,7 @@ You don't need an altar, a teacher, or an hour a day. Four practices, five minut
 
 ---
 
-#### 🧪 Quick Self-Check
-
+#### Quick Self-Check
 * After which conversation do you feel most drained — and who's in it?
 * Where in your body do you hold tension when you're stressed? That's your blocked chakra's address.
 * When was the last time you were truly grounded — barefoot, present, slow? 
@@ -131,8 +125,7 @@ You don't need an altar, a teacher, or an hour a day. Four practices, five minut
 
 ---
 
-## 🛒 Tools for Your Energy Practice
-
+## Tools for Your Energy Practice
 **A grounding routine, not a gadget.** Bare feet, earth, and five minutes are the highest-quality tool you'll ever own. Everything else is optional.
 
 **A crystal set.** Seven tumbled stones — one per chakra — run about $15–$25 on Amazon or Etsy. Place them on the corresponding centers during meditation, or carry the one that matches your most blocked dial.

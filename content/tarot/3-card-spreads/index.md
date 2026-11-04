@@ -58,8 +58,7 @@ That's all it takes.
 
 ---
 
-### 🃏 Why Three Cards?
-
+### Why Three Cards?
 Most people think tarot requires the Celtic Cross with its ten positions, or something that looks like it belongs in a velvet-curtained room. But the three-card spread is where tarot comes alive without being overwhelming.
 
 **Three is the smallest number that creates a narrative.** [One card](/tarot/tarot-for-beginners/) is a snapshot. Two cards create tension. Three cards create *movement* — a beginning, a middle, and something unfolding. And humans are wired for narrative. We don't remember data points. We remember stories.
@@ -70,8 +69,7 @@ You don't need to know what "quintessence" means. You don't need to have memoriz
 
 ![](day10-3-card-spreads-02.png)
 
-### 🕰️ The Classic: Past — Present — Future
-
+### The Classic: Past — Present — Future
 **The layout:** Three cards in a row, left to right.
 
 **Card 1 — Past (left):** Not your entire life history. The recent past — the energy, event, or influence that set the current situation in motion. Sometimes it reveals something you've already processed. Sometimes it uncovers a thread you didn't realize was still pulling.
@@ -82,8 +80,7 @@ You don't need to know what "quintessence" means. You don't need to have memoriz
 
 ---
 
-### 💔 A Real Example
-
+### A Real Example
 A friend asked: *"Where is this relationship headed?"*
 
 Her three cards:
@@ -95,14 +92,12 @@ Her three cards:
 
 ---
 
-### 🔥 Four More Ways to Use Three Cards
-
+### Four More Ways to Use Three Cards
 Once you're comfortable with Past-Present-Future, the real fun begins. The three-card spread is a framework, not a formula.
 
 ---
 
-### ⚡ Situation — Action — Outcome
-
+### Situation — Action — Outcome
 When you're staring at a decision and want clarity, not more thinking.
 
 * **Situation:** What's actually happening — not your story about it, but the thing itself
@@ -111,8 +106,7 @@ When you're staring at a decision and want clarity, not more thinking.
 
 ![](day10-3-card-spreads-03.png)
 
-### 🧘 Mind — Body — Spirit
-
+### Mind — Body — Spirit
 A wellness check for your whole self. Pull this when you feel *off* but can't pinpoint why.
 
 * **Mind:** Your mental state and recurring thoughts
@@ -121,8 +115,7 @@ A wellness check for your whole self. Pull this when you feel *off* but can't pi
 
 ---
 
-### 💪 Strengths — Weaknesses — Advice
-
+### Strengths — Weaknesses — Advice
 For honest self-reflection without self-judgment. This spread assumes you're not broken — just navigating.
 
 * **Strengths:** What you already have going for you
@@ -131,8 +124,7 @@ For honest self-reflection without self-judgment. This spread assumes you're not
 
 ---
 
-### 👥 Me — You — Us
-
+### Me — You — Us
 Built for relationships of any kind — romantic, friendship, family, professional.
 
 * **Me:** The energy you're bringing
@@ -141,8 +133,7 @@ Built for relationships of any kind — romantic, friendship, family, profession
 
 ---
 
-### 👁️ The Technique That Makes Any Reading Deeper
-
+### The Technique That Makes Any Reading Deeper
 The most common beginner mistake is treating each card like a separate sentence. But three cards together form a story arc.
 
 **Read the flow, not the cards.** Look for movement: does the energy escalate? Reverse? Resolve? An Ace of Wands → Ten of Swords → The Sun isn't three random ideas. It's a journey: a spark of inspiration, a brutal collapse, a radiant new beginning. The middle card is the crisis point that makes the final card meaningful.
@@ -153,8 +144,7 @@ Before you look up any meanings, spend thirty seconds just looking at all three 
 
 ---
 
-#### 🧪 Quick Self-Check
-
+#### Quick Self-Check
 If you have a deck nearby — or even if you don't — ask yourself:
 
 * What's one question I've been circling that I can't seem to answer on my own?
@@ -165,8 +155,7 @@ If you have a deck nearby — or even if you don't — ask yourself:
 
 ---
 
-## 🔮 When You Want Someone Else to Read the Spread
-
+## When You Want Someone Else to Read the Spread
 Pulling your own cards is one skill. Having someone pull for you — someone who can see the patterns you're too close to recognize — is a different experience entirely.
 
 A skilled tarot reader can sit with your question, pull three cards, and reflect back connections you've been walking past for weeks. <a href="https://wmorajmp.com/?pageName=home&siteId=oranum&subSiteId=tarot&prm[psid]=HuMaster&prm[pstool]=606_1&prm[topic]=Live&prm[psprogram]=revs&prm[campaign_id]=&subAffId=" target="_blank" rel="sponsored nofollow noopener">Oranum</a> screens every reader through a **live demonstration reading** before they accept clients. Their refund policy: if it doesn't land, ask for your money back within twenty-four hours. First session costs less than lunch. No subscription.

@@ -58,8 +58,7 @@ It needs understanding.
 
 ---
 
-### ❌ Why Most Questions Don't Work
-
+### Why Most Questions Don't Work
 [Tarot](/tarot/tarot-for-beginners/) is not a search engine. It's not designed to answer "should I" questions, "will they" questions, or "what will happen" questions. Those are passive questions — they cast you as the recipient of fate rather than the agent of your own life.
 
 Here are the five most common question formats — and why they produce confusing readings:
@@ -72,8 +71,7 @@ Here are the five most common question formats — and why they produce confusin
 
 ![](day14-better-tarot-questions-01.png)
 
-### ✅ How to Frame a Question the Cards Can Actually Work With
-
+### How to Frame a Question the Cards Can Actually Work With
 **The core answer:** A good tarot question is specific, rooted in your own agency, and focused on understanding rather than prediction. It asks about *you* — your patterns, your choices, your blind spots — rather than about what others will do or what will happen.
 
 The pivot is simple:
@@ -90,8 +88,7 @@ Notice the shift. Every one of those reframed questions puts you back in the dri
 
 ---
 
-### 🗝️ The Seven-Word Question
-
+### The Seven-Word Question
 **The core answer:** If you only remember one thing from this article, remember this question: *"What do I need to know right now?"*
 
 Seven words. No specifics. No agenda. Just an open door.
@@ -106,8 +103,7 @@ Nine times out of ten, the answer to this question is more useful than the answe
 
 ![](day14-better-tarot-questions-02.png)
 
-### 🧭 Three Questions Worth Asking in Any Situation
-
+### Three Questions Worth Asking in Any Situation
 If you're stuck and the seven-word question feels too open, here are three that work in almost any context:
 
 1. **"What am I not seeing about this situation?"** This question targets your blind spot — the thing you're too close to notice. It almost always produces a card that makes you uncomfortable. That's how you know it's working.
@@ -116,8 +112,7 @@ If you're stuck and the seven-word question feels too open, here are three that 
 
 ---
 
-#### 🧪 Quick Self-Check
-
+#### Quick Self-Check
 Before your next reading, look at the question you're about to ask:
 
 * Is it about me — or about what someone else will do?
@@ -129,8 +124,7 @@ Before your next reading, look at the question you're about to ask:
 
 ![](day14-better-tarot-questions-03.png)
 
-## 🔮 When You Want Someone to Ask the Questions For You
-
+## When You Want Someone to Ask the Questions For You
 Sometimes the hardest part isn't interpreting the cards — it's knowing what to ask. You sense something is off but can't name it. You've got a tangle of feelings and none of them resolve into a clean question.
 
 A skilled reader can help you find the question — and then answer it. <a href="https://wmorajmp.com/?pageName=home&siteId=oranum&subSiteId=tarot&prm[psid]=HuMaster&prm[pstool]=606_1&prm[topic]=Live&prm[psprogram]=revs&prm[campaign_id]=&subAffId=" target="_blank" rel="sponsored nofollow noopener">Oranum</a> screens every reader through a **live demonstration reading** before they accept clients. Their refund policy: twenty-four hours, no questions. First session costs less than lunch. No subscription.

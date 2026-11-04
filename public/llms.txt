@@ -1,0 +1,34 @@
+# is-mind.com
+
+> is-mind.com is a quiet room for the soul in a loud world — a community of like-minded friends exploring where modern psychology meets ancient spiritual and symbolic systems (tarot, astrology, energy & chakras, dream work, and shadow work). Every article is researched with AI assistance, then fact-checked and edited by a human before publication.
+
+## Main sections
+
+- [Home](https://is-mind.com/): Overview of the site and its four core paths.
+- [Tarot & Oracle](https://is-mind.com/tarot/): Card meanings, spreads, and tarot for self-reflection — not fortune-telling.
+- [Mind & Psych](https://is-mind.com/psych/): Jung, Adler, Kahneman, attachment theory, shadow work, and book breakdowns.
+- [Energy & Chakras](https://is-mind.com/energy/): Understanding your internal state through the language of energy.
+- [Astrology & Symbols](https://is-mind.com/astrology/): Zodiac, synchronicity, symbols, and dream meanings.
+- [Reviews & Tools](https://is-mind.com/reviews/): Honest reviews of tarot decks and spiritual platforms, with affiliate disclosure.
+
+## Core guides
+
+- [Tarot for Beginners](https://is-mind.com/tarot/tarot-for-beginners/)
+- [The Science of Intuition](https://is-mind.com/tarot/science-of-intuition/)
+- [7 Signs Your Intuition Is Speaking](https://is-mind.com/tarot/7-signs-intuition/)
+- [Astrology 101: Sun, Moon & Rising](https://is-mind.com/astrology/astrology-101-sun-moon-rising/)
+- [The Energy Body 101](https://is-mind.com/energy/energy-body-101/)
+- [Chakra Balancing for Beginners](https://is-mind.com/energy/chakra-balancing-beginners/)
+
+## About & trust
+
+- [About Us](https://is-mind.com/about/): Who we are and why we built this place.
+- [Editorial Team](https://is-mind.com/about/editorial-team/): The five writers behind the site.
+- [Editorial Policy](https://is-mind.com/about/editorial-policy/): How content is researched, reviewed, and corrected.
+- [Disclosure](https://is-mind.com/disclosure/): Affiliate-link and monetization transparency.
+- [Disclaimer](https://is-mind.com/disclaimer/): Nothing here is medical, psychological, or financial advice.
+
+## Notes
+
+- Content is for education and self-reflection only — not medical, psychological, or psychiatric advice.
+- The site is static (server-rendered HTML) and fully readable by AI crawlers.

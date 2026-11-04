@@ -3,9 +3,8 @@ title: "People Choose Human Empathy Even When AI Ranks Higher"
 author: "Sage Mercer"
 date: "2026-09-05"
 tags:
-  - empathy
   - ai
-  - connection
+  - intuition
 directory: "the-unautomatable-self"
 affiliateTopic: "healers"
 summary: "A 2026 study found something odd: people rate AI empathy as higher quality, then still ask for a human when they're hurting. The reason isn't about accuracy. It's about what we're actually looking for when we reach out."

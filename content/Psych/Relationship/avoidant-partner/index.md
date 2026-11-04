@@ -118,3 +118,15 @@ Because anxious and avoidant attachment systems are attracted to each other with
 ---
 
 *More in this cluster: [Attachment Styles](/psych/relationship/attachment-styles/) · [Anxious Attachment](/psych/relationship/anxious-attachment/) · [Attachment Theory in 5 Minutes](/psych/book-insights/attached/)*
+
+---
+
+## References
+
+1. Bowlby, J. (1969). *Attachment and Loss, Vol. 1: Attachment*. New York: Basic Books.
+
+2. Ainsworth, M. D. S., Blehar, M. C., Waters, E., & Wall, S. (1978). *Patterns of Attachment: A Psychological Study of the Strange Situation*. Hillsdale, NJ: Lawrence Erlbaum.
+
+3. Hazan, C., & Shaver, P. (1987). Romantic love conceptualized as an attachment process. *Journal of Personality and Social Psychology, 52*(3), 511–524. https://doi.org/10.1037/0022-3514.52.3.511
+
+4. Mikulincer, M., & Shaver, P. R. (2007). *Attachment in Adulthood: Structure, Dynamics, and Change*. New York: Guilford Press.

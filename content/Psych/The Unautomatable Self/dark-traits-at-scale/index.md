@@ -3,9 +3,8 @@ title: "Dark Traits at Scale: How AI Makes Manipulation Cheaper"
 author: "Sage Mercer"
 date: "2026-09-05"
 tags:
-  - dark triad
-  - manipulation
   - ai
+  - narcissism
 directory: "the-unautomatable-self"
 affiliateTopic: "love"
 summary: "The dark triad — Machiavellianism, narcissism, psychopathy — used to require a face and a charm offensive. Now the same manipulation runs through feeds, chatbots, and generated flattery at a scale no human manipulator could reach. Understanding the mechanism is how you stop mistaking it for connection."

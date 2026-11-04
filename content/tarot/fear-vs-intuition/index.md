@@ -32,8 +32,7 @@ She's not alone in that. I'd bet most people who say "my gut told me no" are act
 
 ---
 
-## 🧭 Fear vs. Intuition — The Short Version
-
+## Fear vs. Intuition — The Short Version
 Before we go deep, here's the cheat sheet:
 
 - Fear is loud, repetitive, and feeds on "what if"
@@ -44,8 +43,7 @@ Before we go deep, here's the cheat sheet:
 
 ---
 
-### 🧠 What Neuroscience Says About the Two Voices
-
+### What Neuroscience Says About the Two Voices
 Your brain has two major threat-detection systems, and they sound almost identical.
 
 The **amygdala** is your fear center. It fires fast — faster than your conscious mind can track — and its job is to keep you alive. It doesn't care whether the threat is a tiger or a tough conversation with your boss. It just sounds the alarm.
@@ -60,8 +58,7 @@ For the longer version of the science, our [science of intuition piece](/tarot/s
 
 ---
 
-### 🔥 Signal #1: Fear Is Loud. Intuition Is Quiet.
-
+### Signal #1: Fear Is Loud. Intuition Is Quiet.
 **The core answer:** Fear demands your attention immediately with urgency and volume. Intuition states its piece once and doesn't argue.
 
 Here's a practical test. Next time you feel a strong internal "no," ask yourself: *is this voice getting louder the more I think about it?* If yes, it's probably fear. Anxiety escalates with attention. Intuition doesn't. It stays the same volume, the same tone, whether you listen or not.
@@ -72,7 +69,7 @@ Of course, this isn't foolproof — everyone's nervous system works differently.
 
 ---
 
-### ⏳ Signal #2: Fear Lives in the Future. Intuition Lives in the Present.
+### Signal #2: Fear Lives in the Future. Intuition Lives in the Present.
 
 **The core answer:** Fear is always about what *might* happen. Intuition is about what *is* happening, right now.
 
@@ -88,8 +85,7 @@ A useful test: if the "no" comes with a vivid mental movie of how the bad thing 
 
 ---
 
-### 🪞 Signal #3: Fear Tightens. Intuition Stills.
-
+### Signal #3: Fear Tightens. Intuition Stills.
 **The core answer:** Fear creates physical tension — clenched jaw, tight chest, shallow breathing. Intuition creates stillness — a calm knowing, even when the message is uncomfortable.
 
 **The body doesn't lie, but it speaks two different languages.** The next time you're trying to distinguish fear from intuition, scan your body:
@@ -109,8 +105,7 @@ A note on this: a small percentage of people experience anxiety as a stilling ra
 
 ---
 
-#### 🧪 Quick Self-Check
-
+#### Quick Self-Check
 Take a decision you're wrestling with right now. Ask yourself:
 
 **If I removed all the "what ifs" — every projection into the future — what would be left?**
@@ -124,8 +119,7 @@ That last one matters. Intuition doesn't care about the audience. Fear does — 
 
 ---
 
-### 🌀 Signal #4: Fear Is Reactive. Intuition Is Neutral.
-
+### Signal #4: Fear Is Reactive. Intuition Is Neutral.
 **The core answer:** Fear carries emotional charge — guilt, shame, panic, dread. Intuition is emotionally neutral. It delivers information without drama.
 
 This is the hardest one to detect in real time, because fear and intuition both arrive as *feelings.* The distinction is in the texture of the feeling.
@@ -140,8 +134,7 @@ A note on the emotional-charge test: it's the easiest to fake on yourself, espec
 
 ---
 
-## 🧭 Putting It Together
-
+## Putting It Together
 So you've got a decision, and a feeling, and you're staring at both of them trying to figure out which one to trust. Here's what works for me:
 
 * Step back from the decision for twenty-four hours. Not forever — one day.
@@ -158,8 +151,7 @@ For people who work in symbols — tarot readers, astrologers, dream workers —
 
 ---
 
-## 🔮 When You've Done the Work and Still Feel Stuck
-
+## When You've Done the Work and Still Feel Stuck
 Sometimes you've run every checklist, scanned your body, journaled for a week — and the signal still isn't clear. That's not failure. It just means you're too close to read your own patterns. A friend with no skin in the game, a therapist, or a skilled reader can sometimes separate the noise from the signal in about twenty minutes — because they're not carrying your history.
 
 If you'd like a sounding board for a stuck decision, the <a href="https://wmorajmp.com/?pageName=intro&siteId=oranum&subSiteId=about&prm[psid]=HuMaster&prm[pstool]=606_1&prm[topic]=Live&prm[psprogram]=revs&prm[campaign_id]=&subAffId=" target="_blank" rel="sponsored nofollow noopener">Oranum discovery space</a> collects live advisors who work in self-reflection and decision-clarity. Use them as a mirror, not a verdict — and remember that a reader's input is data, not direction.
@@ -177,3 +169,13 @@ She learned the difference. It changed everything.
 ---
 
 *Next time: five physical signs your gut feeling is right — because your body keeps score in ways your mind hasn't caught up with yet.*
+
+---
+
+## References
+
+1. Damasio, A. R. (1994). *Descartes' Error: Emotion, Reason, and the Human Brain*. New York: G. P. Putnam's Sons.
+
+2. Frankl, V. E. (1946). *Man's Search for Meaning*. Boston: Beacon Press.
+
+3. Craig, A. D. (2002). How do you feel? Interoception: The sense of the physiological condition of the body. *Nature Reviews Neuroscience, 3*(8), 655–666. https://doi.org/10.1038/nrn894

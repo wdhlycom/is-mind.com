@@ -36,8 +36,7 @@ That's what this guide is: the map that makes astrology make sense.
 ![Two roommates, both Leos, one curled up with a book and one heading out the door, each under a different moon sign](astrology-101-sun-moon-rising-01.png)
 
 
-### 🌌 What Astrology Actually Is
-
+### What Astrology Actually Is
 Strip away the mystique and astrology is a **language of correspondences** — the ancient idea that the sky above reflects patterns of experience below. The Hermetic principle puts it simply: *as above, so below.*
 
 Modern astrology works like this: the moment you were born, the planets occupied particular positions in the sky, and the zodiac is the backdrop they move against. Your **birth chart** is a snapshot of that sky — a map of the heavens at the exact minute you took your first breath. Every symbol in it corresponds to a dimension of your psychology and experience.
@@ -57,7 +56,7 @@ The zodiac is the road, the planets are the travelers, and the houses are the ro
 
 ---
 
-### ♈ The Zodiac: Twelve Lenses on Experience
+### The Zodiac: Twelve Lenses on Experience
 
 The zodiac is the belt of sky the sun, moon, and planets travel through — divided into twelve equal signs, each carrying a distinct quality. The signs are the **how** of your experience: the flavor of your energy, the way you approach life.
 
@@ -91,7 +90,7 @@ Everyone has all twelve signs somewhere in their chart. Your sun sign is just th
 
 ---
 
-### ☀️ Your Sun Sign — The Core
+### Your Sun Sign — The Core
 
 The sun sign is the one you already know: the sign the sun occupied at your birth. It represents your **core identity** — your essential drive, your life force, what you're growing toward.
 
@@ -103,8 +102,7 @@ A Leo sun is learning radiance and self-expression. A Capricorn sun is learning 
 
 ---
 
-### 🌙 Your Moon Sign — The Inner Weather
-
+### Your Moon Sign — The Inner Weather
 The moon moves fast, changing signs every couple of days — so your moon sign is far more personal than your sun sign. It represents your **inner world**: your emotional needs, your instincts, your unconscious patterns, what you need to feel safe.
 
 The moon is how you react before you think. It's the emotion that floods in before the rational mind catches up. A moon in Cancer needs to feel sheltered and connected; a moon in Aries needs to feel free and immediate; a moon in Virgo needs to feel useful and in order.
@@ -116,8 +114,7 @@ Your moon sign answers: *What do I need to feel emotionally at home?* It's the k
 
 ---
 
-### 🕯️ Your Rising Sign — The Mask You Wear
-
+### Your Rising Sign — The Mask You Wear
 The rising sign (or ascendant) is the sign that was rising over the eastern horizon at your birth. It changes roughly every two hours — which is why you need an exact birth time to know it. It represents your **outer expression**: the first impression you make, the mask you wear, the lens through which you meet the world.
 
 The rising sign is the **door** of your chart. It's what people see before they know you — Sarah's Leo rising came across as warm and theatrical even though her Pisces moon wanted the opposite. It also sets the layout of your entire chart: the houses are numbered from the rising sign.
@@ -128,8 +125,7 @@ Your rising sign answers: *How do I enter a room? What armor do I wear? What doe
 
 ---
 
-### 🪐 The Rest of the Chart — Planets, Houses, and Where to Start
-
+### The Rest of the Chart — Planets, Houses, and Where to Start
 Beyond the three personal signs, the full chart adds layers:
 
 - **Personal planets** — Mercury (communication), Venus (love and values), Mars (drive and anger) — color how you think, love, and act. Venus is the one beginners notice first in real time, because it's the planet that shows up most visibly in how relationships start and stall; our [Venus retrograde guide](/astrology/venus-retrograde/) covers what happens when that function appears to reverse.
@@ -146,8 +142,7 @@ That's the whole entry point. Everything else — aspects, transits, progression
 
 ---
 
-#### 🧪 Quick Self-Check
-
+#### Quick Self-Check
 * What's your sun sign — and which of its qualities do you actually recognize in yourself?
 * When you're stressed, do you seek connection (water), action (fire), order (earth), or clarity (air)? That instinct points at your moon.
 * What do strangers say about you after five minutes? That's your rising sign in action.
@@ -155,8 +150,7 @@ That's the whole entry point. Everything else — aspects, transits, progression
 
 ---
 
-## 🛒 Tools for Reading Your Chart
-
+## Tools for Reading Your Chart
 **A birth chart calculator.** The free ones (Astro.com, Cafe Astrology) give you your full chart, planets, and houses instantly. Start there — no paid apps needed at this stage.
 
 **An astrology planner.** A physical weekly planner showing moon phases, planetary ingresses, and void-of-course periods makes the sky visible in daily life. The Magic of I and Honeycomb planners are the gold standard — beautifully designed, $30–$50, released annually. If you want the timing side without the purchase, our [planetary hours and magical timing](/astrology/planetary-hours-magical-timing/) guide explains the same idea in plain terms.

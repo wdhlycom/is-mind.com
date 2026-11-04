@@ -38,8 +38,7 @@ The cards had been telling her exactly that. No cosmic drama. No fate. Just a pr
 
 ---
 
-### 🎭 The Major Arcana: Life's Big Chapters
-
+### The Major Arcana: Life's Big Chapters
 The twenty-two Major Arcana cards are the archetypes. They represent the universal human experiences — birth, death, love, loss, awakening, transformation. The forces that shape us whether we cooperate or not.
 
 > Carl Jung saw the Major Arcana as a map of individuation — the psychological journey from unconscious wholeness (The Fool) through confrontation with the shadow (The Devil, Death, The Tower) to conscious integration (The World). Each card is a station on that path.
@@ -52,8 +51,7 @@ Once you see that story, you never need to memorize the Major Arcana again. You 
 
 ![](day11-major-vs-minor-arcana-01.png)
 
-### 📋 The Minor Arcana: Daily Life in Four Suits
-
+### The Minor Arcana: Daily Life in Four Suits
 The fifty-six Minor Arcana cards aren't less important — they're just more specific. They describe the texture of daily existence: emotions, thoughts, actions, material circumstances. The stuff you actually deal with on a Tuesday.
 
 **The four suits are four lenses on the same life:**
@@ -67,8 +65,7 @@ Each suit runs Ace through Ten, then Page, Knight, Queen, King. That's a story t
 
 ![](day11-major-vs-minor-arcana-03.png)
 
-### ⚖️ When Majors Dominate vs. When Minors Dominate
-
+### When Majors Dominate vs. When Minors Dominate
 Here's the simplest diagnostic I know:
 
 * **Three or more Major Arcana in a spread:** This is a big-picture moment. A life chapter is opening or closing. The forces at work are larger than your personal preferences. Your choices matter, but the current is stronger than your paddle. This isn't cause for panic — it's a call for presence.
@@ -79,8 +76,7 @@ Here's the simplest diagnostic I know:
 
 ---
 
-### 🧭 A Working Cheat Sheet
-
+### A Working Cheat Sheet
 When a reading feels murky, sort it with three questions rather than reaching for the guidebook:
 
 | The question | Major Arcana answer | Minor Arcana answer |
@@ -95,8 +91,7 @@ When a reading feels murky, sort it with three questions rather than reaching fo
 
 ---
 
-### 🎴 The Court Cards: People, Parts of Yourself, or Stages
-
+### The Court Cards: People, Parts of Yourself, or Stages
 The sixteen court cards — Page, Knight, Queen, King in each suit — are the most confusing part of the Minor Arcana. Every book has a different interpretation. Here's what's actually useful:
 
 **They can represent three things, and the context tells you which:**
@@ -109,8 +104,7 @@ The sixteen court cards — Page, Knight, Queen, King in each suit — are the m
 
 ![](day11-major-vs-minor-arcana-02.png)
 
-#### 🧪 Quick Self-Check
-
+#### Quick Self-Check
 Next time you do a reading, before you interpret anything, count the Majors:
 
 * Zero or one Major: This is a practical situation. Your choices are the deciding factor. Act accordingly.
@@ -121,8 +115,7 @@ Next time you do a reading, before you interpret anything, count the Majors:
 
 ---
 
-## 🔮 When You Want Help Interpreting What You Pulled
-
+## When You Want Help Interpreting What You Pulled
 You've pulled your cards. You've counted the Majors. You've got a rough sense of the story — but something isn't clicking. That's normal. Reading for yourself means reading through your own blind spots.
 
 A skilled tarot reader can look at the same spread and see connections you missed — not because they're more intuitive, but because they're not carrying your history. The <a href="https://wmorajmp.com/?pageName=home&siteId=oranum&subSiteId=tarot&prm[psid]=HuMaster&prm[pstool]=606_1&prm[topic]=Live&prm[psprogram]=revs&prm[campaign_id]=&subAffId=" target="_blank" rel="sponsored nofollow noopener">Oranum tarot space</a> collects live readers who can sit with your spread and reflect back what you walked past. Use them as a second set of eyes, not a verdict.

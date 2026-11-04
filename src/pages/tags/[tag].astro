@@ -1,0 +1,124 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+import { urlFromId, kindFromId } from '../../utils/entry-url';
+import { slugify } from '../../utils/slugify';
+import { SHELF_TAGS, MIN_ARTICLES_FOR_LANDING_PAGE, isShelfTag } from '../../config/tags';
+
+interface TagArticle { title: string; url: string; summary: string; }
+
+// IMPORTANT: Astro compiles getStaticPaths as a STANDALONE module. It cannot
+// see any top-level variable or function declared elsewhere in this file —
+// everything it needs must be defined inside its own function body. So we
+// inline the whole aggregation here.
+export async function getStaticPaths() {
+  const all = await getCollection('pages');
+
+  const tagMap = new Map<string, { tag: string; articles: TagArticle[] }>();
+  for (const entry of all) {
+    if (kindFromId(entry.id) !== 'article' || entry.data?.draft) continue;
+    const tags = (entry.data?.tags as unknown[]) ?? [];
+    if (!Array.isArray(tags)) continue;
+    for (const t of tags) {
+      if (typeof t !== 'string' || !t.trim()) continue;
+      const key = slugify(t);
+      if (!key) continue;
+      if (!tagMap.has(key)) tagMap.set(key, { tag: t.trim(), articles: [] });
+      tagMap.get(key)!.articles.push({
+        title: (entry.data?.title ?? entry.id).toString(),
+        url: urlFromId(entry.id),
+        summary: (entry.data?.summary ?? entry.data?.description ?? '').toString(),
+      });
+    }
+  }
+  for (const v of tagMap.values()) {
+    v.articles.sort((a, b) => a.title.localeCompare(b.title));
+  }
+
+  // Double-track rule: every tag gets a landing page (no dead links), but a
+  // bookmark tag that has NOT reached the threshold is marked noindex so the
+  // near-empty page doesn't dilute SEO. Shelf tags and tags past the threshold
+  // are indexable.
+  const entries = [...tagMap.keys()].map((slug) => {
+    const v = tagMap.get(slug)!;
+    const isShelf = isShelfTag(v.tag);
+    const reachedThreshold = v.articles.length >= MIN_ARTICLES_FOR_LANDING_PAGE;
+    const noindex = !(isShelf || reachedThreshold);
+    return {
+      params: { tag: slug },
+      props: { articles: v.articles, tag: v.tag, noindex },
+    };
+  });
+
+  return entries;
+}
+
+const { articles, tag: tagName, noindex } = Astro.props as { articles: TagArticle[]; tag: string; noindex: boolean };
+const title = `${tagName} — Articles on is-mind.com`;
+const desc = `Read every article tagged "${tagName}" on is-mind.com.`;
+---
+<BaseLayout title={title} description={desc}>
+  {noindex && <meta name="robots" content="noindex, follow" />}
+  <style is:global>
+    .tag-page { padding: 6rem 1.25rem 4rem; min-height: 60vh; }
+    .tag-page-inner { max-width: 780px; margin: 0 auto; }
+    .tag-page-title {
+      font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 700;
+      font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin: 0 0 .6rem;
+      background: linear-gradient(90deg, #F3E5AB, #e8a4c2 45%, #E8A4B0);
+      -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .tag-page-sub {
+      font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic;
+      font-size: 1.1rem; color: rgba(220, 210, 190, 0.7); margin: 0 0 2rem;
+    }
+    .tag-page-back {
+      display: inline-block; margin-bottom: 1.4rem;
+      font-family: 'Playfair Display', Georgia, serif; font-size: .85rem;
+      color: #E8A4B0; text-decoration: none; letter-spacing: .03em;
+    }
+    .tag-page-back:hover { color: #F3E5AB; }
+    .tag-article {
+      display: block; text-decoration: none;
+      padding: 1.1rem 1.3rem; border-radius: 14px; margin-bottom: .9rem;
+      background: rgba(255,255,255,0.03);
+      box-shadow: 0 0 0 1px rgba(255,255,255,0.06) inset;
+      transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
+    }
+    .tag-article:hover {
+      transform: translateX(3px); background: rgba(232,164,176,0.10);
+      box-shadow: 0 0 0 1px rgba(232,164,176,0.30) inset, 0 0 18px rgba(232,164,176,0.18);
+    }
+    .tag-article h3 {
+      margin: 0 0 .35rem; font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.08rem; color: #F3E5AB; letter-spacing: .02em;
+    }
+    .tag-article p { margin: 0; color: rgba(220,210,190,0.72); font-size: .88rem; line-height: 1.5; }
+    .tag-article-empty { color: rgba(220,210,190,0.6); padding: 2rem 0; text-align: center; }
+
+    html:not(.dark) .tag-page-sub { color: #5b5470; }
+    html:not(.dark) .tag-article { background: rgba(255,255,255,0.6); }
+    html:not(.dark) .tag-article h3 { color: #7c3aed; }
+    html:not(.dark) .tag-article p { color: #5a5478; }
+    html:not(.dark) .tag-page-back { color: #9a7614; }
+  </style>
+
+  <section class="tag-page">
+    <div class="tag-page-inner">
+      <a class="tag-page-back" href="/tags/">← All topics</a>
+      <h1 class="tag-page-title">#{tagName}</h1>
+      <p class="tag-page-sub">{articles.length} {articles.length === 1 ? 'article' : 'articles'}</p>
+
+      {articles.length > 0 ? (
+        articles.map((a) => (
+          <a class="tag-article" href={a.url}>
+            <h3>{a.title}</h3>
+            {a.summary && <p>{a.summary}</p>}
+          </a>
+        ))
+      ) : (
+        <div class="tag-article-empty">No articles found for this topic.</div>
+      )}
+    </div>
+  </section>
+</BaseLayout>

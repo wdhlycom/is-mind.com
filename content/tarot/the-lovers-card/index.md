@@ -31,8 +31,7 @@ The Lovers wasn't predicting romance. It was pointing directly at the choice she
 
 ---
 
-### 💔 What The Lovers Actually Represents
-
+### What The Lovers Actually Represents
 The Lovers is card six in the Major Arcana — and it's the most consistently misread card in the deck. Everyone sees two people, a winged figure above them, and assumes: *romance.* Soulmate. Twin flame. Love is coming.
 
 That interpretation isn't wrong — but it's incomplete in a way that misses the card's deeper meaning entirely.
@@ -47,8 +46,7 @@ Not every card tests you this hard. Some days you get [the Fool](/tarot/the-fool
 
 ![](day13-the-lovers-card-01.png)
 
-### 🔥 When The Lovers Appears in a Reading
-
+### When The Lovers Appears in a Reading
 **The core answer:** The Lovers signals a choice that carries moral or emotional weight — a decision where no option is entirely wrong and no option is entirely right, and the act of choosing will define something about who you are.
 
 Here's what The Lovers actually indicates in different contexts:
@@ -61,8 +59,7 @@ Here's what The Lovers actually indicates in different contexts:
 
 ---
 
-### 🪞 The Lovers Reversed: When You're Avoiding the Choice
-
+### The Lovers Reversed: When You're Avoiding the Choice
 **The core answer:** The Lovers reversed doesn't mean a bad relationship or a wrong choice. It means *refusing to choose.* The discomfort of the crossroads has become so unbearable that you've opted out — staying in limbo, staying in a relationship you've outgrown, staying in a job you resent, telling yourself you're "still deciding" when really you've decided to do nothing.
 
 The reversed Lovers is one of the most uncomfortable cards to sit with because it removes the illusion of being stuck. **You are not stuck. You are avoiding.** That's a harder truth, but it's also a more useful one — because avoidance is a choice, and choices can be changed.
@@ -74,7 +71,7 @@ Some questions the reversed Lovers might be asking:
 
 ![](day13-the-lovers-card-02.png)
 
-### ✨ What The Lovers Is Not
+### What The Lovers Is Not
 
 Let's clear a few things:
 
@@ -86,8 +83,7 @@ The Lovers is only one of twenty-two major cards, each with its own weight to ca
 
 ---
 
-#### 🧪 Quick Self-Check
-
+#### Quick Self-Check
 If The Lovers appears in your reading, ask yourself:
 
 * What decision am I sitting on right now?
@@ -99,8 +95,7 @@ If The Lovers appears in your reading, ask yourself:
 
 ![](day13-the-lovers-card-03.png)
 
-## 🔮 When You Need Help Making the Choice
-
+## When You Need Help Making the Choice
 Some crossroads are too close to see. You've weighed every option, written every pro-con list, asked every friend — and the answer still isn't clear. That's not failure. It's proximity.
 
 A skilled tarot reader can lay out your situation in symbols and reflect back the choice you've been avoiding — often in the first three cards.

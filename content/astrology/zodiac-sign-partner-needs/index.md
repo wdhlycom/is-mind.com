@@ -33,8 +33,7 @@ Neither was wrong. They just needed fundamentally different things from a partne
 
 ---
 
-### 🌌 Why Sun Sign Compatibility Charts Miss the Point
-
+### Why Sun Sign Compatibility Charts Miss the Point
 Most compatibility advice focuses on which signs "go together." Taurus and Cancer, Leo and Sagittarius, Virgo and Capricorn. These pairings are based on elemental harmony — earth with earth, fire with air — but they miss the one thing that actually matters: **two people can share perfect elemental alignment and still fail to meet each other's core needs.**
 
 What actually determines relationship success isn't whether your signs match. It's whether you understand what the other person fundamentally requires — and whether you're capable of offering it.
@@ -45,9 +44,8 @@ The sun sign is one part of a much larger picture. If you're new to the three-si
 
 ![](day20-zodiac-sign-partner-needs-01.png)
 
-### 🔥 What Each Sign Actually Needs
-
-### ♈ Aries
+### What Each Sign Actually Needs
+### Aries
 
 **Core need:** A partner who doesn't dim their fire.
 
@@ -57,7 +55,7 @@ Not about: being controlled, passive partners, people who can't make decisions.
 
 ---
 
-### ♉ Taurus
+### Taurus
 
 **Core need:** A partner who makes them feel safe.
 
@@ -67,7 +65,7 @@ Not about: chaos, unpredictability, emotional whiplash.
 
 ---
 
-### ♊ Gemini
+### Gemini
 
 **Core need:** A partner who keeps their mind engaged.
 
@@ -77,7 +75,7 @@ Not about: intellectual laziness, routine without variety, being shut down.
 
 ![](day20-zodiac-sign-partner-needs-02.png)
 
-### ♋ Cancer
+### Cancer
 
 **Core need:** A partner who honors their emotional depth.
 
@@ -87,7 +85,7 @@ Not about: emotional dismissal, cold logic, being made to feel like a burden.
 
 ---
 
-### ♌ Leo
+### Leo
 
 **Core need:** A partner who sees and celebrates them.
 
@@ -97,7 +95,7 @@ Not about: being ignored, taken for granted, partners who compete for the spotli
 
 ---
 
-### ♍ Virgo
+### Virgo
 
 **Core need:** A partner who appreciates their devotion without exploiting it.
 
@@ -107,7 +105,7 @@ Not about: being taken for granted, chaos they're expected to manage, partners w
 
 ---
 
-### ♎ Libra
+### Libra
 
 **Core need:** A partner who creates beauty and balance with them.
 
@@ -117,7 +115,7 @@ Not about: ugliness, disrespect, constant conflict without resolution.
 
 ---
 
-### ♏ Scorpio
+### Scorpio
 
 **Core need:** A partner who isn't afraid of their depth.
 
@@ -127,7 +125,7 @@ Not about: superficiality, betrayal, partners who can't handle the dark.
 
 ---
 
-### ♐ Sagittarius
+### Sagittarius
 
 **Core need:** A partner who expands their world.
 
@@ -137,7 +135,7 @@ Not about: restriction, routine without adventure, being tied down.
 
 ---
 
-### ♑ Capricorn
+### Capricorn
 
 **Core need:** A partner who respects their ambition.
 
@@ -147,7 +145,7 @@ Not about: belittling their work, laziness, partners who don't have their own di
 
 ---
 
-### ♒ Aquarius
+### Aquarius
 
 **Core need:** A partner who gives them space to be different.
 
@@ -157,7 +155,7 @@ Not about: conformity, emotional suffocation, being told they're "too detached."
 
 ---
 
-### ♓ Pisces
+### Pisces
 
 **Core need:** A partner who grounds them without crushing their dreams.
 
@@ -167,8 +165,7 @@ Not about: cynicism, being dismissed as "unrealistic," partners who can't hold e
 
 ![](day20-zodiac-sign-partner-needs-03.png)
 
-#### 🧪 Quick Self-Check
-
+#### Quick Self-Check
 Look at your current or most recent relationship:
 
 * Did my partner meet my sign's core need — or were they offering something I didn't actually require?
@@ -180,8 +177,7 @@ Look at your current or most recent relationship:
 
 ---
 
-## 🔮 When You Need Help Understanding the Dynamic
-
+## When You Need Help Understanding the Dynamic
 Sometimes you're too inside the relationship to see the dynamic clearly. A skilled astrologer or tarot reader can reflect back what's really happening between you — what each of you needs, where the friction is, and whether the gap is bridgeable.
 
 If you want a sounding board for that specific question — not "are we compatible," but "what does each of us actually need, and can we offer it" — the <a href="https://wmorajmp.com/?pageName=home&siteId=oranum&subSiteId=love&prm[psid]=HuMaster&prm[pstool]=606_1&prm[topic]=Live&prm[psprogram]=revs&prm[campaign_id]=&subAffId=" target="_blank" rel="sponsored nofollow noopener">Oranum love and relationship space</a> collects live advisors who work in exactly this territory. Use them as a mirror for the dynamic, not a verdict on the match.

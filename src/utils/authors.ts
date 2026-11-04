@@ -20,12 +20,18 @@ export interface Author {
   bio: string;
   /** Public avatar in /public/avatars (spaces URL-encoded). */
   avatar: string;
-  /** X profile URL. */
+  /** Social profile URL (Instagram for the writers, X for the founder). */
   x: string;
-  /** X handle for display. */
+  /** Social handle for display. */
   xHandle: string;
   /** Author page URL. Founder has a dedicated bio page; others link to the team page. */
   url: string;
+  /**
+   * Social profiles for schema.org `Person.sameAs` — the entity-identity signal
+   * that links an author to their real online presence.
+   * Founder (Master) → X + Medium. Writers → their Instagram only.
+   */
+  sameAs: string[];
 }
 
 export const AUTHORS: Record<string, Author> = {
@@ -38,6 +44,7 @@ export const AUTHORS: Record<string, Author> = {
     x: 'https://instagram.com/ismindLunaVale',
     xHandle: '@ismindLunaVale',
     url: '/about/editorial-team/',
+    sameAs: ['https://instagram.com/ismindLunaVale'],
   },
   'Sage Mercer': {
     name: 'Sage Mercer',
@@ -48,6 +55,7 @@ export const AUTHORS: Record<string, Author> = {
     x: 'https://instagram.com/ismindSageMercer',
     xHandle: '@ismindSageMercer',
     url: '/about/editorial-team/',
+    sameAs: ['https://instagram.com/ismindSageMercer'],
   },
   'Iris Calder': {
     name: 'Iris Calder',
@@ -58,6 +66,7 @@ export const AUTHORS: Record<string, Author> = {
     x: 'https://instagram.com/ismindiriscalder',
     xHandle: '@ismindiriscalder',
     url: '/about/editorial-team/',
+    sameAs: ['https://instagram.com/ismindiriscalder'],
   },
   'Wren Hollow': {
     name: 'Wren Hollow',
@@ -68,6 +77,7 @@ export const AUTHORS: Record<string, Author> = {
     x: 'https://instagram.com/ismindwrenhollow',
     xHandle: '@ismindwrenhollow',
     url: '/about/editorial-team/',
+    sameAs: ['https://instagram.com/ismindwrenhollow'],
   },
   'Seraphina Cole': {
     name: 'Seraphina Cole',
@@ -78,6 +88,7 @@ export const AUTHORS: Record<string, Author> = {
     x: 'https://instagram.com/ismindSeraphinaCole',
     xHandle: '@ismindSeraphinaCole',
     url: '/about/editorial-team/',
+    sameAs: ['https://instagram.com/ismindSeraphinaCole'],
   },
   'Master': {
     name: 'Master',
@@ -85,9 +96,10 @@ export const AUTHORS: Record<string, Author> = {
     column: 'Editorial direction',
     bio: "Master founded is-mind.com to explore where modern psychology and ancient symbolic systems meet. Every article here is researched with AI assistance, then reviewed and edited by him before publication. He is not a licensed therapist, and nothing on this site is medical or clinical advice.",
     avatar: '/avatars/Master.jpg',
-    x: '',
-    xHandle: '',
+    x: 'https://x.com/ismindmaster',
+    xHandle: '@ismindmaster',
     url: '/about/master/',
+    sameAs: ['https://x.com/ismindmaster', 'https://medium.com/@ismindmaster'],
   },
 };
 

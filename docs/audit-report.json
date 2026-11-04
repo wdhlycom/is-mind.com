@@ -1,30 +1,13 @@
 {
-  "total": 47,
+  "total": 55,
   "authors": {
-    "Sage Mercer": 20,
+    "Sage Mercer": 26,
     "Wren Hollow": 4,
     "Luna Vale": 9,
-    "Iris Calder": 5,
-    "Seraphina Cole": 9
+    "Iris Calder": 6,
+    "Seraphina Cole": 10
   },
-  "tag_out": [
-    [
-      "Psych/The Unautomatable Self/ai-tarot-vs-human-readers/index.md",
-      "ai"
-    ],
-    [
-      "Psych/The Unautomatable Self/algorithm-knows-your-pattern/index.md",
-      "self-awareness"
-    ],
-    [
-      "Psych/The Unautomatable Self/dark-traits-at-scale/index.md",
-      "dark triad"
-    ],
-    [
-      "Psych/The Unautomatable Self/people-choose-human-empathy/index.md",
-      "empathy"
-    ]
-  ],
+  "tag_out": [],
   "tag_count": {
     "astrology basics": 1,
     "dream interpretation": 1,
@@ -41,10 +24,7 @@
     "narcissism": 1,
     "carl jung": 2,
     "shadow work": 3,
-    "ai": 1,
-    "self-awareness": 1,
-    "dark triad": 1,
-    "empathy": 1,
+    "ai": 12,
     "tarot deck reviews": 1,
     "psychic site reviews": 4,
     "tarot spreads": 1,
@@ -54,7 +34,36 @@
     "love tarot": 1,
     "tarot card meanings": 2
   },
-  "thin": [],
+  "thin": [
+    [
+      "Psych/The Unautomatable Self/ai-cant-choose-you/index.md",
+      1117
+    ],
+    [
+      "Psych/The Unautomatable Self/cyrano-effect/index.md",
+      1129
+    ],
+    [
+      "Psych/The Unautomatable Self/digital-detox-inner-voice/index.md",
+      951
+    ],
+    [
+      "Psych/The Unautomatable Self/permission-to-believe/index.md",
+      924
+    ],
+    [
+      "Psych/The Unautomatable Self/the-confession-economy/index.md",
+      1080
+    ],
+    [
+      "Psych/The Unautomatable Self/what-youre-buying-per-minute/index.md",
+      976
+    ],
+    [
+      "Psych/The Unautomatable Self/why-people-pay-a-stranger-to-listen/index.md",
+      1151
+    ]
+  ],
   "thin800": [],
   "lowlink": [],
   "no_tldr": [],
@@ -63,6 +72,14 @@
   "banned": [],
   "no_image": [
     "Psych/Relationship/attachment-styles/index.md",
+    "Psych/The Unautomatable Self/ai-cant-choose-you/index.md",
+    "Psych/The Unautomatable Self/ai-companion-pseudo-intimacy/index.md",
+    "Psych/The Unautomatable Self/cyrano-effect/index.md",
+    "Psych/The Unautomatable Self/digital-detox-inner-voice/index.md",
+    "Psych/The Unautomatable Self/permission-to-believe/index.md",
+    "Psych/The Unautomatable Self/the-confession-economy/index.md",
+    "Psych/The Unautomatable Self/what-youre-buying-per-minute/index.md",
+    "Psych/The Unautomatable Self/why-people-pay-a-stranger-to-listen/index.md",
     "reviews/kasamba/index.md",
     "reviews/oranum/index.md"
   ],
@@ -522,6 +539,44 @@
       "slug": "/psych/shadow-work/shadow-work-guide/"
     },
     {
+      "title": "AI Can't Actually Choose You — and That's the Whole Point",
+      "author": "Sage Mercer",
+      "date": "2026-10-05",
+      "directory": "the-unautomatable-self",
+      "summary": "We keep asking whether AI can understand us, comfort us, even love us. The more useful question is narrower and sharper: can it ever choose us? The answer is no — not because the technology is too weak, but because choice is the one thing that requires a self to do the choosing.",
+      "tags": [
+        "ai"
+      ],
+      "words": 1117,
+      "links": 5,
+      "has_faq": true,
+      "has_tldr": true,
+      "has_tldr_heading": true,
+      "has_image": false,
+      "banned": [],
+      "path": "Psych/The Unautomatable Self/ai-cant-choose-you/index.md",
+      "slug": "/psych/the-unautomatable-self/ai-cant-choose-you/"
+    },
+    {
+      "title": "Why Your AI Companion Feels Realer Than Your Ex — and Why That's the Problem",
+      "author": "Sage Mercer",
+      "date": "2026-10-05",
+      "directory": "the-unautomatable-self",
+      "summary": "AI companions are a multi-billion-dollar market because they meet a real need: they never leave, never judge, never have a bad day. But the same research that explains their appeal also explains the catch — a connection that asks nothing of you slowly stops being connection at all.",
+      "tags": [
+        "ai"
+      ],
+      "words": 1397,
+      "links": 4,
+      "has_faq": true,
+      "has_tldr": true,
+      "has_tldr_heading": true,
+      "has_image": false,
+      "banned": [],
+      "path": "Psych/The Unautomatable Self/ai-companion-pseudo-intimacy/index.md",
+      "slug": "/psych/the-unautomatable-self/ai-companion-pseudo-intimacy/"
+    },
+    {
       "title": "AI Tarot vs Human Readers: What the Research Actually Shows",
       "author": "Sage Mercer",
       "date": "2026-09-05",
@@ -547,7 +602,7 @@
       "directory": "the-unautomatable-self",
       "summary": "A recommendation engine knows your patterns better than most people you love. It also knows nothing about your meaning. The difference between pattern and meaning is the difference between being predicted and being known — and it's the most useful distinction in the age of AI.",
       "tags": [
-        "self-awareness"
+        "ai"
       ],
       "words": 1328,
       "links": 6,
@@ -560,13 +615,32 @@
       "slug": "/psych/the-unautomatable-self/algorithm-knows-your-pattern/"
     },
     {
+      "title": "The Cyrano Effect: When Your 'Match' Was Written by a Bot",
+      "author": "Sage Mercer",
+      "date": "2026-10-05",
+      "directory": "the-unautomatable-self",
+      "summary": "More people are handing their conversations — their dates, their arguments, their love letters — to an AI to write for them. Psychologists have a name for what happens next, borrowed from a 19th-century play about a man who wooed a woman with someone else's words. The words land. The connection doesn't.",
+      "tags": [
+        "ai"
+      ],
+      "words": 1129,
+      "links": 4,
+      "has_faq": true,
+      "has_tldr": true,
+      "has_tldr_heading": true,
+      "has_image": false,
+      "banned": [],
+      "path": "Psych/The Unautomatable Self/cyrano-effect/index.md",
+      "slug": "/psych/the-unautomatable-self/cyrano-effect/"
+    },
+    {
       "title": "Dark Traits at Scale: How AI Makes Manipulation Cheaper",
       "author": "Sage Mercer",
       "date": "2026-09-05",
       "directory": "the-unautomatable-self",
       "summary": "The dark triad — Machiavellianism, narcissism, psychopathy — used to require a face and a charm offensive. Now the same manipulation runs through feeds, chatbots, and generated flattery at a scale no human manipulator could reach. Understanding the mechanism is how you stop mistaking it for connection.",
       "tags": [
-        "dark triad"
+        "ai"
       ],
       "words": 1427,
       "links": 7,
@@ -579,13 +653,32 @@
       "slug": "/psych/the-unautomatable-self/dark-traits-at-scale/"
     },
     {
+      "title": "Your Attention Is the New Currency: Reclaiming the Quiet Where Intuition Lives",
+      "author": "Sage Mercer",
+      "date": "2026-10-05",
+      "directory": "the-unautomatable-self",
+      "summary": "Every scroll, every notification, every auto-play is a small trade of your attention for someone else's profit. The cost isn't just lost time. It's lost quiet — and quiet is the one condition under which your own inner voice becomes audible. Here's what the science of attention says, and how to get the quiet back.",
+      "tags": [
+        "ai"
+      ],
+      "words": 951,
+      "links": 5,
+      "has_faq": true,
+      "has_tldr": true,
+      "has_tldr_heading": true,
+      "has_image": false,
+      "banned": [],
+      "path": "Psych/The Unautomatable Self/digital-detox-inner-voice/index.md",
+      "slug": "/psych/the-unautomatable-self/digital-detox-inner-voice/"
+    },
+    {
       "title": "People Choose Human Empathy Even When AI Ranks Higher",
       "author": "Sage Mercer",
       "date": "2026-09-05",
       "directory": "the-unautomatable-self",
       "summary": "A 2026 study found something odd: people rate AI empathy as higher quality, then still ask for a human when they're hurting. The reason isn't about accuracy. It's about what we're actually looking for when we reach out.",
       "tags": [
-        "empathy"
+        "ai"
       ],
       "words": 1251,
       "links": 5,
@@ -596,6 +689,82 @@
       "banned": [],
       "path": "Psych/The Unautomatable Self/people-choose-human-empathy/index.md",
       "slug": "/psych/the-unautomatable-self/people-choose-human-empathy/"
+    },
+    {
+      "title": "The Permission to Believe What You Already Know",
+      "author": "Iris Calder",
+      "date": "2026-10-05",
+      "directory": "the-unautomatable-self",
+      "summary": "Most of the time, we don't walk into a reading empty-handed. We walk in carrying an answer we already have, and we're hoping someone will give us permission to trust it. This is the gentler truth behind why readings help — and why the permission to believe yourself is the thing that was always going to set you free.",
+      "tags": [
+        "ai"
+      ],
+      "words": 924,
+      "links": 4,
+      "has_faq": true,
+      "has_tldr": true,
+      "has_tldr_heading": true,
+      "has_image": false,
+      "banned": [],
+      "path": "Psych/The Unautomatable Self/permission-to-believe/index.md",
+      "slug": "/psych/the-unautomatable-self/permission-to-believe/"
+    },
+    {
+      "title": "The Confession Economy: Why We Tell Strangers What We Hide From Everyone",
+      "author": "Sage Mercer",
+      "date": "2026-10-05",
+      "directory": "the-unautomatable-self",
+      "summary": "There's a strange, well-documented fact at the heart of every reading and therapy session: people reveal more to a stranger they'll never see again than to the people who love them most. Psychologists have a name for it, and once you see the mechanism, the entire psychic economy makes a different kind of sense.",
+      "tags": [
+        "ai"
+      ],
+      "words": 1080,
+      "links": 4,
+      "has_faq": true,
+      "has_tldr": true,
+      "has_tldr_heading": true,
+      "has_image": false,
+      "banned": [],
+      "path": "Psych/The Unautomatable Self/the-confession-economy/index.md",
+      "slug": "/psych/the-unautomatable-self/the-confession-economy/"
+    },
+    {
+      "title": "What You're Really Buying at $3.99 a Minute",
+      "author": "Seraphina Cole",
+      "date": "2026-10-05",
+      "directory": "the-unautomatable-self",
+      "summary": "You think you're paying for a psychic reading. You're actually paying for permission to take yourself seriously for forty-five minutes. The per-minute meter isn't a scam. It's a ritual — and the price tag is doing half the work your self-doubt won't let you do.",
+      "tags": [
+        "ai"
+      ],
+      "words": 976,
+      "links": 4,
+      "has_faq": true,
+      "has_tldr": true,
+      "has_tldr_heading": true,
+      "has_image": false,
+      "banned": [],
+      "path": "Psych/The Unautomatable Self/what-youre-buying-per-minute/index.md",
+      "slug": "/psych/the-unautomatable-self/what-youre-buying-per-minute/"
+    },
+    {
+      "title": "Why People Pay a Stranger to Listen",
+      "author": "Sage Mercer",
+      "date": "2026-10-05",
+      "directory": "the-unautomatable-self",
+      "summary": "Every year people hand money to strangers to hear them out — for a tarot spread, a mediumship session, a phone reading. The obvious question is why, when the answer is almost never a prediction that came true. The less obvious answer is the real one: what's being bought isn't foresight. It's the rarest thing a modern adult can get — a full, unbroken hour of another person's attention.",
+      "tags": [
+        "ai"
+      ],
+      "words": 1151,
+      "links": 4,
+      "has_faq": true,
+      "has_tldr": true,
+      "has_tldr_heading": true,
+      "has_image": false,
+      "banned": [],
+      "path": "Psych/The Unautomatable Self/why-people-pay-a-stranger-to-listen/index.md",
+      "slug": "/psych/the-unautomatable-self/why-people-pay-a-stranger-to-listen/"
     },
     {
       "title": "Best Tarot Decks for Beginners: 2026 Review",

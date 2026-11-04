@@ -49,6 +49,14 @@ Welcome back.
 
 ## Who's behind this
 
+is-mind.com didn't start as a business. It started as a group of friends who kept finding each other over the same thing: a quiet pull toward spiritual practice — tarot, astrology, dream work, energy, shadow work — and a shared frustration that the world treats all of it as either superstition or marketing.
+
+We're a small circle of like-minded people who take this stuff seriously, and who wanted a place to grow together. None of us is a guru. We're travelers at different points on the same road, learning as we go, and the site is how we hold ourselves accountable to that learning: we read, we practice, we write it down, and we invite you to walk with us.
+
+**What makes us different is the meeting point we keep returning to.** We don't believe spirituality and psychology are opposites — we believe they're two names for the same investigation. Jung used the collective unconscious to make sense of tarot; attachment theory has a lot to say about why we're drawn to certain people and signs; cognitive science explains why your "intuition" is often your brain reading patterns you haven't consciously named. So that's the project: **take the ancient symbolic tools, and hold them up to the light of modern psychology, so more people can feel how the two fit together.**
+
+It's a shared practice, not a classroom. We bring our questions, our discoveries, our half-finished thoughts. You're welcome to do the same — come with questions, come with discoveries, lurk, or share. There's no hierarchy here, no gurus and followers, just people on the same frequency realizing they weren't the only ones thinking this way.
+
 is-mind.com is written and reviewed by a small team of five writers, each with a distinct voice — from the cards to the shadow to the stars. Every article is researched with AI assistance, then read, fact-checked, and edited by a human before it goes live. [Meet the editorial team →](/about/editorial-team/)
 
 *Written by **Master** — founder & editor. [Read his full bio →](/about/master/)*

@@ -49,8 +49,7 @@ the first thing you notice is the answer.
 
 ---
 
-## 🃏 What Tarot Actually Is (and What It Isn't)
-
+## What Tarot Actually Is (and What It Isn't)
 Before we go anywhere near a deck, let's clear the biggest misconception.
 
 Tarot is not fortune-telling. It's not predicting the future. It's not a Ouija board or a conduit for spirits you didn't invite.
@@ -61,8 +60,7 @@ Tarot is not fortune-telling. It's not predicting the future. It's not a Ouija b
 
 ![](day08-tarot-for-beginners-01_cleanup.png)
 
-### 🎴 The Anatomy of a Deck
-
+### The Anatomy of a Deck
 A standard tarot deck has seventy-eight cards split into two groups. That number sounds intimidating. It's not — because you don't need to memorize anything.
 
 - **Major Arcana** (22 cards): The big archetypes — The Fool, The Lovers, Death, The Star. These represent major life themes, psychological transitions, spiritual lessons.
@@ -73,8 +71,7 @@ A standard tarot deck has seventy-eight cards split into two groups. That number
 
 ---
 
-### 🛒 Choosing Your First Deck
-
+### Choosing Your First Deck
 **The core answer:** Pick a deck whose artwork pulls you in. Not the one someone recommended. Not the "beginner" deck. The one you want to look at. That's the deck you'll actually use.
 
 The Rider-Waite-Smith is the standard reference. Almost every book, online course, and tutorial uses its imagery. The scenes on each card tell clear emotional stories, which makes intuitive reading possible long before you've memorized anything.
@@ -90,8 +87,7 @@ Here's what I'd look for as a first-timer:
 
 ![](day08-tarot-for-beginners-02_cleanup.png)
 
-### 🤲 Your First Pull: The Interview Spread
-
+### Your First Pull: The Interview Spread
 **The core answer:** Before you ask the cards anything about your life, do one simple pull to get comfortable with the deck. No question. Just: "What do I need to know right now?"
 
 Shuffle however feels natural. There's no wrong way. Overhand shuffle, riffle shuffle, spread them on the table and mix them around. Cut the deck once. Pull the top card.
@@ -109,8 +105,7 @@ The guidebook can come later — for context, for nuance, for the traditional me
 
 ---
 
-### 📖 How to Actually Learn (Without Memorizing)
-
+### How to Actually Learn (Without Memorizing)
 Most beginner guides tell you to study one card a day. Draw it, read the meaning, journal about it. That works. It's also slow, and speed isn't the point, but I've seen too many people quit because seventy-eight days felt like forever.
 
 Here's a faster path that still respects the depth:
@@ -123,8 +118,7 @@ Here's a faster path that still respects the depth:
 
 ![](day08-tarot-for-beginners-03_cleanup.png)
 
-#### 🧪 Quick Self-Check
-
+#### Quick Self-Check
 If you've never touched a tarot deck, ask yourself:
 
 * Am I waiting to feel "ready" before I start?
@@ -135,8 +129,7 @@ If you've never touched a tarot deck, ask yourself:
 
 ---
 
-## 🔮 When You Want Guidance on What You Pull
-
+## When You Want Guidance on What You Pull
 Pulling a card yourself is one experience. Having someone pull cards for you — someone trained to read the patterns you're too close to see — is another entirely.
 
 A skilled tarot reader can help you interpret what keeps showing up in your own pulls, or give you a reading that covers ground you haven't thought to ask about. <a href="https://wmorajmp.com/?pageName=home&siteId=oranum&subSiteId=tarot&prm[psid]=HuMaster&prm[pstool]=606_1&prm[topic]=Live&prm[psprogram]=revs&prm[campaign_id]=&subAffId=" target="_blank" rel="sponsored nofollow noopener">Oranum</a> screens every reader through a **live demonstration reading** before they can accept paid clients. Their refund policy is clear: if the session doesn't feel right, ask for your money back within twenty-four hours. First session costs less than lunch. No commitment beyond curiosity.

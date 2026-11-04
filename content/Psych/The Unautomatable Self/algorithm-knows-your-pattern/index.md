@@ -3,9 +3,7 @@ title: "What an Algorithm Knows About You (And What It Never Will)"
 author: "Sage Mercer"
 date: "2026-09-05"
 tags:
-  - self-awareness
   - ai
-  - patterns
 directory: "the-unautomatable-self"
 affiliateTopic: "career"
 summary: "A recommendation engine knows your patterns better than most people you love. It also knows nothing about your meaning. The difference between pattern and meaning is the difference between being predicted and being known — and it's the most useful distinction in the age of AI."

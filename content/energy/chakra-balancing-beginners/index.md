@@ -55,8 +55,7 @@ It's just stuck — and stuck energy can move.
 
 ---
 
-### 🌀 Why You're Tired (The Energy Perspective Nobody Talks About)
-
+### Why You're Tired (The Energy Perspective Nobody Talks About)
 Western medicine treats the body as a machine — parts that can be tested, scanned, and measured. It's brilliant at what it does. But it has a blind spot: **energy.**
 
 The [chakra system](/energy/energy-body-101/) comes from ancient Indian traditions — a map of seven energy centers aligned along the spine, each governing different aspects of physical, emotional, and spiritual well-being. The word *chakra* means "wheel" in Sanskrit. When the wheels are spinning freely, energy flows. When they're blocked, energy stagnates — and stagnation eventually becomes symptoms.
@@ -65,12 +64,10 @@ The [chakra system](/energy/energy-body-101/) comes from ancient Indian traditio
 
 ---
 
-### 🧭 The Seven Chakras: A Self-Diagnostic Map
-
+### The Seven Chakras: A Self-Diagnostic Map
 ---
 
-### 🔴 Root Chakra (Muladhara) — Base of Spine
-
+### Root Chakra (Muladhara) — Base of Spine
 **Governs:** Safety, survival, grounding, belonging.
 
 **When balanced:** You feel secure, stable, and at home in your body. Money and basic needs feel manageable.
@@ -81,8 +78,7 @@ The [chakra system](/energy/energy-body-101/) comes from ancient Indian traditio
 
 ---
 
-### 🟠 Sacral Chakra (Svadhisthana) — Below Navel
-
+### Sacral Chakra (Svadhisthana) — Below Navel
 **Governs:** Creativity, pleasure, sexuality, emotional flow.
 
 **When balanced:** You feel creative, connected to your desires, able to experience pleasure without guilt.
@@ -93,8 +89,7 @@ The [chakra system](/energy/energy-body-101/) comes from ancient Indian traditio
 
 ---
 
-### 🟡 Solar Plexus Chakra (Manipura) — Upper Abdomen
-
+### Solar Plexus Chakra (Manipura) — Upper Abdomen
 **Governs:** Personal power, confidence, self-esteem, will.
 
 **When balanced:** You trust your own judgment, feel confident in your decisions, and own your space in the world.
@@ -105,8 +100,7 @@ The [chakra system](/energy/energy-body-101/) comes from ancient Indian traditio
 
 ---
 
-### 🟢 Heart Chakra (Anahata) — Center of Chest
-
+### Heart Chakra (Anahata) — Center of Chest
 **Governs:** Love, compassion, connection, forgiveness.
 
 **When balanced:** You give and receive love freely, hold boundaries without guilt, and feel connected to others.
@@ -117,8 +111,7 @@ The [chakra system](/energy/energy-body-101/) comes from ancient Indian traditio
 
 ---
 
-### 🔵 Throat Chakra (Vishuddha) — Throat
-
+### Throat Chakra (Vishuddha) — Throat
 **Governs:** Communication, self-expression, truth.
 
 **When balanced:** You speak your truth clearly and without apology, and you listen deeply to others.
@@ -129,8 +122,7 @@ The [chakra system](/energy/energy-body-101/) comes from ancient Indian traditio
 
 ---
 
-### 🟣 Third Eye Chakra (Ajna) — Between Eyebrows
-
+### Third Eye Chakra (Ajna) — Between Eyebrows
 **Governs:** Intuition, insight, imagination, vision.
 
 **When balanced:** You trust your intuition, see situations clearly, and feel connected to a sense of purpose.
@@ -141,7 +133,7 @@ The [chakra system](/energy/energy-body-101/) comes from ancient Indian traditio
 
 ---
 
-### ⚪ Crown Chakra (Sahasrara) — Top of Head
+### Crown Chakra (Sahasrara) — Top of Head
 
 **Governs:** Spiritual connection, higher purpose, transcendence.
 
@@ -153,12 +145,10 @@ The [chakra system](/energy/energy-body-101/) comes from ancient Indian traditio
 
 ---
 
-### 🔥 Four Techniques to Start Clearing Blockages
-
+### Four Techniques to Start Clearing Blockages
 ---
 
-### 🎵 Technique 1: Vibrational Healing — Sound and Mantra
-
+### Technique 1: Vibrational Healing — Sound and Mantra
 **The core practice:** Each chakra resonates with a specific sound frequency — a bija mantra, or "seed syllable." Chanting these sounds, even quietly, can shift stuck energy.
 
 - Root: **LAM** (deep, grounding hum)
@@ -173,8 +163,7 @@ Practice: sit comfortably. Start at the root. Chant LAM three times, feeling the
 
 ![](chakra-balancing-beginners-en-02_cleanup.png)
 
-### 🌈 Technique 2: Color Breathing and Visualization
-
+### Technique 2: Color Breathing and Visualization
 **The core practice:** Each chakra is associated with a color. Visualizing that color flowing through the corresponding area can shift energetic blockages in minutes.
 
 Lie down or sit comfortably. Close your eyes. Starting at the base of your spine, visualize a spinning wheel of **red** light. Breathe into it — three slow breaths, imagining the red becoming brighter, clearer, spinning more freely.
@@ -185,8 +174,7 @@ You'll know you've hit a stuck chakra when the color feels dim, the wheel feels 
 
 ---
 
-### 💎 Technique 3: Crystals and Aromatherapy
-
+### Technique 3: Crystals and Aromatherapy
 **The core practice:** Specific crystals and essential oils are associated with each chakra. Using them together during meditation or simply carrying a stone can anchor the intention to balance.
 
 | Chakra | Crystal | Essential Oil |
@@ -203,8 +191,7 @@ Place the crystal on the corresponding area of your body while lying down. Diffu
 
 ---
 
-### 🧘 Technique 4: Body Practice — Grounding and Movement
-
+### Technique 4: Body Practice — Grounding and Movement
 **The core practice:** Blocked energy often needs physical release — not just visualization, but movement.
 
 - **Root chakra grounding:** Stand barefoot on grass or earth. Feel the ground beneath you. Bend your knees slightly. Imagine roots extending from the soles of your feet into the earth. Five minutes of this resets the nervous system faster than almost anything else.
@@ -213,8 +200,7 @@ Place the crystal on the corresponding area of your body while lying down. Diffu
 
 ![](chakra-balancing-beginners-en-03_cleanup.png)
 
-#### 🧪 Quick Self-Check
-
+#### Quick Self-Check
 Before you start any practice:
 
 * Which chakra did you immediately recognize as "mine" — the one whose blocked description felt personal?
@@ -224,8 +210,7 @@ Before you start any practice:
 
 ---
 
-## 🛒 Tools to Build Your Daily Energy Practice
-
+## Tools to Build Your Daily Energy Practice
 Balancing your chakras doesn't require a full altar of tools. But a few well-chosen items make the practice easier to sustain:
 
 **A beginner's crystal set.** Seven tumbled stones — one for each chakra — runs about $15–$25 on Amazon or Etsy. Place them on your body during meditation, carry one that corresponds to your most blocked center, or keep them on your desk as a visual reminder.

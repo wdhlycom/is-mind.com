@@ -13,6 +13,18 @@ _vite-cache-stale/
 # local backup snapshots — never commit
 _backup-*/
 
+# project-local assistant data & working scratch — never commit
+.workbuddy/
+tmp/
+
+# one-off affiliate/ scraping scratch files — never commit
+*affiliate links.txt
+*affiliate-links-*.md
+Kasamba links.txt
+Kasamba-links-*.md
+psychicoz-*.json
+psychicoz-*.csv
+
 # logs
 *.log
 npm-log.txt

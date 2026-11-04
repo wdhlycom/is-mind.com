@@ -36,7 +36,7 @@ More recent work, especially by **Mario Mikulincer and Phillip Shaver** since th
 
 Researchers group attachment into four styles: one secure, three insecure. Most people aren't purely one style — but everyone has a dominant one.
 
-### 🟢 Secure attachment
+### Secure attachment
 
 **How it formed:** A caregiver who was consistently available and responsive. When you cried, someone came. When you were scared, someone steadied you. You learned that other people are a safe base, not a threat.
 
@@ -46,7 +46,7 @@ Researchers group attachment into four styles: one secure, three insecure. Most 
 
 **The catch:** Even securely attached people can be thrown by the right (or wrong) partner. Security is a *system* in motion, not a permanent state. Most secure people become less secure in a relationship with an avoidant partner, and most become more secure with another secure partner. The system responds to what it lives inside.
 
-### 🔵 Anxious (anxious-preoccupied) attachment
+### Anxious (anxious-preoccupied) attachment
 
 **How it formed:** A caregiver whose availability was inconsistent — sometimes warm, sometimes absent, often unpredictable. You learned that love had to be *earned* and *monitored*, because it could vanish at any moment.
 
@@ -56,7 +56,7 @@ Researchers group attachment into four styles: one secure, three insecure. Most 
 
 > If this sounds like you, we wrote a deeper guide: [Anxious Attachment: Why You Overthink Every Text and How to Feel More Secure](/psych/relationship/anxious-attachment/).
 
-### 🟠 Avoidant (dismissive-avoidant) attachment
+### Avoidant (dismissive-avoidant) attachment
 
 **How it formed:** A caregiver who was rejecting or unavailable when you expressed needs. You learned that needing people leads to disappointment — so the safest move is to stop needing them.
 
@@ -66,7 +66,7 @@ Researchers group attachment into four styles: one secure, three insecure. Most 
 
 > Sound familiar? Read more here: [When Your Partner Keeps Pulling Away: The Psychology Behind Avoidant Attachment](/psych/relationship/avoidant-partner/).
 
-### ⚫ Disorganized (fearful-avoidant) attachment
+### Disorganized (fearful-avoidant) attachment
 
 **How it formed:** A caregiver who was a source of both comfort *and* fear — often in homes with abuse, neglect, or chronic unpredictability. The person you ran *to* for safety was also the person you needed to run *from.*
 
@@ -153,3 +153,19 @@ Your attachment style explains a lot about why you love the way you do. But it d
 The map is also not the territory. Attachment theory is a useful simplification of a much messier reality. People change, partners change, the same person can show different patterns in different decades, and the framework's real value is the questions it gives you, not the answers. If a question is "what is my system doing right now?" the framework is genuinely useful. If a question is "what should I do with my life?" the framework is a small part of the answer, not the whole thing.
 
 *Explore the rest of this cluster: [Anxious Attachment](/psych/relationship/anxious-attachment/) · [Avoidant Attachment](/psych/relationship/avoidant-partner/) · [Attachment Theory in 5 Minutes](/psych/book-insights/attached/) · [Carl Jung and the Shadow Self](/psych/shadow-work/carl-jung-shadow/) · [The Adlerian Idea That Cuts Your Emotional Baggage in Half](/psych/book-insights/courage-to-be-disliked/) — same material, different doors.*
+
+---
+
+## References
+
+1. Bowlby, J. (1969). *Attachment and Loss, Vol. 1: Attachment*. New York: Basic Books.
+
+2. Ainsworth, M. D. S., Blehar, M. C., Waters, E., & Wall, S. (1978). *Patterns of Attachment: A Psychological Study of the Strange Situation*. Hillsdale, NJ: Lawrence Erlbaum.
+
+3. Hazan, C., & Shaver, P. (1987). Romantic love conceptualized as an attachment process. *Journal of Personality and Social Psychology, 52*(3), 511–524. https://doi.org/10.1037/0022-3514.52.3.511
+
+4. Main, M., & Hesse, E. (1990). Parents' unresolved traumatic experiences are related to infant disorganized attachment status. In M. T. Greenberg, D. Cicchetti, & E. M. Cummings (Eds.), *Attachment in the Preschool Years* (pp. 161–182). University of Chicago Press.
+
+5. Mikulincer, M., & Shaver, P. R. (2007). *Attachment in Adulthood: Structure, Dynamics, and Change*. New York: Guilford Press.
+
+6. Levine, A., & Heller, R. (2010). *Attached: The New Science of Adult Attachment and How It Can Help You Find—and Keep—Love*. New York: TarcherPerigee.

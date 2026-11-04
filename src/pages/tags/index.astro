@@ -1,34 +1,40 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
-import { urlFromId } from '../../utils/entry-url';
+import { urlFromId, kindFromId } from '../../utils/entry-url';
+import { slugify } from '../../utils/slugify';
 
 interface TagInfo {
   tag: string;
+  slug: string;
   count: number;
   urls: { title: string; url: string }[];
 }
 
 const all = await getCollection('pages');
 
-// Aggregate tags from all articles (skip hidden items / drafts).
-const tagMap = new Map<string, { titles: string[]; urls: string[] }>();
+// Aggregate tags from all ARTICLES only (skip sections, basics, drafts).
+// The key is the slugified tag so it matches /tags/[tag]/ exactly.
+const tagMap = new Map<string, { tag: string; titles: string[]; urls: string[] }>();
 for (const entry of all) {
-  if (entry.data?.draft) continue;
+  if (kindFromId(entry.id) !== 'article' || entry.data?.draft) continue;
   const tags = (entry.data?.tags as unknown[]) ?? [];
   if (!Array.isArray(tags)) continue;
   for (const t of tags) {
     if (typeof t !== 'string' || !t.trim()) continue;
-    const k = t.toLowerCase().trim();
-    if (!tagMap.has(k)) tagMap.set(k, { titles: [], urls: [] });
+    const k = slugify(t);
+    if (!k) continue;
+    if (!tagMap.has(k)) tagMap.set(k, { tag: t.trim(), titles: [], urls: [] });
     const bag = tagMap.get(k)!;
     bag.titles.push(entry.data?.title ?? entry.id);
     bag.urls.push(urlFromId(entry.id));
   }
 }
 
+// Every tag now has a landing page (bookmark tags below threshold are noindex),
+// so the index lists them all — no dead links.
 const tags: TagInfo[] = [...tagMap.entries()]
-  .map(([tag, v]) => ({ tag, count: v.titles.length, urls: v.titles.map((t, i) => ({ title: t, url: v.urls[i] })) }))
+  .map(([slug, v]) => ({ tag: v.tag, slug, count: v.titles.length, urls: v.titles.map((t, i) => ({ title: t, url: v.urls[i] })) }))
   .sort((a, b) => b.count - a.count || a.tag.localeCompare(b.tag));
 
 const title = 'Tags & Topics';
@@ -135,7 +141,7 @@ const desc = 'Browse every tag on is-mind.com — tarot, shadow work, astrology,
 
       <div class="tags-cloud">
         {tags.map((t) => (
-          <a class="tag-pill" href={`#tag-${encodeURIComponent(t.tag)}`}>
+          <a class="tag-pill" href={`/tags/${t.slug}/`}>
             #{t.tag} <span class="count">{t.count}</span>
           </a>
         ))}
@@ -144,7 +150,7 @@ const desc = 'Browse every tag on is-mind.com — tarot, shadow work, astrology,
       <div class="tags-divider">All articles by topic</div>
 
       {tags.map((t) => (
-        <div class="tag-row" id={`tag-${encodeURIComponent(t.tag)}`}>
+        <div class="tag-row" id={`tag-${t.slug}`}>
           <h3>#{t.tag} <span style="color: rgba(232,164,176,0.55); font-weight: 400; font-size: 0.85rem;">({t.count} {t.count === 1 ? 'article' : 'articles'})</span></h3>
           <div class="tag-articles">
             {t.urls.map((a) => (

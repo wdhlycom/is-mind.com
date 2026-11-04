@@ -18,6 +18,8 @@ CONTROLLED_TAGS = {
     'astrology basics', 'zodiac compatibility', 'venus retrograde',
     'planetary transits', 'dream interpretation', 'angel numbers',
     'psychic site reviews',
+    # The Unautomatable Self 板块级主题词（2026-10-05 登记）
+    'ai', 'self-awareness', 'dark triad', 'empathy',
 }
 
 # 公共契约：作者 ↔ persona

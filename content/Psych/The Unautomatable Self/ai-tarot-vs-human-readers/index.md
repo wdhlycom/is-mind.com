@@ -4,7 +4,7 @@ author: "Sage Mercer"
 date: "2026-09-05"
 tags:
   - ai
-  - tarot
+  - tarot for beginners
   - intuition
 directory: "the-unautomatable-self"
 affiliateTopic: "tarot"

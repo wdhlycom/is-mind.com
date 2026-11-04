@@ -161,3 +161,13 @@ If you've stopped trusting your own memory and want a second opinion from someon
 For a different angle on what's happening in the relationship — patterns you might be too close to see — <a href="https://psychicoz.com/psychics/love-relationship-psychic-readers?a_aid=3b186vp94x73d&a_bid=5dd1df23" target="_blank" rel="sponsored nofollow noopener">browse vetted love and relationship psychic readers on Psychicoz</a>.
 
 If what you've been experiencing is heavy enough that the strategies above don't feel like enough on their own, please talk to a licensed therapist. Patterns like this are exactly what they're trained to help with. You don't have to sort it out alone.
+
+---
+
+## References
+
+1. Stern, R. (2018). *The Gaslight Effect: How to Spot and Survive the Hidden Manipulation Others Use to Control Your Life*. New York: Harmony Books.
+
+2. Kahneman, D. (2011). *Thinking, Fast and Slow*. New York: Farrar, Straus and Giroux.
+
+3. Cukor, G. (Director). (1944). *Gaslight* [Film]. Metro-Goldwyn-Mayer.

@@ -147,3 +147,15 @@ Because the version of them you fell for shows up right when you're about to go.
 ---
 
 *This article is part of our relationship cluster. Start with [Attachment Styles: The 4 Ways We Love](/psych/relationship/attachment-styles/), or read [Gaslighting](/psych/relationship/gaslighting/) to understand the control tactics that often accompany narcissism.*
+
+---
+
+## References
+
+1. American Psychiatric Association. (2013). *Diagnostic and Statistical Manual of Mental Disorders* (5th ed.). Washington, DC: American Psychiatric Publishing.
+
+2. Campbell, W. K., & Miller, J. D. (Eds.). (2011). *The Handbook of Narcissism and Narcissistic Personality Disorder: Theoretical Approaches, Empirical Findings, and Treatments*. Hoboken, NJ: John Wiley & Sons.
+
+3. Durvasula, R. (2019). *"Don't You Know Who I Am?": How to Stay Sane in an Era of Narcissism, Entitlement, and Incivility*. New York: Post Hill Press.
+
+4. Kahneman, D. (2011). *Thinking, Fast and Slow*. New York: Farrar, Straus and Giroux.

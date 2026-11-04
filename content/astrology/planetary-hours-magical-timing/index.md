@@ -60,8 +60,7 @@ and you can learn to work with it.
 
 ---
 
-### 🌌 As Above, So Below
-
+### As Above, So Below
 The Hermetic principle — "as above, so below" — isn't poetry. It's a functional statement about correspondence: the patterns of the cosmos are reflected in the patterns of daily life. The sun rises. The moon waxes and wanes. The planets trace their orbits. And within those rhythms, specific moments carry specific energetic qualities.
 
 > The planetary hours system is based on a simple observation: the seven classical planets — Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon — govern time in a repeating sequence that begins anew each day at sunrise. The first hour of each day belongs to the planet that rules that day. Sunday starts with the Sun. Monday with the Moon. Tuesday with Mars. And so on, through the week, in an unbroken chain that's been calculated for millennia.
@@ -70,8 +69,7 @@ The system doesn't require belief in astrology. It requires willingness to exper
 
 ![](planetary-hours-magical-timing-en-01_cleanup.png)
 
-### 🕰️ How Planetary Hours Actually Work
-
+### How Planetary Hours Actually Work
 A planetary "hour" isn't sixty minutes. It's one-twelfth of the time between sunrise and sunset (for day hours) or sunset and sunrise (for night hours). In summer, day hours are longer. In winter, they're shorter. **The system adjusts to the actual rhythm of daylight where you are.**
 
 Each day begins at sunrise with the hour of the planet that rules that day. The sequence then follows the [Chaldean order](/astrology/astrology-101-sun-moon-rising/) — Saturn → Jupiter → Mars → Sun → Venus → Mercury → Moon — cycling continuously through day and night.
@@ -82,11 +80,10 @@ You don't need to calculate this by hand. Apps like Hours, Planetary Times, and 
 
 ---
 
-### 🔥 The Seven Planetary Hours — Energy and Action Guide
-
+### The Seven Planetary Hours — Energy and Action Guide
 ---
 
-### ☀️ Hour of the Sun
+### Hour of the Sun
 
 **Planetary energy:** Vitality, self-expression, leadership, visibility, personal power.
 
@@ -98,8 +95,7 @@ The Sun hour is when you are most radiant — when your presence carries weight 
 
 ---
 
-### 🌙 Hour of the Moon
-
+### Hour of the Moon
 **Planetary energy:** Intuition, emotion, receptivity, the inner world, the body's quiet signals.
 
 The Moon hour is when the rational mind softens and the felt sense sharpens. This is the hour for **listening inward:** meditation, journaling, dream recall, tarot pulls, anything that requires you to receive rather than project.
@@ -110,8 +106,7 @@ The Moon hour is when the rational mind softens and the felt sense sharpens. Thi
 
 ![](planetary-hours-magical-timing-en-02_cleanup.png)
 
-### ☿ Hour of Mercury
-
+### Hour of Mercury
 **Planetary energy:** Communication, intellect, learning, commerce, travel, technology.
 
 The Mercury hour is when your mind is fastest, your words are clearest, and information flows most freely. This is the hour for **thinking and connecting:** writing, editing, emails that matter, negotiations, learning something new, signing contracts.
@@ -122,8 +117,7 @@ The Mercury hour is when your mind is fastest, your words are clearest, and info
 
 ---
 
-### ♀ Hour of Venus
-
+### Hour of Venus
 **Planetary energy:** Love, beauty, harmony, pleasure, attraction, social grace.
 
 The Venus hour is when connection flows, when you're most magnetic, when beauty and pleasure feel accessible rather than frivolous. This is the hour for **relationships and self-care:** dates, difficult conversations that need to stay kind, creative work, anything involving aesthetics.
@@ -134,8 +128,7 @@ The Venus hour is when connection flows, when you're most magnetic, when beauty 
 
 ---
 
-### ♂ Hour of Mars
-
+### Hour of Mars
 **Planetary energy:** Action, courage, drive, assertion, physical power, confrontation.
 
 The Mars hour is when your will is sharpest and your tolerance for passivity is lowest. This is the hour for **doing the hard thing:** workouts, difficult conversations you've been avoiding, competitive situations, anything that requires you to push through resistance.
@@ -146,8 +139,7 @@ The Mars hour is when your will is sharpest and your tolerance for passivity is 
 
 ---
 
-### ♃ Hour of Jupiter
-
+### Hour of Jupiter
 **Planetary energy:** Expansion, abundance, optimism, wisdom, long-term vision.
 
 The Jupiter hour is when your perspective widens and possibility feels real. This is the hour for **thinking big:** strategic planning, vision boarding, learning something expansive, making decisions that affect your long-term trajectory.
@@ -158,8 +150,7 @@ The Jupiter hour is when your perspective widens and possibility feels real. Thi
 
 ---
 
-### ♄ Hour of Saturn
-
+### Hour of Saturn
 **Planetary energy:** Discipline, structure, responsibility, patience, mastery through repetition.
 
 The Saturn hour is when focus sharpens and distractions fade. This is the hour for **doing the work:** the task you've been avoiding, the practice session, the budget review, the difficult commitment that requires showing up when motivation is absent.
@@ -170,8 +161,7 @@ The Saturn hour is when focus sharpens and distractions fade. This is the hour f
 
 ![](planetary-hours-magical-timing-en-03_cleanup.png)
 
-### 🧭 How to Apply This Without Obsessing
-
+### How to Apply This Without Obsessing
 You don't need to schedule your entire life around planetary hours. Most people who use this system pick **one or two key activities** and time them deliberately. The rest of the day unfolds on its own.
 
 **The minimalist approach — three applications:**
@@ -182,8 +172,7 @@ You don't need to schedule your entire life around planetary hours. Most people 
 
 ---
 
-#### 🧪 Quick Self-Check
-
+#### Quick Self-Check
 For the next week, try this:
 
 * Download a planetary hours app (Hours, Planetary Times, or Time Nomad).
@@ -196,8 +185,7 @@ For the next week, try this:
 
 ---
 
-## 🛒 Tools for Working With Planetary Time
-
+## Tools for Working With Planetary Time
 You don't need much to work with planetary hours. One app and maybe one physical tool are enough:
 
 **A planetary hours app.** Hours (iOS) and Time Nomad (iOS/Android) are the two best options — clean interfaces, automatic local calculation, no esoteric clutter. Both are free with optional paid upgrades.

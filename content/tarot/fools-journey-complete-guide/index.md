@@ -35,8 +35,7 @@ This guide walks the whole road, card by card. Not as a dictionary — as a map.
 ![A young man at a kitchen table at midnight with the Tower tarot card face-up in front of him, half laughing](fools-journey-complete-guide-01.png)
 
 
-### 🗺️ The Three Acts of the Journey
-
+### The Three Acts of the Journey
 The 22 Major Arcana are numbered 0–21, and they're not random. They tell a story in three acts — the same three-act structure you'll find in every myth, every hero's journey, every meaningful life.
 
 **Act One — Innocence (Cards 0–7):** The Fool leaves the known world and learns the rules of the game. This is the phase of building an ego — discovering who you are, what you can do, and how the world works. It's the first half of life, and it's necessary.
@@ -49,8 +48,7 @@ The 22 Major Arcana are numbered 0–21, and they're not random. They tell a sto
 
 ---
 
-### 🎒 Act One — Innocence (0–7)
-
+### Act One — Innocence (0–7)
 ### 0 · The Fool — The Leap Before the Road
 
 **Archetype:** The Beginner. The Leap of Faith. The part of you that starts before it knows how to finish.
@@ -154,8 +152,7 @@ Two sphinxes pull the Chariot in opposite directions, and the driver holds them 
 
 ---
 
-### ⚔️ Act Two — Descent (8–14)
-
+### Act Two — Descent (8–14)
 ### 8 · Strength — The Lion That Learns Gentleness
 
 **Archetype:** The Tamer. Compassion. Raw instinct made conscious.
@@ -240,8 +237,7 @@ An angel pours water between two cups, endlessly, without spilling — the image
 
 ---
 
-### 🔥 Act Three — Integration (15–21)
-
+### Act Three — Integration (15–21)
 ### 15 · The Devil — The Chain You Believed Was Real
 
 **Archetype:** The Shadow unmasked. Addiction. The comfortable prison.
@@ -327,8 +323,7 @@ A figure dances inside a wreath, holding the tools of all four suits — every e
 
 **The shadow:** The false completion — mistaking one stage of the journey for the final destination.
 
-### 🧭 Finding Your Place on the Journey
-
+### Finding Your Place on the Journey
 You don't need a reading to locate yourself. The journey has recognizable signposts:
 
 **If you're in Act One:** Your life is about building — identity, career, relationships. The lessons are about will and structure. Ask: *What am I building, and for whom?*
@@ -339,8 +334,7 @@ You don't need a reading to locate yourself. The journey has recognizable signpo
 
 ---
 
-#### 🧪 Quick Self-Check
-
+#### Quick Self-Check
 * Which card do you keep pulling — or keep avoiding? That's the chapter you're in.
 * Where are you in the three acts — building, descending, or integrating?
 * If your life right now were one Major Arcana card, which would it be?
@@ -348,8 +342,7 @@ You don't need a reading to locate yourself. The journey has recognizable signpo
 
 ---
 
-## 🛒 Tools for Walking the Journey
-
+## Tools for Walking the Journey
 The journey is ancient, but the tools are affordable:
 
 **A Rider-Waite-Smith deck.** The gold standard for studying the Major Arcana — every symbol is deliberate, every color carries meaning. Most study guides and card meanings assume the RWS imagery, so starting there makes everything else easier. Under $25 on Amazon.

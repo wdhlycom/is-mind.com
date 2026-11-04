@@ -56,8 +56,7 @@ can't compete with a notification.
 
 ---
 
-## 🌅 Why Mornings Matter
-
+## Why Mornings Matter
 The transition from sleep to waking is neurologically unique. In the first ten to fifteen minutes after waking, your brain is still in a **hypnopompic state** — the boundary between dreaming and consciousness. The prefrontal cortex, responsible for logic and self-censorship, hasn't fully come online yet.
 
 > Carl Jung called this liminal state the gateway to the unconscious. Modern sleep science calls it the period of highest theta-wave activity outside of deep meditation. Either way, the scientific and spiritual traditions agree: the minutes after waking are when your [intuitive voice](/tarot/science-of-intuition/) is most accessible.
@@ -66,8 +65,7 @@ The problem is what most of us do instead. We reach for a device that floods the
 
 ---
 
-## 🔥 The Three Rituals
-
+## The Three Rituals
 ### 1️⃣ The Two-Minute Lie-In
 
 **The core answer:** Stay in bed for two minutes after waking, before reaching for anything. Place one hand on your chest and one on your stomach. Breathe. Notice whatever arises — images, feelings, fragments of dreams, a word, a color. Don't interpret. Just receive.
@@ -84,8 +82,7 @@ After a week of this, you'll start catching things you've been missing — conne
 
 ![](day06-morning-rituals-02_cleanup.png)
 
-### 📓 The Five-Minute Morning Pages
-
+### The Five-Minute Morning Pages
 **The core answer:** Before you do anything else — before coffee, before news, before anyone else's thoughts — write three pages by hand. Don't edit. Don't judge. Don't reread. The goal isn't good writing. The goal is clearing the channel.
 
 Julia Cameron popularized this practice in *The Artist's Way,* and it's become a staple for creators and leaders for one reason: **it works.** Morning pages function as a brain dump — you're emptying the surface-level noise so the deeper signals can rise.
@@ -103,8 +100,7 @@ Of course, some people hate writing. If that's you, a voice memo works — same 
 
 ![](day06-morning-rituals-03_cleanup.png)
 
-### 🔮 The One-Card Pull
-
+### The One-Card Pull
 **The core answer:** Pull a single tarot or oracle card each morning. Don't look up the meaning. Don't ask a specific question. Just pull the card, look at the image, and notice what part of the image your eye goes to first. That's your message for the day.
 
 If you don't have a tarot deck, any card will work — an affirmation deck, a set of inspiring images, even opening a book to a random page. The tool doesn't matter. The ritual does.
@@ -123,8 +119,7 @@ At the end of the day, look back at the word you wrote. Nine times out of ten, i
 
 ---
 
-#### 🧪 Quick Self-Check
-
+#### Quick Self-Check
 Before you try any of these, ask yourself:
 
 * What's the first thing I reach for when I wake up?
@@ -135,8 +130,7 @@ Before you try any of these, ask yourself:
 
 ---
 
-## 🔮 When You Want to Deepen the Practice
-
+## When You Want to Deepen the Practice
 These three rituals build the foundation. But sometimes you need a second set of eyes — someone trained to read the patterns you're too close to see.
 
 A skilled psychic reader can help you identify which intuitive signals you've been dismissing and how to trust them more reliably. <a href="https://wmorajmp.com/?pageName=home&siteId=oranum&subSiteId=tarot&prm[psid]=HuMaster&prm[pstool]=606_1&prm[topic]=Live&prm[psprogram]=revs&prm[campaign_id]=&subAffId=" target="_blank" rel="sponsored nofollow noopener">Oranum</a> screens every reader through a **live demonstration reading** before they accept paid clients. Their refund policy is clear: if it doesn't feel right, ask for your money back within twenty-four hours. Your first session costs less than lunch. No subscription, no strings.

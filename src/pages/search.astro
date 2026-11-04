@@ -1,0 +1,173 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+import { urlFromId, kindFromId } from '../utils/entry-url';
+
+// Build a search index of every article at build time. We only index real
+// articles (kindFromId === 'article'), skip drafts, and capture the fields a
+// reader would actually search on: title, summary, tags, and the body text.
+const all = await getCollection('pages');
+
+const index = all
+  .filter((e) => kindFromId(e.id) === 'article' && !e.data.draft)
+  .map((e) => ({
+    title: (e.data.title ?? '').toString(),
+    summary: (e.data.summary ?? e.data.description ?? '').toString(),
+    tags: Array.isArray(e.data.tags) ? (e.data.tags as string[]) : [],
+    url: urlFromId(e.id),
+    // Strip markdown noise so the raw body is searchable text.
+    body: (e.body ?? '')
+      .replace(/```[\s\S]*?```/g, ' ')
+      .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
+      .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+      .replace(/[#>*`_~-]+/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim(),
+  }));
+
+const indexJson = JSON.stringify(index).replace(/</g, '\\u003c');
+
+const title = 'Search';
+const desc = 'Search every article on is-mind.com — tarot, astrology, energy, shadow work and more.';
+---
+<BaseLayout title={title} description={desc}>
+  <style is:global>
+    .search-page { padding: 6rem 1.25rem 4rem; min-height: 70vh; }
+    .search-inner { max-width: 780px; margin: 0 auto; }
+    .search-title {
+      font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 700;
+      font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin: 0 0 .6rem;
+      background: linear-gradient(90deg, #F3E5AB, #e8a4c2 45%, #E8A4B0);
+      -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .search-sub {
+      font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic;
+      font-size: 1.05rem; color: rgba(220, 210, 190, 0.7); margin: 0 0 1.8rem;
+    }
+    .search-box {
+      position: relative; display: flex; align-items: center; gap: .6rem;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(232,164,176,0.35);
+      border-radius: 999px; padding: .35rem .45rem .35rem 1.3rem;
+      box-shadow: 0 0 22px rgba(232,164,176,0.12);
+    }
+    .search-box input {
+      flex: 1; background: transparent; border: none; outline: none;
+      color: #fff; font-size: 1rem; padding: .6rem 0;
+    }
+    .search-box input::placeholder { color: rgba(255,255,255,0.45); }
+    .search-box svg { color: rgba(232,164,176,0.8); flex-shrink: 0; }
+    .search-count { color: rgba(220,210,190,0.6); font-size: .85rem; margin: 1rem 0 .4rem; }
+    .search-result {
+      display: block; text-decoration: none;
+      padding: 1rem 1.2rem; border-radius: 14px; margin-bottom: .8rem;
+      background: rgba(255,255,255,0.03);
+      box-shadow: 0 0 0 1px rgba(255,255,255,0.06) inset;
+      transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
+    }
+    .search-result:hover {
+      transform: translateX(3px); background: rgba(232,164,176,0.10);
+      box-shadow: 0 0 0 1px rgba(232,164,176,0.30) inset, 0 0 18px rgba(232,164,176,0.18);
+    }
+    .search-result h3 {
+      margin: 0 0 .35rem; font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.05rem; color: #F3E5AB; letter-spacing: .02em;
+    }
+    .search-result p { margin: 0 0 .45rem; color: rgba(220,210,190,0.72); font-size: .88rem; line-height: 1.5; }
+    .search-result .sr-tags { display: flex; flex-wrap: wrap; gap: .3rem; }
+    .search-result .sr-tag {
+      font-size: .7rem; color: #e8a4c2; background: rgba(232,164,176,0.10);
+      padding: .12rem .5rem; border-radius: 999px;
+    }
+    .search-empty { color: rgba(220,210,190,0.6); font-size: .95rem; padding: 2rem 0; text-align: center; }
+
+    html:not(.dark) .search-box { background: rgba(255,255,255,0.6); border-color: rgba(154,118,20,0.35); }
+    html:not(.dark) .search-box input { color: #2a2440; }
+    html:not(.dark) .search-box input::placeholder { color: rgba(42,36,64,0.5); }
+    html:not(.dark) .search-sub { color: #5b5470; }
+    html:not(.dark) .search-result { background: rgba(255,255,255,0.6); }
+    html:not(.dark) .search-result h3 { color: #7c3aed; }
+    html:not(.dark) .search-result p { color: #5a5478; }
+    html:not(.dark) .search-result .sr-tag { color: #9a7614; background: rgba(154,118,20,0.1); }
+    html:not(.dark) .search-empty { color: #5b5470; }
+  </style>
+
+  <section class="search-page">
+    <div class="search-inner">
+      <h1 class="search-title">Search</h1>
+      <p class="search-sub">Type a word, a topic, or a question — results appear instantly.</p>
+
+      <div class="search-box">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+        </svg>
+        <input type="text" id="search-input" placeholder="Search tarot, shadow work, attachment..." autocomplete="off" />
+      </div>
+
+      <div class="search-count" id="search-count"></div>
+      <div id="search-results"></div>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      var INDEX = JSON.parse(document.getElementById('search-data').textContent);
+      var input = document.getElementById('search-input');
+      var results = document.getElementById('search-results');
+      var count = document.getElementById('search-count');
+
+      // Read ?q= from the URL (the nav form sends here via GET).
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get('q') || params.get('search') || '';
+      if (q) input.value = q;
+
+      function norm(s) { return (s || '').toLowerCase().replace(/[^\w\s]+/g, ' '); }
+
+      function run() {
+        var query = norm(input.value).trim();
+        var terms = query.split(/\s+/).filter(Boolean);
+        var out;
+        if (!terms.length) {
+          out = [];
+          count.textContent = '';
+        } else {
+          out = INDEX.filter(function (item) {
+            var hay = norm(item.title + ' ' + item.summary + ' ' + item.tags.join(' ') + ' ' + item.body);
+            return terms.every(function (t) { return hay.indexOf(t) !== -1; });
+          });
+          count.textContent = out.length + (out.length === 1 ? ' result' : ' results');
+        }
+
+        if (!out.length) {
+          results.innerHTML = terms.length
+            ? '<div class="search-empty">No matches. Try a shorter or different word.</div>'
+            : '';
+          return;
+        }
+
+        results.innerHTML = out.map(function (item) {
+          var tags = (item.tags || []).slice(0, 4).map(function (t) {
+            return '<span class="sr-tag">' + t.replace(/[<>&]/g, function (c) { return { '<': '&lt;', '>': '&gt;', '&': '&amp;' }[c]; }) + '</span>';
+          }).join('');
+          var title = item.title.replace(/[<>&]/g, function (c) { return { '<': '&lt;', '>': '&gt;', '&': '&amp;' }[c]; });
+          var summary = item.summary.replace(/[<>&]/g, function (c) { return { '<': '&lt;', '>': '&gt;', '&': '&amp;' }[c]; });
+          return '<a class="search-result" href="' + item.url + '">' +
+            '<h3>' + title + '</h3>' +
+            (summary ? '<p>' + summary + '</p>' : '') +
+            (tags ? '<div class="sr-tags">' + tags + '</div>' : '') +
+            '</a>';
+        }).join('');
+      }
+
+      var debounce;
+      input.addEventListener('input', function () {
+        clearTimeout(debounce);
+        debounce = setTimeout(run, 120);
+      });
+
+      run();
+    })();
+  </script>
+
+  <script type="application/json" id="search-data" is:inline set:html={indexJson}></script>
+</BaseLayout>

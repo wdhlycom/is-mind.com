@@ -116,3 +116,17 @@ Sometimes life does the work—an unusually steady partner, years of therapy, a 
 ---
 
 *More in this cluster: [Attachment Styles](/psych/relationship/attachment-styles/) · [Avoidant Attachment](/psych/relationship/avoidant-partner/) · [Attachment Theory in 5 Minutes](/psych/book-insights/attached/) · [Carl Jung and the Shadow Self](/psych/shadow-work/carl-jung-shadow/) — same material, different door*
+
+---
+
+## References
+
+1. Bowlby, J. (1969). *Attachment and Loss, Vol. 1: Attachment*. New York: Basic Books.
+
+2. Ainsworth, M. D. S., Blehar, M. C., Waters, E., & Wall, S. (1978). *Patterns of Attachment: A Psychological Study of the Strange Situation*. Hillsdale, NJ: Lawrence Erlbaum.
+
+3. Hazan, C., & Shaver, P. (1987). Romantic love conceptualized as an attachment process. *Journal of Personality and Social Psychology, 52*(3), 511–524. https://doi.org/10.1037/0022-3514.52.3.511
+
+4. Mikulincer, M., & Shaver, P. R. (2007). *Attachment in Adulthood: Structure, Dynamics, and Change*. New York: Guilford Press.
+
+5. Mikulincer, M., & Shaver, P. R. (2016). *Attachment in Adulthood: Structure, Dynamics, and Change* (2nd ed.). New York: Guilford Press.

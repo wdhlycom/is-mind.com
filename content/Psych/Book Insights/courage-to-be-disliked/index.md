@@ -109,3 +109,11 @@ If the second line is someone else's name, you've just been given back a small p
 Adler isn't telling anyone to become unshakable. He's saying something simpler: **you have a finite amount of weight you can carry. Someone else's luggage doesn't belong on your back.**
 
 *Core idea from Ichiro Kishimi and Fumitake Koga, The Courage to Be Disliked (2013). The book also explores Adlerian concepts including teleology, lifestyle, social interest, and horizontal vs. vertical relationships. For a deeper Jungian counterpart to the "what you keep carrying" idea, see [Carl Jung and the Shadow Self](/psych/shadow-work/carl-jung-shadow/).*
+
+---
+
+## References
+
+1. Adler, A. (1927). *Understanding Human Nature* (W. B. Wolfe, Trans.). New York: Greenberg.
+
+2. Kishimi, I., & Koga, F. (2013). *The Courage to Be Disliked: How to Free Yourself, Change Your Life, and Achieve Real Happiness* (Japanese edition; English trans. 2018). New York: Atria Books.

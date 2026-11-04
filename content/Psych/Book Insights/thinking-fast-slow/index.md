@@ -137,3 +137,13 @@ If you've caught yourself defending a decision you can't fully explain, <a href=
 You can also <a href="https://psychicoz.com/?a_aid=3b186vp94x73d" target="_blank" rel="sponsored nofollow noopener">browse readers on Psychicoz</a> if you want a different angle on a decision you're too close to.
 
 *Core insight from Daniel Kahneman, Thinking, Fast and Slow. The book also unpacks anchoring, loss aversion, regression to the mean, and dozens of other cognitive quirks worth knowing about.*
+
+---
+
+## References
+
+1. Kahneman, D. (2011). *Thinking, Fast and Slow*. New York: Farrar, Straus and Giroux.
+
+2. Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. *Science, 185*(4157), 1124–1131. https://doi.org/10.1126/science.185.4157.1124
+
+3. Klein, G. (2007). Performing a project premortem. *Harvard Business Review, 85*(9), 18–19.
