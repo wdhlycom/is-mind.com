@@ -43,7 +43,7 @@ She stopped talking. The pattern had just named itself.
 
 ### The Real Reason You Keep Ending Up Here
 
-**The core answer:** You're not attracting the same type of person by accident. You're drawn to what feels familiar — and what feels familiar is often what hurt you first.
+You're not attracting the same type of person by accident. You're drawn to what feels familiar — and what feels familiar is often what hurt you first.
 
 > Attachment theory, first developed by John Bowlby and Mary Ainsworth, identified that the way we bond with primary caregivers in childhood shapes our adult relationship patterns. If love felt unpredictable, you may be drawn to unpredictability. If love had to be earned through performance, you may be drawn to people who keep you performing. The pattern isn't who you're choosing — it's what your nervous system recognizes as "home."
 
@@ -59,9 +59,7 @@ People love to give this advice: "You just need to pick a different type. Stop g
 
 Here's why: the "nice guy" who's consistent, emotionally available, and genuinely interested doesn't feel like home. He feels *wrong.* Boring. Too easy. Like something's missing. **That missing thing is the anxiety.** Your nervous system has confused anxiety with love for so long that its absence feels like a void.
 
-> Carl Jung wrote that until you make the unconscious conscious, it will direct your life and you will call it fate. The partner you keep choosing isn't fate. It's an unconscious pattern running on a loop — and loops can be interrupted once they're seen.
-
-> *Those who cannot remember the past are condemned to repeat it.* — George Santayana
+I'll say the part most people won't: what you keep calling "fate" is a pattern running on a loop you never got to see clearly. And a loop, once it's seen, can be interrupted.
 
 ![](day18-same-type-partner-01.png)
 
@@ -69,7 +67,7 @@ Here's why: the "nice guy" who's consistent, emotionally available, and genuinel
 
 ### Pattern #1: The Pursuer and the Distancer
 
-**The core answer:** One person chases. One person withdraws. The pursuer feels abandoned. The distancer feels suffocated. Both are replaying childhood dynamics — just from opposite sides of the same wound.
+One person chases. One person withdraws. The pursuer feels abandoned. The distancer feels suffocated. Both are replaying childhood dynamics — just from opposite sides of the same wound.
 
 This is the most common toxic cycle. The pursuer experienced inconsistent love as a child and learned to chase. The distancer experienced engulfing or intrusive love and learned to retreat. They find each other because their wounds fit together like puzzle pieces. Neither is the villain. Both are unconscious.
 
@@ -79,7 +77,7 @@ This is the most common toxic cycle. The pursuer experienced inconsistent love a
 
 ### Pattern #2: The Fixer and the Project
 
-**The core answer:** You're drawn to people who need saving — not because you're a good person, but because fixing others lets you avoid fixing yourself.
+You're drawn to people who need saving — not because you're a good person, but because fixing others lets you avoid fixing yourself.
 
 The fixer finds partners who are struggling — career, mental health, addiction, the aftermath of a bad relationship. The fixer pours everything into helping them, and in doing so, avoids looking at their own unaddressed pain. The relationship feels meaningful because it's intense. But intensity isn't intimacy. It's distraction.
 
@@ -89,7 +87,7 @@ The fixer finds partners who are struggling — career, mental health, addiction
 
 ### Pattern #3: The Familiar Wound
 
-**The core answer:** You choose partners who recreate your earliest relational wound — not because you're a masochist, but because your psyche is trying to resolve it. You keep hoping that *this time* the unavailable person will show up. *This time* the critical person will accept you. *This time* you'll finally be enough.
+You choose partners who recreate your earliest relational wound — not because you're a masochist, but because your psyche is trying to resolve it. You keep hoping that *this time* the unavailable person will show up. *This time* the critical person will accept you. *This time* you'll finally be enough.
 
 But the unavailable person never shows up. The critical person never accepts you. Because the wound can't be healed by the person who resembles the one who caused it. **It can only be healed by you — by recognizing the pattern and choosing differently.**
 
@@ -97,22 +95,15 @@ But the unavailable person never shows up. The critical person never accepts you
 
 ### Pattern #4: The Overcorrection
 
-**The core answer:** You've been hurt by a specific type, so you overcorrect — choosing someone who's the complete opposite. But opposites aren't necessarily healthy. They're just opposite.
+You've been hurt by a specific type, so you overcorrect — choosing someone who's the complete opposite. But opposites aren't necessarily healthy. They're just opposite.
 
 After a chaotic relationship, you choose someone who's "stable" — but stable turns out to mean emotionally shut down. After someone controlling, you choose someone who's "laid back" — but laid back turns out to mean indifferent. **The overcorrection doesn't break the pattern. It just flips the polarity.**
 
 ---
 
-#### Quick Self-Check
+Look at your last three relationships — the significant ones. What did all three feel like in the beginning? Name the feeling, not the person. What did all three feel like at the end? And here's the one that stings: what quality did all three share that you told yourself you were "done with" after the first one?
 
-Look at your last three relationships — significant ones. Ask yourself:
-
-* What did all three feel like in the beginning? Name the feeling, not the person.
-* What did all three feel like at the end? Same question.
-* What quality did all three share that I told myself I was "done with" after the first one?
-* If my best friend described my relationship history as if it were their own, what would I tell them?
-
-**The pattern isn't hiding. You're just too close to see it.**
+The pattern isn't hiding. You're just too close to see it.
 
 ![](day18-same-type-partner-03.png)
 

@@ -72,7 +72,7 @@ A standard tarot deck has seventy-eight cards split into two groups. That number
 ---
 
 ### Choosing Your First Deck
-**The core answer:** Pick a deck whose artwork pulls you in. Not the one someone recommended. Not the "beginner" deck. The one you want to look at. That's the deck you'll actually use.
+Pick a deck whose artwork pulls you in. Not the one someone recommended. Not the "beginner" deck. The one you want to look at. That's the deck you'll actually use.
 
 The Rider-Waite-Smith is the standard reference. Almost every book, online course, and tutorial uses its imagery. The scenes on each card tell clear emotional stories, which makes intuitive reading possible long before you've memorized anything.
 
@@ -88,7 +88,7 @@ Here's what I'd look for as a first-timer:
 ![](day08-tarot-for-beginners-02_cleanup.png)
 
 ### Your First Pull: The Interview Spread
-**The core answer:** Before you ask the cards anything about your life, do one simple pull to get comfortable with the deck. No question. Just: "What do I need to know right now?"
+Before you ask the cards anything about your life, do one simple pull to get comfortable with the deck. No question. Just: "What do I need to know right now?"
 
 Shuffle however feels natural. There's no wrong way. Overhand shuffle, riffle shuffle, spread them on the table and mix them around. Cut the deck once. Pull the top card.
 
@@ -114,11 +114,8 @@ Here's a faster path that still respects the depth:
 2. **Learn the four suits as personalities.** Cups feel. Swords think. Wands act. Pentacles build. Once you know that, every Minor card makes intuitive sense — Two of Cups is an emotional connection, Five of Swords is mental conflict, Ace of Wands is a burst of creative energy.
 3. **Pull a card every morning.** One card. Thirty seconds. No guidebook. Write one word. After two weeks, you'll have fourteen cards, fourteen associations, fourteen moments where the card you pulled connected to something in your day. **That's not coincidence. That's pattern recognition waking up.** Once a week, trade the single card for [three-card spreads](/tarot/3-card-spreads/) — past, present, way through — and watch three cards turn into a conversation.
 
-> *The journey of a thousand miles begins with a single step.* — Lao Tzu
-
 ![](day08-tarot-for-beginners-03_cleanup.png)
 
-#### Quick Self-Check
 If you've never touched a tarot deck, ask yourself:
 
 * Am I waiting to feel "ready" before I start?

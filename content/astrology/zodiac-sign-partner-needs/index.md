@@ -21,7 +21,7 @@ pin_b: "What does your sign actually need — not what a compatibility chart tol
 
 ## TL;DR
 
-What we actually know is this: sun-sign compatibility charts describe elemental harmony, not whether two people can meet each other's core needs. A Taurus and a Cancer "match" on paper because they share an element, but what keeps them together is whether one needs consistency and the other can offer it. The useful question isn't "do our signs go together" — it's "what does each of us need to feel seen, and can we give it." That question survives whatever your belief about the mechanism is, because it's really about attachment needs in the language of the zodiac.
+Here's the thing I'd tell a friend: sun-sign compatibility charts describe elemental harmony, not whether two people can meet each other's core needs. A Taurus and a Cancer "match" on paper because they share an element, but what keeps them together is whether one needs consistency and the other can offer it. The useful question isn't "do our signs go together" — it's "what does each of us need to feel seen, and can we give it." That question survives whatever your belief about the mechanism is, because it's really about attachment needs in the language of the zodiac.
 
 ---
 
@@ -165,8 +165,7 @@ Not about: cynicism, being dismissed as "unrealistic," partners who can't hold e
 
 ![](day20-zodiac-sign-partner-needs-03.png)
 
-#### Quick Self-Check
-Look at your current or most recent relationship:
+If you want to run this on your current or most recent relationship, a few questions worth sitting with:
 
 * Did my partner meet my sign's core need — or were they offering something I didn't actually require?
 * Have I been blaming "incompatibility" for what was actually a failure of understanding?

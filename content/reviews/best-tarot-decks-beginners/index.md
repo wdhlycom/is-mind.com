@@ -147,12 +147,7 @@ Warm, approachable art with clear, simple scenes that stay close to RWS, plus a 
 
 ---
 
-#### Quick Self-Check
-
-* Which deck's imagery can you *almost* read already — just from the pictures?
-* Are you choosing a deck to learn on, or to collect? Different decks for different jobs.
-* Does the guidebook explain symbolism, or just list keywords?
-* Will you feel silly carrying this deck to a café? If yes, you won't use it. Pick the one you'll actually carry.
+Before you click buy, answer these honestly: which deck's imagery can you *almost* read already, just from the pictures? Are you choosing a deck to learn on, or to collect — because those are different decks for different jobs? Does the guidebook explain symbolism, or just list keywords? And the one that matters most: will you feel silly carrying this deck to a café? If yes, you won't use it. Pick the one you'll actually carry.
 
 ---
 

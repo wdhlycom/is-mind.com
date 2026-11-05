@@ -25,7 +25,7 @@ pin_b: "What if twenty-two cards could map your entire psychological journey?"
 
 ## TL;DR
 
-**What we actually know is** that Carl Jung, who studied the tarot's Major Arcana in the 1930s, read the twenty-two cards as a catalog of archetypes — recurring figures (the Innocent, the Sage, the Creator) that appear across cultures and eras because they map to common structures in the human mind. He borrowed the word "archetype" from ancient Greek and gave it to modern psychology; the Major Arcana, in his framing, is a visual index of those patterns. Jung's term for the lifelong work of integrating them was **individuation**. What the evidence does *not* support is the cards predicting anything. They work as a vocabulary — a way to name the pattern you're already living so you can see it clearly. That's the whole tool, and it doesn't need a supernatural mechanism to be useful.
+Here's the part I find most useful: Carl Jung, who studied the tarot's Major Arcana in the 1930s, read the twenty-two cards as a catalog of archetypes — recurring figures (the Innocent, the Sage, the Creator) that appear across cultures and eras because they map to common structures in the human mind. He borrowed the word "archetype" from ancient Greek and gave it to modern psychology; the Major Arcana, in his framing, is a visual index of those patterns. Jung's term for the lifelong work of integrating them was **individuation**. What the evidence does *not* support is the cards predicting anything. They work as a vocabulary — a way to name the pattern you're already living so you can see it clearly. That's the whole tool, and it doesn't need a supernatural mechanism to be useful.
 
 ---
 
@@ -127,8 +127,7 @@ After a week, patterns emerge. After a month, you'll see the story unfolding —
 
 ---
 
-#### Quick Self-Check
-Think about the past week:
+If you want to try this on your own week, a few questions to sit with:
 
 * Which archetype have I been living in — The Fool's innocence, The Hermit's withdrawal, The Magician's creative power?
 * What card scares me most — and what might that fear be trying to tell me?

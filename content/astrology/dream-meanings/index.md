@@ -101,8 +101,6 @@ It often surfaces when you're entering a new environment where you don't yet fee
 
 But there's a secondary reading worth considering: the dream may also express a **desire to be seen.** Not exposed in a humiliating way, but acknowledged. Accepted without the armor. The nakedness isn't just shame. It's also honesty. The dream might be asking: *what would happen if you let people see you — really see you — without the performance?*
 
-> *The privilege of a lifetime is to become who you truly are.* — Carl Jung
-
 **The question:** Where am I hiding behind a performance — and what would happen if I stopped?
 
 ---
@@ -147,25 +145,15 @@ There's a cousin to the recurring dream, one your unconscious doesn't wait until
 ### How to Work With Your Dreams
 Dreams don't need a professional interpreter. They need your attention.
 
-**The practice — four steps:**
+A friend of mine kept a notebook on her nightstand for a month, and the first thing she learned was how fast a dream evaporates — by the time she'd checked her phone, most of it was gone. So she started writing the moment her eyes opened, before moving, before screens, just whatever fragment was left: an image, a color, a face, an emotion. And for the first week, she didn't try to understand any of it. Just gathered. That was the whole discipline — record without interpreting, until she had enough to look back on.
 
-1. **Record immediately.** Keep a notebook and pen next to your bed. The moment you wake — before you move, before you check your phone — write down whatever you remember. A fragment is enough. A single image. A color. An emotion. Dreams dissolve within minutes. Catch them before they do.
+When she finally did look, she found a door she'd been dreaming about for years. She tried Jung's old trick — active imagination, closing her eyes awake and re-entering the scene, asking the figure on the other side *what are you trying to tell me?* The answer didn't come in words. It came as a feeling she'd been avoiding. And when she held the dream up next to her waking life, the parallel was so obvious it felt almost embarrassing to have missed it: the door was a conversation she'd been putting off, and every night her unconscious kept handing it back to her, patient as anything.
 
-2. **Don't interpret right away.** For the first week, just record. No analysis. No "what does this mean." Just gather data. After seven days, look back. **Patterns that are invisible in individual dreams become obvious across a week of entries.**
-
-3. **Ask the dream directly.** Active imagination — a technique Jung developed — invites you to re-enter the dream while awake. Close your eyes. Return to the scene. Ask the figure or symbol: *what are you trying to tell me?* Let the answer come however it comes. Don't judge it. Your unconscious speaks in images because that's its native language.
-
-4. **Look for the waking-life parallel.** Every recurring dream has a corresponding situation in your conscious life. The connection may not be literal, but it's there. The question isn't "what does this symbol mean in general?" It's "what does this symbol mean *in the context of my life right now?*"
+That's the whole method, really — catch it fast, don't force it, ask it directly, then look for where it's pointing in the life you're living. A recurring dream always has a waking-life twin. The question isn't what the symbol means in a dictionary. It's what it means *to you, right now.*
 
 ---
 
-#### Quick Self-Check
-Identify your most frequent recurring dream:
-
-* Which theme resonates — falling, being chased, unpreparedness, teeth, nakedness?
-* When did this dream first start — and what was happening in my life at that time?
-* If this dream were a message from the part of me that knows the truth, what would it be saying?
-* What have I been avoiding during the day that my dreams keep serving back to me at night?
+To find your own recurring thread, ask yourself: which theme keeps returning — falling, being chased, showing up unprepared, teeth, being seen without your armor? When did it first start, and what was happening in your life then? And the one that matters most: if this dream were a message from the part of you that already knows the truth, what would it be trying to say?
 
 ---
 

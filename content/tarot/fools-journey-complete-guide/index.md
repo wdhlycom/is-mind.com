@@ -334,11 +334,7 @@ You don't need a reading to locate yourself. The journey has recognizable signpo
 
 ---
 
-#### Quick Self-Check
-* Which card do you keep pulling — or keep avoiding? That's the chapter you're in.
-* Where are you in the three acts — building, descending, or integrating?
-* If your life right now were one Major Arcana card, which would it be?
-* What's one thing the Tower in your life is waiting to free you from?
+Here's a way to find where you stand. Which card do you keep pulling — or keep avoiding? That's the chapter you're in. Where are you in the three acts, building, descending, or integrating? If your life right now were one Major Arcana card, which would it be? And what's the one thing the Tower in your life is waiting to free you from?
 
 ---
 

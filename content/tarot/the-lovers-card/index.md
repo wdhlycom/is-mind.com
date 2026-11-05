@@ -47,7 +47,7 @@ Not every card tests you this hard. Some days you get [the Fool](/tarot/the-fool
 ![](day13-the-lovers-card-01.png)
 
 ### When The Lovers Appears in a Reading
-**The core answer:** The Lovers signals a choice that carries moral or emotional weight — a decision where no option is entirely wrong and no option is entirely right, and the act of choosing will define something about who you are.
+The Lovers signals a choice that carries moral or emotional weight — a decision where no option is entirely wrong and no option is entirely right, and the act of choosing will define something about who you are.
 
 Here's what The Lovers actually indicates in different contexts:
 
@@ -55,12 +55,10 @@ Here's what The Lovers actually indicates in different contexts:
 * **Career:** You're at a fork. Two paths. One is safer, more comfortable, aligned with what others expect. One is riskier, truer, aligned with something you haven't fully admitted you want. The Lovers doesn't tell you which to pick. It tells you that either choice will cost something — and the cost you're willing to pay says something about who you are.
 * **Spiritual growth:** A value system is being tested. Something you believe is being challenged by something you feel, and you can't keep both. The card asks: *what are you willing to sacrifice to stay aligned with yourself?*
 
-> *When you have to make a choice and don't make it, that is in itself a choice.* — William James
-
 ---
 
 ### The Lovers Reversed: When You're Avoiding the Choice
-**The core answer:** The Lovers reversed doesn't mean a bad relationship or a wrong choice. It means *refusing to choose.* The discomfort of the crossroads has become so unbearable that you've opted out — staying in limbo, staying in a relationship you've outgrown, staying in a job you resent, telling yourself you're "still deciding" when really you've decided to do nothing.
+The Lovers reversed doesn't mean a bad relationship or a wrong choice. It means *refusing to choose.* The discomfort of the crossroads has become so unbearable that you've opted out — staying in limbo, staying in a relationship you've outgrown, staying in a job you resent, telling yourself you're "still deciding" when really you've decided to do nothing.
 
 The reversed Lovers is one of the most uncomfortable cards to sit with because it removes the illusion of being stuck. **You are not stuck. You are avoiding.** That's a harder truth, but it's also a more useful one — because avoidance is a choice, and choices can be changed.
 
@@ -83,15 +81,9 @@ The Lovers is only one of twenty-two major cards, each with its own weight to ca
 
 ---
 
-#### Quick Self-Check
-If The Lovers appears in your reading, ask yourself:
+If The Lovers appears in your reading, here's a scene to step into. There's a decision you're sitting on right now — name it, even if you've been calling it "weighing options." If you already knew what the "right" choice was, what would you be afraid of? Are you confusing comfort with alignment? And what would you choose if no one else's opinion mattered?
 
-* What decision am I sitting on right now?
-* If I already knew what the "right" choice was, what would I be afraid of?
-* Am I confusing comfort with alignment?
-* What would I choose if no one else's opinion mattered?
-
-**The Lovers isn't asking who you belong with. It's asking who you're becoming — and whether your choices are getting you there.**
+The Lovers isn't asking who you belong with. It's asking who you're becoming — and whether your choices are getting you there.
 
 ![](day13-the-lovers-card-03.png)
 

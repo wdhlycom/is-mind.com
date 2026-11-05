@@ -16,7 +16,7 @@ pin_b: "Why is one person always running and the other always chasing? The answe
 
 ## TL;DR
 
-What we actually know is this: the four attachment styles—**secure, anxious, avoidant, and fearful-avoidant**—describe how a person handles closeness and distance under stress. The interesting part is where they come from. John Bowlby, the British psychiatrist who founded the field, showed in the 1950s and 60s that what we learn in our first relationships becomes a kind of working model for every later one. It's not destiny, and it isn't a label for the rest of your life. But it does set the rhythm that most of us keep dancing to until we name it. Levine and Heller's *Attached* is mostly a translation of that science into plain English, plus some practical patterns for the most common pairings.
+Here's the idea in one breath: the four attachment styles—**secure, anxious, avoidant, and fearful-avoidant**—describe how a person handles closeness and distance under stress. The interesting part is where they come from. John Bowlby, the British psychiatrist who founded the field, showed in the 1950s and 60s that what we learn in our first relationships becomes a kind of working model for every later one. It's not destiny, and it isn't a label for the rest of your life. But it does set the rhythm that most of us keep dancing to until we name it. Levine and Heller's *Attached* is mostly a translation of that science into plain English, plus some practical patterns for the most common pairings.
 
 ## What are the attachment styles in Attached?
 
@@ -133,10 +133,4 @@ Levine isn't telling anyone to become a different person. He's saying something 
 
 2. Ainsworth, M. D. S., Blehar, M. C., Waters, E., & Wall, S. (1978). *Patterns of Attachment: A Psychological Study of the Strange Situation*. Hillsdale, NJ: Lawrence Erlbaum.
 
-3. Hazan, C., & Shaver, P. (1987). Romantic love conceptualized as an attachment process. *Journal of Personality and Social Psychology, 52*(3), 511–524. https://doi.org/10.1037/0022-3514.52.3.511
-
-4. Main, M., & Hesse, E. (1990). Parents' unresolved traumatic experiences are related to infant disorganized attachment status. In M. T. Greenberg, D. Cicchetti, & E. M. Cummings (Eds.), *Attachment in the Preschool Years* (pp. 161–182). University of Chicago Press.
-
-5. Mikulincer, M., & Shaver, P. R. (2007). *Attachment in Adulthood: Structure, Dynamics, and Change*. New York: Guilford Press.
-
-6. Levine, A., & Heller, R. (2010). *Attached: The New Science of Adult Attachment and How It Can Help You Find—and Keep—Love*. New York: TarcherPerigee.
+3. Levine, A., & Heller, R. (2010). *Attached: The New Science of Adult Attachment and How It Can Help You Find—and Keep—Love*. New York: TarcherPerigee.

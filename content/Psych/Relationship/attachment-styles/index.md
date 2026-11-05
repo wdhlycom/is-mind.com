@@ -16,7 +16,7 @@ pin_b: "The way you love isn't random. It's a map drawn in childhood. Here's how
 
 ## TL;DR
 
-What we actually know is this: attachment styles — **secure, anxious, avoidant, and disorganized** — describe the four most common patterns of how people handle closeness and distance in close relationships. The patterns are formed in early childhood, repeated across every close relationship in adulthood, and identifiable by what people do under stress. They are not personality types and they are not a life sentence. People do change, most reliably through sustained relationships with secure partners and through therapy. The single most useful thing the framework gives you is a vocabulary for the moves you're already making — so you can decide whether to keep making them.
+Here's the honest core of it: attachment styles — **secure, anxious, avoidant, and disorganized** — describe the four most common patterns of how people handle closeness and distance in close relationships. The patterns are formed in early childhood, repeated across every close relationship in adulthood, and identifiable by what people do under stress. They are not personality types and they are not a life sentence. People do change, most reliably through sustained relationships with secure partners and through therapy. The single most useful thing the framework gives you is a vocabulary for the moves you're already making — so you can decide whether to keep making them.
 
 ## The question attachment theory answers
 
@@ -162,10 +162,4 @@ The map is also not the territory. Attachment theory is a useful simplification 
 
 2. Ainsworth, M. D. S., Blehar, M. C., Waters, E., & Wall, S. (1978). *Patterns of Attachment: A Psychological Study of the Strange Situation*. Hillsdale, NJ: Lawrence Erlbaum.
 
-3. Hazan, C., & Shaver, P. (1987). Romantic love conceptualized as an attachment process. *Journal of Personality and Social Psychology, 52*(3), 511–524. https://doi.org/10.1037/0022-3514.52.3.511
-
-4. Main, M., & Hesse, E. (1990). Parents' unresolved traumatic experiences are related to infant disorganized attachment status. In M. T. Greenberg, D. Cicchetti, & E. M. Cummings (Eds.), *Attachment in the Preschool Years* (pp. 161–182). University of Chicago Press.
-
-5. Mikulincer, M., & Shaver, P. R. (2007). *Attachment in Adulthood: Structure, Dynamics, and Change*. New York: Guilford Press.
-
-6. Levine, A., & Heller, R. (2010). *Attached: The New Science of Adult Attachment and How It Can Help You Find—and Keep—Love*. New York: TarcherPerigee.
+3. Levine, A., & Heller, R. (2010). *Attached: The New Science of Adult Attachment and How It Can Help You Find—and Keep—Love*. New York: TarcherPerigee.

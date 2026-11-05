@@ -24,7 +24,7 @@ pin_b: "Is this a life-changing moment — or just something you need to get thr
 
 ## TL;DR
 
-**What we actually know is** that a standard 78-card tarot deck splits into two groups that answer two different questions. The twenty-two Major Arcana cards carry archetypal themes — endings, awakenings, deep shifts — and signal that something larger than your day-to-day choices is in motion. The fifty-six Minor Arcana cards, arranged in four suits of fourteen, describe the texture of ordinary life: feelings, thoughts, actions, and material circumstances. A quick rule that holds up in practice: count the Majors. Zero or one points to a practical situation you can steer with your choices; three or more points to a bigger transition worth sitting with. The cards don't carry information on their own — this framing is a sorting tool, and it's the one that makes seventy-eight cards feel manageable.
+Here's the distinction that makes the whole deck manageable: a standard 78-card tarot deck splits into two groups that answer two different questions. The twenty-two Major Arcana cards carry archetypal themes — endings, awakenings, deep shifts — and signal that something larger than your day-to-day choices is in motion. The fifty-six Minor Arcana cards, arranged in four suits of fourteen, describe the texture of ordinary life: feelings, thoughts, actions, and material circumstances. A quick rule that holds up in practice: count the Majors. Zero or one points to a practical situation you can steer with your choices; three or more points to a bigger transition worth sitting with. The cards don't carry information on their own — this framing is a sorting tool, and it's the one that makes seventy-eight cards feel manageable.
 
 ---
 
@@ -72,8 +72,6 @@ Here's the simplest diagnostic I know:
 * **All Minor Arcana:** This situation lives in the realm of daily action. No cosmic lesson. No fate. Just choices — what you say, where you go, how you respond. **You are the deciding factor.** This is actually good news most of the time, because it means you have more control than you think.
 * **One Major anchoring a Minor spread:** The Major sets the theme. The Minors show how it's playing out. Death surrounded by Pentacles isn't literal death — it's a financial or career transformation. The Lovers surrounded by Swords isn't a romance — it's a decision you're agonizing over.
 
-> *The big print giveth, and the fine print taketh away.* — Fulton J. Sheen
-
 ---
 
 ### A Working Cheat Sheet
@@ -104,7 +102,6 @@ The sixteen court cards — Page, Knight, Queen, King in each suit — are the m
 
 ![](day11-major-vs-minor-arcana-02.png)
 
-#### Quick Self-Check
 Next time you do a reading, before you interpret anything, count the Majors:
 
 * Zero or one Major: This is a practical situation. Your choices are the deciding factor. Act accordingly.

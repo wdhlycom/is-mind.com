@@ -73,8 +73,6 @@ The **reticular activating system** — a bundle of neurons in your brainstem �
 
 **What this means:** when you start seeing 11:11 repeatedly, your [brain](/tarot/science-of-intuition/) isn't hallucinating. It's tuning its filter. The number was always appearing. Now you're *noticing* it. The question isn't whether the number is real. The question is what your brain thinks that number is connected to. (If you want the longer list of what those signals actually feel like in the body, the [twelve intuition signals](/tarot/7-signs-intuition/) is where I wrote them down.)
 
-> *The world is built upon the power of numbers.* — Pythagoras
-
 ---
 
 ### Lens Two: Synchronicity — Meaningful Coincidence
@@ -83,8 +81,6 @@ Carl Jung spent decades studying moments where inner psychological states and ou
 > Jung didn't argue that synchronicity was supernatural. He argued that causality wasn't the only organizing principle in the universe — that meaning itself could be a connecting thread between events. When you're in the middle of an emotional or psychological transition, the external world sometimes reflects that shift back to you. The numbers become a mirror.
 
 A woman considering leaving her marriage starts seeing 555 — the number of *change.* A man stuck in a career he hates starts seeing 111 — the number of *new beginnings.* Coincidence? Maybe. But Jung would say: **"Maybe" isn't the point. Paying attention is.**
-
-> *Synchronicity is an ever-present reality for those who have eyes to see.* — Carl Jung
 
 ---
 
@@ -108,8 +104,6 @@ Of course, seeing 111 doesn't mean you should quit your job tomorrow. It means s
 ### 222 — The Number of Balance and Trust
 **The core pattern:** 222 tends to show up when people are in a waiting period — between jobs, between relationships, in the messy middle of a decision where nothing is clear yet.
 
-> *Patience is not the ability to wait, but the ability to keep a good attitude while waiting.* — Joyce Meyer
-
 The conventional meaning is "trust the process, stay in balance, things are unfolding behind the scenes." What I've noticed is that people who see 222 are usually trying to force an outcome that isn't ready. The number shows up like a hand on the shoulder saying: **slow down. It's not time yet.**
 
 My brother-in-law saw 222 for about five days straight before the big decision I mentioned earlier. He kept trying to push. The numbers kept saying *wait*. When he finally stopped pushing, things moved on their own.
@@ -119,8 +113,6 @@ My brother-in-law saw 222 for about five days straight before the big decision I
 ### 333 — The Number of Alignment and Support
 **The core pattern:** 333 appears during periods of creative growth, spiritual questioning, or major life expansion. People often describe feeling "guided" or "accompanied" when this number shows up — like something bigger than them is paying attention.
 
-> *We are not human beings having a spiritual experience. We are spiritual beings having a human experience.* — Pierre Teilhard de Chardin
-
 The conventional meaning centers on "ascended masters" or spiritual guides. Stripped of the esoteric framing, the experience is consistent: **people feel less alone when 333 appears.** Whether you attribute that to guides, synchronicity, or your own unconscious signaling that you're on track — the emotional effect is the same.
 
 ---
@@ -129,8 +121,6 @@ The conventional meaning centers on "ascended masters" or spiritual guides. Stri
 **The core pattern:** 444 shows up when people feel exposed — after a breakup, during a health scare, in the aftermath of a loss. It's the number of *you're not alone in this.*
 
 The conventional reading is that 444 means "angels are near" or "you're protected." The psychological reading is that **your psyche is building a container** — the repetition of a stable, four-cornered number mirrors an internal need for structure and safety.
-
-> *The cave you fear to enter holds the treasure you seek.* — Joseph Campbell
 
 If you're seeing 444, something in you is asking for ground beneath your feet. That's worth honoring — regardless of what you believe about its source.
 
@@ -145,18 +135,16 @@ A friend of mine started seeing 555 three weeks before her company restructured 
 
 ---
 ![](day02-repeating-numbers-03_cleanup.png)
-#### Quick Self-Check
-Before we continue, pause and ask yourself:
 
-**Which number has been showing up for you — and what was happening in your life when it started?**
+Before we go on, pause with me for a second: which number has been showing up for *you* — and what was happening in your life when it started?
 
-- Am I in a waiting period, trying to force something forward? → 222
-- Did I recently make a decision or set a strong intention? → 111
-- Am I feeling creatively or spiritually activated? → 333
-- Am I navigating loss, fear, or insecurity? → 444
-- Is my life in active transition or upheaval? → 555
+* Am I in a waiting period, trying to force something forward? That's the 222 energy.
+* Did I recently make a decision or set a strong intention? That's 111.
+* Am I feeling creatively or spiritually activated? That's 333.
+* Am I navigating loss, fear, or insecurity? That's 444.
+* Is my life in active transition or upheaval? That's 555.
 
-No right answer. **Just an honest look.**
+No right answer. Just an honest look.
 
 If you want a second reference point for "is this pattern actually real," the [planetary hours](/astrology/planetary-hours-magical-timing/) system asks the same question from a different angle — time instead of number.
 

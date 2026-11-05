@@ -200,8 +200,7 @@ Place the crystal on the corresponding area of your body while lying down. Diffu
 
 ![](chakra-balancing-beginners-en-03_cleanup.png)
 
-#### Quick Self-Check
-Before you start any practice:
+Before you start any practice, sit with these for a moment:
 
 * Which chakra did you immediately recognize as "mine" — the one whose blocked description felt personal?
 * What's the one sentence you haven't said that's sitting in your throat right now?

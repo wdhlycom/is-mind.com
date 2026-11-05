@@ -14,7 +14,7 @@ pin_b: "Two or three of these twelve patterns are running your life right now. W
 
 ## TL;DR
 
-What we actually know is this: archetypes aren't boxes you sort yourself into. They're patterns the human psyche keeps reaching for, across cultures and centuries, because they solve recurring problems—how to belong, how to act, how to love, how to make meaning. Carl Jung described the underlying layer—the *collective unconscious*—in the early twentieth century. The specific list of twelve was popularized in the 1990s by brand strategists Margaret Mark and Carol Pearson, who applied Jung's broader idea to a workable marketing and self-development framework. A useful read, with one caveat: every archetype has a bright and a dark side, and the dark side is usually the one you don't recognize in yourself. That's where the work is.
+Here's the useful frame: archetypes aren't boxes you sort yourself into. They're patterns the human psyche keeps reaching for, across cultures and centuries, because they solve recurring problems—how to belong, how to act, how to love, how to make meaning. Carl Jung described the underlying layer—the *collective unconscious*—in the early twentieth century. The specific list of twelve was popularized in the 1990s by brand strategists Margaret Mark and Carol Pearson, who applied Jung's broader idea to a workable marketing and self-development framework. A useful read, with one caveat: every archetype has a bright and a dark side, and the dark side is usually the one you don't recognize in yourself. That's where the work is.
 
 ## What an archetype actually is
 

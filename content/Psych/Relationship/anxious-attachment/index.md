@@ -16,7 +16,7 @@ pin_b: "Three hours without a reply, and your brain has already written, directe
 
 ## TL;DR
 
-What we actually know is this: anxious attachment is a nervous system trained to scan for signs of abandonment, not a personality flaw and not a moral failure. The pattern shows up in childhood when caregiving is inconsistent—sometimes warm, sometimes cold, never predictable. The child learns the rule that love is unreliable and that staying on high alert is the only safety. In adulthood, that alert system runs on the same template, aimed at the partner. The fix isn't "be less needy." It's slowly teaching the nervous system, through repeated experience, that closeness doesn't have to mean threat. Most people make meaningful progress within a year or two. The work is real, but it's not endless.
+Here's the part worth sitting with: anxious attachment is a nervous system trained to scan for signs of abandonment, not a personality flaw and not a moral failure. The pattern shows up in childhood when caregiving is inconsistent—sometimes warm, sometimes cold, never predictable. The child learns the rule that love is unreliable and that staying on high alert is the only safety. In adulthood, that alert system runs on the same template, aimed at the partner. The fix isn't "be less needy." It's slowly teaching the nervous system, through repeated experience, that closeness doesn't have to mean threat. Most people make meaningful progress within a year or two. The work is real, but it's not endless.
 
 ## What does anxious attachment actually look like?
 
@@ -87,7 +87,7 @@ Attachment theory began with **John Bowlby**, who argued in the 1950s that our e
 
 In 1987, **Hazan and Shaver** extended the framework to romantic love — and found the same three patterns (secure, anxious, avoidant) showing up in adults. The anxious style isn't a modern pathology invented by dating apps; it's a well-documented, cross-cultural pattern of bonding. That matters because it reframes the whole thing: **you aren't broken. You're running an adaptive strategy that made sense in an unreliable environment — and no longer serves you.**
 
-More recent work by **Mario Mikulincer and Phillip Shaver** (2007, 2016) has clarified the *mechanism*: when the attachment system is activated, attentional resources get pulled toward threat signals, which is why an anxious partner can miss all the evidence that the relationship is fine. This is one of the reasons it's so hard to "just see the truth" in the moment. The nervous system is literally filtering for danger. It helps to know that, because the "I should know better" inner critic is a second wound on top of the first.
+More recent work by **Mario Mikulincer and Phillip Shaver** has clarified the *mechanism*: when the attachment system is activated, attentional resources get pulled toward threat signals, which is why an anxious partner can miss all the evidence that the relationship is fine. This is one of the reasons it's so hard to "just see the truth" in the moment. The nervous system is literally filtering for danger. It helps to know that, because the "I should know better" inner critic is a second wound on top of the first.
 
 > Want the full map? Start with [Attachment Styles: The 4 Ways We Love (and Why They Explain Everything)](/psych/relationship/attachment-styles/).
 
@@ -126,7 +126,3 @@ Sometimes life does the work—an unusually steady partner, years of therapy, a 
 2. Ainsworth, M. D. S., Blehar, M. C., Waters, E., & Wall, S. (1978). *Patterns of Attachment: A Psychological Study of the Strange Situation*. Hillsdale, NJ: Lawrence Erlbaum.
 
 3. Hazan, C., & Shaver, P. (1987). Romantic love conceptualized as an attachment process. *Journal of Personality and Social Psychology, 52*(3), 511–524. https://doi.org/10.1037/0022-3514.52.3.511
-
-4. Mikulincer, M., & Shaver, P. R. (2007). *Attachment in Adulthood: Structure, Dynamics, and Change*. New York: Guilford Press.
-
-5. Mikulincer, M., & Shaver, P. R. (2016). *Attachment in Adulthood: Structure, Dynamics, and Change* (2nd ed.). New York: Guilford Press.

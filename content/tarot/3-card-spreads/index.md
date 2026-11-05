@@ -138,14 +138,11 @@ The most common beginner mistake is treating each card like a separate sentence.
 
 **Read the flow, not the cards.** Look for movement: does the energy escalate? Reverse? Resolve? An Ace of Wands → Ten of Swords → The Sun isn't three random ideas. It's a journey: a spark of inspiration, a brutal collapse, a radiant new beginning. The middle card is the crisis point that makes the final card meaningful.
 
-> *The whole is greater than the sum of its parts.* — Aristotle
-
 Before you look up any meanings, spend thirty seconds just looking at all three cards together. What's the emotional arc? What changes from left to right? **Your first impression — the story you see before any guidebook gets involved — is usually the most accurate reading you'll get.**
 
 ---
 
-#### Quick Self-Check
-If you have a deck nearby — or even if you don't — ask yourself:
+If you have a deck nearby — or even if you don't — sit with these:
 
 * What's one question I've been circling that I can't seem to answer on my own?
 * If I pulled three cards right now and trusted whatever I saw, what would I be most afraid they'd tell me?

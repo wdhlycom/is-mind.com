@@ -75,7 +75,7 @@ Your [tarot deck](/tarot/tarot-for-beginners/) is seventy-eight pieces of cardst
 
 ### Five Methods — From Zero Effort to Full Ritual
 ### Method 1: The Knock (Zero Supplies, Five Seconds)
-**The core answer:** Tap the deck three times with your knuckles. That's it. The knock is a reset signal — simple, physical, immediate. It works because it's a deliberate break between readings, not because of any special property of knocking.
+Tap the deck three times with your knuckles. That's it. The knock is a reset signal — simple, physical, immediate. It works because it's a deliberate break between readings, not because of any special property of knocking.
 
 This is what I use most of the time. Before a reading, I pick up the deck, knock on it three times, and say "clear" — out loud or silently. The ritual takes five seconds and costs nothing. **It's not the knocking that clears the deck. It's the intention behind it.** The physical action just anchors the intention.
 
@@ -84,7 +84,7 @@ Why it works: it's a clear, unambiguous transition. The moment you knock, the pr
 ![](day12-cleanse-tarot-deck-01.png)
 
 ### Method 2: The Breath (One Inhale, One Exhale)
-**The core answer:** Hold the deck in both hands. Take one slow breath in. Exhale across the top of the cards. One breath. That's the whole method.
+Hold the deck in both hands. Take one slow breath in. Exhale across the top of the cards. One breath. That's the whole method.
 
 Breath is the oldest cleansing ritual there is — not because it's mystical, but because it forces you to pause. You can't rush a breath. The deck gets cleared in the time it takes your lungs to fill and empty.
 
@@ -93,7 +93,7 @@ This method is especially useful when you're reading for multiple people or doin
 ---
 
 ### Method 3: Moonlight (Eight Hours, Zero Effort)
-**The core answer:** Place your deck on a windowsill during the full moon. Leave it overnight. That's it.
+Place your deck on a windowsill during the full moon. Leave it overnight. That's it.
 
 The moonlight method is popular for a reason — it's effortless and it feels significant. You're not doing anything. You're just placing the deck somewhere and letting time pass. The psychological effect is the same as any cleansing ritual: you've symbolically "reset" the deck, so you approach it differently in the morning.
 
@@ -102,7 +102,7 @@ The moonlight method is popular for a reason — it's effortless and it feels si
 ---
 
 ### Method 4: Selenite or Clear Quartz (Overnight, Passive)
-**The core answer:** Place a piece of selenite or clear quartz on top of your deck. Leave it overnight. The crystal doesn't do anything to the cards — but it gives you a visual anchor that signals "this deck has been reset."
+Place a piece of selenite or clear quartz on top of your deck. Leave it overnight. The crystal doesn't do anything to the cards — but it gives you a visual anchor that signals "this deck has been reset."
 
 Crystals in tarot work the same way as every other cleansing method: **the power is in the ritual, not the mineral.** If placing a crystal on your deck makes you feel like it's been cleared, it's been cleared. The mechanism is psychological. The effect is real.
 
@@ -111,18 +111,15 @@ A small piece of selenite costs about five dollars. You don't need a wand, a tow
 ![](day12-cleanse-tarot-deck-03.png)
 
 ### Method 5: Smoke (The Full Ritual)
-**The core answer:** Pass your deck through the smoke of burning sage, palo santo, or incense — one card at a time or as a full stack. This is the most "theatrical" method and the one most people start with. It's satisfying. It's also completely unnecessary.
+Pass your deck through the smoke of burning sage, palo santo, or incense — one card at a time or as a full stack. This is the most "theatrical" method and the one most people start with. It's satisfying. It's also completely unnecessary.
 
 Here's the thing about smoke cleansing: it works because it's dramatic. The sensory experience — the smell, the visual of smoke curling around the cards, the deliberate slowness of passing each card through — creates a powerful psychological boundary between one reading and the next. **The sage isn't doing the work. The ritual is.**
 
 If you enjoy it, do it. If it feels like a chore, skip it. Your deck doesn't care either way.
 
-> *Rituals are the formulas by which harmony is restored.* — Terry Tempest Williams
-
 ---
 
-#### Quick Self-Check
-Before you buy anything, ask yourself:
+Before you buy anything, sit with these for a second:
 
 * Do I feel like I *need* to cleanse my deck — or am I just anxious about "doing it wrong"?
 * What's the simplest version of this ritual I'd actually do consistently?

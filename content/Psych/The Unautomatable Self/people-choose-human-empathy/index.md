@@ -20,7 +20,7 @@ What we actually know is this: in 2026, researchers in *Communications Psycholog
 
 ## The paradox, stated plainly
 
-Here's the finding that should make you pause. Give people a supportive message and tell them it came from either a human or an AI, and the AI's message wins on quality. The effect is strong — the paper reports it as significant at p<0.001, explaining roughly a fifth of the variance in ratings. The machine, by the numbers, is the better empathizer.
+Here's the finding that should make you pause. Give people a supportive message and tell them it came from either a human or an AI, and the AI's message wins on quality — clearly, not by a hair. The machine, by the numbers, is the better empathizer.
 
 Then ask those same people who they *want*. The answer flips. Between 57% and 62% say they'd rather have the human.
 

@@ -76,8 +76,6 @@ Each day begins at sunrise with the hour of the planet that rules that day. The 
 
 You don't need to calculate this by hand. Apps like Hours, Planetary Times, and Time Nomad calculate your local planetary hours automatically. Enter your location, check the app, and you'll know which planet rules the current hour.
 
-> *Time is the substance from which I am made. Time is a river which carries me along, but I am the river.* — Jorge Luis Borges
-
 ---
 
 ### The Seven Planetary Hours — Energy and Action Guide
@@ -172,7 +170,6 @@ You don't need to schedule your entire life around planetary hours. Most people 
 
 ---
 
-#### Quick Self-Check
 For the next week, try this:
 
 * Download a planetary hours app (Hours, Planetary Times, or Time Nomad).

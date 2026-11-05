@@ -72,7 +72,7 @@ Here are the five most common question formats — and why they produce confusin
 ![](day14-better-tarot-questions-01.png)
 
 ### How to Frame a Question the Cards Can Actually Work With
-**The core answer:** A good tarot question is specific, rooted in your own agency, and focused on understanding rather than prediction. It asks about *you* — your patterns, your choices, your blind spots — rather than about what others will do or what will happen.
+A good tarot question is specific, rooted in your own agency, and focused on understanding rather than prediction. It asks about *you* — your patterns, your choices, your blind spots — rather than about what others will do or what will happen.
 
 The pivot is simple:
 
@@ -89,7 +89,7 @@ Notice the shift. Every one of those reframed questions puts you back in the dri
 ---
 
 ### The Seven-Word Question
-**The core answer:** If you only remember one thing from this article, remember this question: *"What do I need to know right now?"*
+If you only remember one thing from this article, remember this question: *"What do I need to know right now?"*
 
 Seven words. No specifics. No agenda. Just an open door.
 
@@ -98,8 +98,6 @@ This is the question I use when I don't know what to ask — when something feel
 > *"What do I need to know right now?" works because it gives the unconscious permission to bring forward whatever is most pressing — not what you think you should be asking about, but what's actually occupying your inner landscape. The cards will show you what's there. Your job is just to receive it.*
 
 Nine times out of ten, the answer to this question is more useful than the answer to a carefully crafted specific question — because it bypasses your conscious agenda and goes straight to what's actually alive.
-
-> *The important thing is not to stop questioning.* — Albert Einstein
 
 ![](day14-better-tarot-questions-02.png)
 
@@ -112,7 +110,6 @@ If you're stuck and the seven-word question feels too open, here are three that 
 
 ---
 
-#### Quick Self-Check
 Before your next reading, look at the question you're about to ask:
 
 * Is it about me — or about what someone else will do?

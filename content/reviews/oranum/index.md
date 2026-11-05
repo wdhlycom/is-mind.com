@@ -17,7 +17,7 @@ That question — *who do you trust when you're looking for answers about your o
 
 ## TL;DR
 
-**What we actually know is** this: Oranum has run live psychic video rooms since 2010, and its defining feature is that you can watch any reader work for free before paying a cent. Entry rates start near 0.98 credits per minute and cap at 9.99; new users get roughly $9.99 in credit after verifying a card. The catches are concrete, not hidden — the credit system takes a few minutes to read, refunds are case-by-case rather than automatic, and results depend entirely on which reader you pick. It is positioned as entertainment for adults, explicitly not therapy or medical, legal, or financial advice. If you'd rather see someone handle a stranger's question than trust a headshot, it's worth a look; if you need guaranteed answers or unconditional refunds, it's not your fit.
+Here's my honest read: Oranum has run live psychic video rooms since 2010, and its defining feature is that you can watch any reader work for free before paying a cent. Entry rates start near 0.98 credits per minute and cap at 9.99; new users get roughly $9.99 in credit after verifying a card. The catches are concrete, not hidden — the credit system takes a few minutes to read, refunds are case-by-case rather than automatic, and results depend entirely on which reader you pick. It is positioned as entertainment for adults, explicitly not therapy or medical, legal, or financial advice. If you'd rather see someone handle a stranger's question than trust a headshot, it's worth a look; if you need guaranteed answers or unconditional refunds, it's not your fit.
 
 Here's what it is, what it costs, and where it actually falls short.
 

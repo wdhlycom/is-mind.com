@@ -68,7 +68,7 @@ The problem is what most of us do instead. We reach for a device that floods the
 ## The Three Rituals
 ### 1️⃣ The Two-Minute Lie-In
 
-**The core answer:** Stay in bed for two minutes after waking, before reaching for anything. Place one hand on your chest and one on your stomach. Breathe. Notice whatever arises — images, feelings, fragments of dreams, a word, a color. Don't interpret. Just receive.
+Stay in bed for two minutes after waking, before reaching for anything. Place one hand on your chest and one on your stomach. Breathe. Notice whatever arises — images, feelings, fragments of dreams, a word, a color. Don't interpret. Just receive.
 
 This is the simplest ritual and the hardest. The urge to check your phone is almost physical — a trained reflex most of us have reinforced thousands of times.
 
@@ -76,14 +76,12 @@ This is the simplest ritual and the hardest. The urge to check your phone is alm
 
 **Don't interpret.** Don't ask what it means. Just notice it. The meaning will surface later. The goal right now is to let the signal arrive without interference.
 
-> *The first hour of the morning is the rudder of the day.* — Henry Ward Beecher
-
 After a week of this, you'll start catching things you've been missing — connections, intuitions, answers that were sitting right under the surface, buried by the morning rush.
 
 ![](day06-morning-rituals-02_cleanup.png)
 
 ### The Five-Minute Morning Pages
-**The core answer:** Before you do anything else — before coffee, before news, before anyone else's thoughts — write three pages by hand. Don't edit. Don't judge. Don't reread. The goal isn't good writing. The goal is clearing the channel.
+Before you do anything else — before coffee, before news, before anyone else's thoughts — write three pages by hand. Don't edit. Don't judge. Don't reread. The goal isn't good writing. The goal is clearing the channel.
 
 Julia Cameron popularized this practice in *The Artist's Way,* and it's become a staple for creators and leaders for one reason: **it works.** Morning pages function as a brain dump — you're emptying the surface-level noise so the deeper signals can rise.
 
@@ -101,7 +99,7 @@ Of course, some people hate writing. If that's you, a voice memo works — same 
 ![](day06-morning-rituals-03_cleanup.png)
 
 ### The One-Card Pull
-**The core answer:** Pull a single tarot or oracle card each morning. Don't look up the meaning. Don't ask a specific question. Just pull the card, look at the image, and notice what part of the image your eye goes to first. That's your message for the day.
+Pull a single tarot or oracle card each morning. Don't look up the meaning. Don't ask a specific question. Just pull the card, look at the image, and notice what part of the image your eye goes to first. That's your message for the day.
 
 If you don't have a tarot deck, any card will work — an affirmation deck, a set of inspiring images, even opening a book to a random page. The tool doesn't matter. The ritual does.
 
@@ -119,8 +117,7 @@ At the end of the day, look back at the word you wrote. Nine times out of ten, i
 
 ---
 
-#### Quick Self-Check
-Before you try any of these, ask yourself:
+Before you try any of these, sit with a few honest questions:
 
 * What's the first thing I reach for when I wake up?
 * How long does it take before someone else's thoughts enter my head?

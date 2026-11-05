@@ -52,8 +52,6 @@ People report four patterns during this transit. I've seen all of them, repeated
 - **New relationships feel unstable.** Starting something during Venus retrograde is notoriously tricky. The initial chemistry might be real, but the foundation is shaky — because you're not seeing the person clearly. You're seeing them through the lens of whatever you're still processing from the past.
 - **Self-worth issues surface.** Venus also rules how you value yourself. During retrograde, old insecurities about your attractiveness, desirability, or lovability can resurface — not to torture you, but to be examined and released.
 
-> *The first step toward change is awareness. The second step is acceptance.* — Nathaniel Branden
-
 ---
 
 ### The Retrograde Is Asking One Question
@@ -82,15 +80,9 @@ Here's what actually helps:
 
 ---
 
-#### Quick Self-Check
-If Venus retrograde is hitting your relationship right now:
+If Venus retrograde is hitting your relationship right now, you might sit with a few quiet questions. Is this fight actually new — or is it the same fight you've been having for months, finally boiling over? Am I staying because I want to — or because I'm scared of what happens if I leave? If I knew I'd be okay alone, completely and fully, would I still choose this person? And what's the one thing I haven't said, because saying it would change everything?
 
-* Is this fight actually new — or is it the same fight you've been having for months, finally boiling over?
-* Am I staying because I want to — or because I'm scared of what happens if I leave?
-* If I knew I'd be okay alone — completely, fully okay — would I still choose this person?
-* What's the thing I haven't said because saying it would change everything?
-
-**The retrograde isn't the problem. It's the spotlight. What it illuminates is up to you.**
+The retrograde isn't the problem. It's the spotlight. What it illuminates is yours to decide, in your own time.
 
 #### Common Questions About Venus Retrograde and Love
 **Should I break up during Venus retrograde?**

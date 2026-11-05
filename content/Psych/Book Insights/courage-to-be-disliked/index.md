@@ -18,7 +18,7 @@ pin_b: "Most of your stress isn't yours. It belongs to someone else—you're jus
 
 ## TL;DR
 
-What we actually know is this: a large slice of everyday stress isn't a reaction to a real problem, it's a reaction to someone else's problem that we've quietly taken on as ours. Alfred Adler called this the **separation of tasks**—the simple test that whoever lives with the consequences of a decision owns the emotional bill. The reason it lands hard is that most of us were taught the opposite: that being a good person means carrying the feelings of everyone around us. It doesn't. Caring about someone and being responsible for their feelings are two different things, and Adler's framework is mostly a request to notice the difference.
+Here's the idea that keeps paying rent in my head: a large slice of everyday stress isn't a reaction to a real problem, it's a reaction to someone else's problem that we've quietly taken on as ours. Alfred Adler called this the **separation of tasks**—the simple test that whoever lives with the consequences of a decision owns the emotional bill. The reason it lands hard is that most of us were taught the opposite: that being a good person means carrying the feelings of everyone around us. It doesn't. Caring about someone and being responsible for their feelings are two different things, and Adler's framework is mostly a request to notice the difference.
 
 ## What exactly is separation of tasks?
 

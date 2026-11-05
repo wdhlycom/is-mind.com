@@ -49,15 +49,13 @@ That's the trap worth naming: **the more electric the start, the more likely you
 
 Real soulmate energy doesn't feel like a storm. It feels like walking into a room you've never been in before and knowing where the furniture is. It's familiar. It's easy. It's almost boring by comparison to the chaos you're used to — and that's exactly what makes it trustworthy.
 
-> *We are most alive when we're in love.* — John Updike
-
 ---
 
 ## The eight signs that actually hold up
 
 ### Sign #1: You feel calm, not anxious
 
-**The core answer:** Real connection lowers your nervous system's baseline. If you're constantly anxious about where you stand, that's not passion. It's your body reacting to inconsistency.
+Real connection lowers your nervous system's baseline. I'll say it plainly: if you're constantly anxious about where you stand, that's not passion. It's your body reacting to inconsistency.
 
 Anxiety in relationships is often mistaken for chemistry. Your heart races. You can't stop thinking about them. You check your phone constantly. But that's not love. That's your attachment system firing because the connection feels *insecure.* Real security doesn't produce adrenaline. It produces calm.
 
@@ -67,7 +65,7 @@ If being with someone makes your nervous system settle instead of spike, pay att
 
 ### Sign #2: You don't have to perform
 
-**The core answer:** If you can be unedited — tired, unshowered, saying the wrong thing, admitting you don't know something — and they don't pull away, you're with someone who sees you, not the version of you that's trying to be impressive.
+If you can be unedited — tired, unshowered, saying the wrong thing, admitting you don't know something — and they don't pull away, you're with someone who sees you, not the version of you that's trying to be impressive.
 
 Most of us spend our early relationships performing. Best outfits. Most interesting stories. Most carefully curated version of ourselves. That's normal. But it's exhausting. And it's not sustainable.
 
@@ -77,19 +75,17 @@ Most of us spend our early relationships performing. Best outfits. Most interest
 
 ### Sign #3: Conflict feels different
 
-**The core answer:** Every couple fights. The difference is whether fighting feels like a battle to win or a puzzle to solve together.
+Every couple fights. The difference is whether fighting feels like a battle to win or a puzzle to solve together.
 
 In chaotic relationships, conflict escalates. Voices rise. Old wounds get weaponized. Someone threatens to leave. Someone shuts down.
 
 In secure relationships, conflict is still uncomfortable — but it's contained. You're arguing about the dishes, not about whether you're fundamentally unlovable. **The fight stays about the fight. It doesn't become about the relationship.**
 
-> *The meeting of two personalities is like the contact of two chemical substances: if there is any reaction, both are transformed.* — Carl Jung
-
 ---
 
 ### Sign #4: They make you want to grow — not change
 
-**The core answer:** The right person doesn't try to fix you. But their presence makes you want to become a better version of yourself — not for them, but because their belief in you makes you believe in yourself.
+The right person doesn't try to fix you. But their presence makes you want to become a better version of yourself — not for them, but because their belief in you makes you believe in yourself.
 
 Most people blur these two. There's a difference between someone who accepts you completely and someone who makes you complacent. The right person does both: they make you feel completely accepted *and* they make you want to grow. Not because you're not enough. Because you're inspired.
 
@@ -97,7 +93,7 @@ Most people blur these two. There's a difference between someone who accepts you
 
 ### Sign #5: Your intuition is quiet around them
 
-**The core answer:** If you're constantly scanning for red flags, analyzing their texts, decoding their silences — your intuition isn't warning you. It's exhausted. Real connection doesn't require constant vigilance.
+If you're constantly scanning for red flags, analyzing their texts, decoding their silences — your intuition isn't warning you. It's exhausted. Real connection doesn't require constant vigilance.
 
 Your intuition speaks clearest when it's *not* shouting. If you find yourself having to override gut feelings repeatedly with someone, the gut feelings aren't the problem. **The relationship is.**
 
@@ -107,7 +103,7 @@ Conversely, if your intuition goes quiet around someone — not because you're i
 
 ### Sign #6: You share values, not just interests
 
-**The core answer:** You can love hiking and they can hate it. You can disagree on movies, music, and restaurant choices. None of that matters long-term. What matters is whether you agree on what a good life looks like.
+You can love hiking and they can hate it. You can disagree on movies, music, and restaurant choices. None of that matters long-term. What matters is whether you agree on what a good life looks like.
 
 Do you share the same orientation toward money? Family? Honesty? Growth? Conflict? These are the things you don't discover on a first date. They emerge over months. And when they align, the surface-level differences stop mattering.
 
@@ -115,7 +111,7 @@ Do you share the same orientation toward money? Family? Honesty? Growth? Conflic
 
 ### Sign #7: They show up when it's inconvenient
 
-**The core answer:** Anyone can be present when things are good. The question is whether they're still there when things are hard, boring, inconvenient, or uncomfortable — and whether being there feels like a choice they keep making, not an obligation they resent.
+Anyone can be present when things are good. The question is whether they're still there when things are hard, boring, inconvenient, or uncomfortable — and whether being there feels like a choice they keep making, not an obligation they resent.
 
 This is the test that can't be faked. Not grand gestures. Not romantic speeches. Just: do they show up? Week after week, month after month, when there's no reward for showing up except being with you?
 
@@ -123,22 +119,15 @@ This is the test that can't be faked. Not grand gestures. Not romantic speeches.
 
 ### Sign #8: You'd choose them again
 
-**The core answer:** Not because you're afraid of being alone. Not because it's comfortable. Not because you've invested too much time. But because, knowing everything you know now — the flaws, the fights, the hard days — you would still pick them.
+Not because you're afraid of being alone. Not because it's comfortable. Not because you've invested too much time. But because, knowing everything you know now — the flaws, the fights, the hard days — you would still pick them.
 
 This is the sign that separates attachment from alignment. Attachment says "I can't leave." Alignment says "I don't want to." The difference is everything. And it's the same distinction that runs through the rest of the relationship cluster — read [Attachment Styles: The 4 Ways We Love](/psych/relationship/attachment-styles/) if you want the framework underneath it.
 
 ---
 
-### Quick self-check
+If you're trying to figure out whether someone is right for you, here's the question I'd push on you, as a friend who won't let you flatter yourself: do I feel more like myself — or less — when I'm with them? If I knew they would never change, would I still want to stay? Am I staying because I'm aligned, or because I'm afraid of starting over? If my best friend described this relationship to me, what would I tell them?
 
-If you're trying to figure out whether someone is right for you, ask yourself:
-
-* Do I feel more like myself — or less — when I'm with them?
-* If I knew they would never change, would I still want to stay?
-* Am I staying because I'm aligned — or because I'm afraid of starting over?
-* If my best friend described this relationship to me, what would I tell them?
-
-**The answers to these questions are usually more honest than the story you've been telling yourself.**
+The answers are usually more honest than the story you've been telling yourself.
 
 ---
 

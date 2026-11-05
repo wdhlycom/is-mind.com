@@ -21,7 +21,7 @@ pin_b: "Some conversations drain you and some fill you — that's your energy fi
 
 ## TL;DR
 
-What we actually know is this: the subtle energy system is a map, not a literal anatomy — and it's a map with a long cross-cultural pedigree, described independently by Indian, Chinese, and indigenous traditions. The three parts are the aura (the field around you), the seven chakras (centers along the spine, each tied to a dimension of life), and the channels (pathways for life force). You can read the system literally or metaphorically and it works either way, because what it tracks is real: emotional state shapes physical state. The practical value is diagnostic — naming where your energy flows and where it's stuck.
+Here's how I'd sum it up: the subtle energy system is a map, not a literal anatomy — and it's a map with a long cross-cultural pedigree, described independently by Indian, Chinese, and indigenous traditions. The three parts are the aura (the field around you), the seven chakras (centers along the spine, each tied to a dimension of life), and the channels (pathways for life force). You can read the system literally or metaphorically and it works either way, because what it tracks is real: emotional state shapes physical state. The practical value is diagnostic — naming where your energy flows and where it's stuck.
 
 ---
 
@@ -117,7 +117,8 @@ You don't need an altar, a teacher, or an hour a day. Four practices, five minut
 
 ---
 
-#### Quick Self-Check
+Before you move on, a few questions to run your own energy by:
+
 * After which conversation do you feel most drained — and who's in it?
 * Where in your body do you hold tension when you're stressed? That's your blocked chakra's address.
 * When was the last time you were truly grounded — barefoot, present, slow? 

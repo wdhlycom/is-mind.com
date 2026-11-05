@@ -16,7 +16,7 @@ pin_b: "That person who irritates you for no clear reason? Jung would say they'r
 
 ## TL;DR
 
-What we actually know is this: the shadow, in Jung's framework, is everything about yourself that you've learned to reject — not because it's evil, but because it didn't fit the persona you were trained to perform. The denied material doesn't disappear. It finds other ways to surface, most often as projections onto other people, as unexplained emotional overreactions, or as a recurring cast of irritating characters who follow you from job to job. The work isn't to defeat the shadow. It's to make room for it, which usually means withdrawing one projection at a time. The single most useful sentence: *that thing I can't stand in them — some version of that exists in me too.* That acknowledgment is the entire leverage point.
+Here's the part I keep coming back to: the shadow, in Jung's framework, is everything about yourself that you've learned to reject — not because it's evil, but because it didn't fit the persona you were trained to perform. The denied material doesn't disappear. It finds other ways to surface, most often as projections onto other people, as unexplained emotional overreactions, or as a recurring cast of irritating characters who follow you from job to job. The work isn't to defeat the shadow. It's to make room for it, which usually means withdrawing one projection at a time. The single most useful sentence: *that thing I can't stand in them — some version of that exists in me too.* That acknowledgment is the entire leverage point.
 
 ## What did Jung actually mean by "the shadow"?
 
@@ -54,7 +54,7 @@ The shadow won't announce itself. But it leaves a trail.
 
 **Watch for the people you secretly admire in ways that surprise you.** A surprisingly common entry to shadow material is the trait you admire in someone but couldn't possibly want for yourself — the visible ambition, the obvious sensuality, the unapologetic anger. The admiration is often a quieter form of the same longing. Jung wrote about this in *Aion* (1951): *the shadow is not a moral question. It is a question of self-knowledge.* For a more architectural view of the patterns underneath these recognitions, our [12 classic Jungian archetypes](/psych/shadow-work/12-jungian-archetypes-intro/) piece maps the most common configurations the shadow takes.
 
-**Pay attention to the jokes that land.** The thing someone laughs at, the cartoon they share, the sitcom character they quote — these are often small windows into traits the conscious self is happy to enjoy from a safe distance. Noticing them is data.
+I've learned to notice the jokes that land, too. The thing someone laughs at, the cartoon they share, the sitcom character they quote — these are often small windows into traits the conscious self is happy to enjoy from a safe distance. Noticing them is data.
 
 ### The shadow at scale
 
