@@ -72,7 +72,13 @@ const TWIKOO_ENV = import.meta.env.TWIKOO_ENV_ID || 'https://twikoo-wdhlycom.ver
       border: 1px solid rgba(232,164,176,.18);
       border-radius: 16px;
       padding: 1.4rem 1.4rem 1.6rem;
+      min-height: 420px;
     }
+    .about-board-fallback {
+      font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic;
+      font-size: 1.02rem; color: rgba(210,200,180,.65); margin: 0;
+    }
+    .about-subgrid { margin-top: 2.6rem; }
     html:not(.dark) .about-board-title { color: #9a7614; }
     html:not(.dark) .about-board-note { color: #5b5470; }
     html:not(.dark) .about-board #tcomment { background: rgba(255,255,255,0.72); border-color: rgba(124,58,237,.2); }
@@ -98,6 +104,20 @@ const TWIKOO_ENV = import.meta.env.TWIKOO_ENV_ID || 'https://twikoo-wdhlycom.ver
       <div class="about-prose">
         <Content />
       </div>
+
+      <!-- Community Board — embedded directly on the About page, above the three sub-page links. -->
+      <div class="about-board">
+        <h2 class="about-board-title">Leave a message</h2>
+        <p class="about-board-note">
+          Come with questions. Come with discoveries. Lurk, share, and realize you were never the only one thinking this way.
+        </p>
+        <div id="tcomment">
+          <p class="about-board-fallback">
+            Loading the message board… if it doesn't appear in a few seconds, the comment service may be temporarily offline.
+          </p>
+        </div>
+      </div>
+
       {subPages.length > 0 && (
         <div class="about-subgrid">
           {subPages.map((s) => (
@@ -108,15 +128,6 @@ const TWIKOO_ENV = import.meta.env.TWIKOO_ENV_ID || 'https://twikoo-wdhlycom.ver
           ))}
         </div>
       )}
-
-      <!-- Community Board — embedded directly on the About page. -->
-      <div class="about-board">
-        <h2 class="about-board-title">Leave a message</h2>
-        <p class="about-board-note">
-          Come with questions. Come with discoveries. Lurk, share, and realize you were never the only one thinking this way.
-        </p>
-        <div id="tcomment"></div>
-      </div>
     </div>
   </section>
 
