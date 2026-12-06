@@ -2,6 +2,9 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 interface Props { title: string; summary?: string; }
 const { title, summary } = Astro.props;
+
+// Optional AI backend. Same relay as the other tools.
+const AI_ENDPOINT = (import.meta.env.ORACLE_AI_ENDPOINT as string) || '';
 ---
 <BaseLayout title={title} description={summary} bodyClass="dc-page">
   <style is:global>
@@ -19,34 +22,48 @@ const { title, summary } = Astro.props;
       padding: 5rem 1.25rem 6rem;
     }
     .dc-stars { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
-    .dc-star {
-      position: absolute; border-radius: 50%;
-      background: #fff; opacity: .5;
-      animation: dcTwinkle 4s infinite ease-in-out;
-    }
+    .dc-star { position: absolute; border-radius: 50%; background: #fff; opacity: .5; animation: dcTwinkle 4s infinite ease-in-out; }
     @keyframes dcTwinkle { 0%,100% { opacity:.15; transform: scale(.7);} 50% { opacity:.9; transform: scale(1.2);} }
 
     .dc-inner { position: relative; z-index: 2; max-width: 720px; margin: 0 auto; text-align: center; }
     .dc-title {
       font-family: 'Playfair Display', Georgia, serif; font-weight: 700;
-      font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.15;
-      letter-spacing: .02em; margin: 0 0 .6rem;
+      font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.15; letter-spacing: .02em; margin: 0 0 .6rem;
       background: linear-gradient(90deg, #e8d8b8, var(--gold-bright), #c0a880);
       -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
     }
     .dc-sub {
       font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic;
-      font-size: clamp(1rem, 2.4vw, 1.25rem); color: rgba(223,214,193,.72);
-      max-width: 34rem; margin: 0 auto 2.4rem;
+      font-size: clamp(1rem, 2.4vw, 1.25rem); color: rgba(223,214,193,.72); max-width: 34rem; margin: 0 auto 2.4rem;
     }
+
+    .dc-progress { display: flex; justify-content: center; gap: .6rem; margin-bottom: 2.4rem; }
+    .dc-dot { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,.14); transition: all .4s ease; }
+    .dc-dot.on { background: var(--gold); box-shadow: 0 0 12px rgba(232,164,176,.7); }
+    .dc-dot.done { background: rgba(232,164,176,.45); }
+
+    .dc-step { display: none; animation: dcStepIn .5s ease both; }
+    .dc-step.active { display: block; }
+    @keyframes dcStepIn { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+
+    .dc-q { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; font-size: clamp(1.3rem, 3vw, 1.7rem); line-height: 1.3; color: #f3ead0; margin: 0 auto 1.8rem; max-width: 30rem; }
+    .dc-q-note { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 1.05rem; color: rgba(210,200,180,.6); margin: -1rem auto 1.6rem; max-width: 30rem; }
+
+    .dc-options { display: flex; flex-direction: column; gap: .9rem; max-width: 30rem; margin: 0 auto; }
+    .dc-opt {
+      display: block; width: 100%; text-align: left; cursor: pointer;
+      font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.15rem; color: #f3ead0;
+      background: rgba(255,255,255,.04); border: 1px solid rgba(232,164,176,.28); border-radius: 14px;
+      padding: 1rem 1.25rem; transition: all .25s ease;
+    }
+    .dc-opt:hover { border-color: var(--gold-bright); background: rgba(232,164,176,.08); transform: translateX(4px); }
+    .dc-opt .dc-opt-emoji { margin-right: .5rem; }
 
     .dc-row { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; align-items: center; margin-bottom: 1.6rem; }
     .dc-field {
-      font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.1rem;
-      color: #f3ead0; background: rgba(255,255,255,.04);
-      border: 1px solid rgba(232,164,176,.35); border-radius: 12px;
-      padding: .8rem 1rem; min-width: 12rem; outline: none; cursor: pointer;
-      transition: border-color .3s ease, box-shadow .3s ease;
+      font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.1rem; color: #f3ead0;
+      background: rgba(255,255,255,.04); border: 1px solid rgba(232,164,176,.35); border-radius: 12px;
+      padding: .8rem 1rem; min-width: 11rem; outline: none; cursor: pointer; transition: border-color .3s ease, box-shadow .3s ease;
     }
     .dc-field:focus { border-color: var(--gold-bright); box-shadow: 0 0 18px rgba(232,164,176,.25); }
     .dc-plus { font-family: 'Playfair Display', serif; font-size: 1.4rem; color: var(--gold-bright); }
@@ -54,24 +71,17 @@ const { title, summary } = Astro.props;
     .dc-btn {
       display: inline-flex; align-items: center; gap: .5rem;
       font-family: 'Playfair Display', serif; font-weight: 600; font-size: 1rem; letter-spacing: .06em;
-      padding: .95rem 2.4rem; border-radius: 9999px; cursor: pointer;
-      color: #1a1206; border: none;
-      background: linear-gradient(90deg, var(--gold), var(--gold-bright));
-      box-shadow: 0 0 30px rgba(232,164,176,.35);
+      padding: .95rem 2.4rem; border-radius: 9999px; cursor: pointer; color: #1a1206; border: none;
+      background: linear-gradient(90deg, var(--gold), var(--gold-bright)); box-shadow: 0 0 30px rgba(232,164,176,.35);
       transition: transform .25s ease, box-shadow .25s ease, opacity .25s ease;
     }
     .dc-btn:hover { transform: translateY(-2px) scale(1.03); box-shadow: 0 0 45px rgba(232,164,176,.6); }
     .dc-btn:active { transform: scale(.98); }
     .dc-btn:disabled { opacity: .5; cursor: not-allowed; }
 
-    .dc-result {
-      max-width: 560px; margin: 2.6rem auto 0;
-      opacity: 0; transform: translateY(20px);
-      transition: opacity .7s ease, transform .7s ease;
-      pointer-events: none;
-    }
+    .dc-result { max-width: 560px; margin: 2.4rem auto 0; opacity: 0; transform: translateY(20px); transition: opacity .7s ease, transform .7s ease; pointer-events: none; }
     .dc-result.show { opacity: 1; transform: translateY(0); pointer-events: auto; }
-    .dc-pair { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.4rem; color: var(--gold-bright); margin: 0 0 .3rem; }
+    .dc-pair { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.5rem; color: var(--gold-bright); margin: 0 0 .4rem; }
     .dc-pair .dc-emoji { font-size: 1.8rem; vertical-align: middle; margin: 0 .3rem; }
     .dc-score {
       font-family: 'Playfair Display', serif; font-weight: 700;
@@ -81,12 +91,25 @@ const { title, summary } = Astro.props;
     }
     .dc-bar { width: 100%; max-width: 22rem; height: 10px; border-radius: 9999px; margin: 0 auto 1.2rem; background: rgba(255,255,255,.08); overflow: hidden; }
     .dc-bar-fill { height: 100%; width: 0; border-radius: 9999px; background: linear-gradient(90deg, var(--gold), var(--gold-bright)); transition: width 1s cubic-bezier(.4,.2,.2,1); }
-    .dc-oracle {
-      font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic;
-      font-size: 1.25rem; line-height: 1.6; color: rgba(243,229,171,.9);
-      max-width: 34rem; margin: 0 auto 1.6rem;
-    }
+    .dc-oracle { max-width: 36rem; margin: 0 auto 1.8rem; text-align: left; }
+    .dc-sec { margin-bottom: 1.15rem; }
+    .dc-sec-label { display: block; margin-bottom: .35rem; font-family: 'Playfair Display', serif; font-weight: 600; font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-bright); }
+    .dc-sec p { margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.12rem; line-height: 1.62; color: rgba(233,224,203,.9); }
+    .dc-echo { margin: 1rem 0 1.6rem; padding: .9rem 1.1rem; border-radius: 12px; background: rgba(232,164,176,.07); border: 1px dashed rgba(232,164,176,.35); font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 1.1rem; color: rgba(243,229,171,.9); text-align: center; }
+    .dc-echo b { color: var(--gold-bright); font-weight: 600; }
     .dc-divider { width: 90px; height: 1px; margin: 1.4rem auto; background: linear-gradient(90deg, transparent, rgba(232,164,176,.6), transparent); }
+    .dc-loading { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 1.1rem; color: rgba(223,214,193,.75); margin: 2rem auto; }
+
+    .dc-sharewrap { max-width: 360px; margin: 0 auto 1.2rem; }
+    .dc-sharecard { width: 100%; border-radius: 16px; display: block; box-shadow: 0 18px 50px -12px rgba(0,0,0,.7), 0 0 0 1px rgba(232,164,176,.3); }
+    .dc-share-actions { display: flex; gap: .8rem; justify-content: center; flex-wrap: wrap; margin-top: 1rem; }
+    .dc-share-actions .dc-btn { padding: .75rem 1.5rem; font-size: .92rem; }
+
+    .dc-feedback { max-width: 560px; margin: 2.2rem auto 0; text-align: center; }
+    .dc-feedback p { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.08rem; color: rgba(210,200,180,.78); }
+    .dc-feedback a { color: var(--gold-bright); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(243,229,171,.5); }
+    .dc-feedback a:hover { color: #fff; border-color: #fff; }
+
     .dc-cta { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.08rem; line-height: 1.6; color: rgba(210,200,180,.78); max-width: 40rem; margin: 0 auto; }
     .dc-cta a { color: var(--gold-bright); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(243,229,171,.5); }
     .dc-cta a:hover { color: #fff; border-color: #fff; }
@@ -94,44 +117,110 @@ const { title, summary } = Astro.props;
     html:not(.dark) .dc-page { background: radial-gradient(ellipse at 50% -10%, #ece3fb 0%, transparent 55%), linear-gradient(180deg, #f8f6fc 0%, #fbfaff 100%); }
     html:not(.dark) .dc-sub { color: #5b5470; }
     html:not(.dark) .dc-star { background: #7c3aed; }
+    html:not(.dark) .dc-q { color: #3b2f63; }
+    html:not(.dark) .dc-q-note { color: #8b84a6; }
+    html:not(.dark) .dc-opt { color: #3b2f63; background: rgba(124,58,237,.04); border-color: rgba(124,58,237,.3); }
+    html:not(.dark) .dc-opt:hover { background: rgba(124,58,237,.08); }
     html:not(.dark) .dc-field { color: #2a2342; background: rgba(124,58,237,.04); border-color: rgba(124,58,237,.3); }
     html:not(.dark) .dc-oracle { color: #3b2f63; }
-    html:not(.dark) .dc-cta { color: #5b5470; }
-    html:not(.dark) .dc-cta a { color: #7c3aed; border-color: rgba(124,58,237,.4); }
-    html:not(.dark) .dc-cta a:hover { color: #4c1d95; border-color: #4c1d95; }
+    html:not(.dark) .dc-sec-label { color: #6d28d9; }
+    html:not(.dark) .dc-sec p { color: #3b2f63; }
+    html:not(.dark) .dc-echo { color: #7c3aed; background: rgba(124,58,237,.06); border-color: rgba(124,58,237,.3); }
+    html:not(.dark) .dc-echo b { color: #6d28d9; }
+    html:not(.dark) .dc-cta, html:not(.dark) .dc-feedback p { color: #5b5470; }
+    html:not(.dark) .dc-cta a, html:not(.dark) .dc-feedback a { color: #7c3aed; border-color: rgba(124,58,237,.4); }
+    html:not(.dark) .dc-cta a:hover, html:not(.dark) .dc-feedback a:hover { color: #4c1d95; border-color: #4c1d95; }
   </style>
 
-  <div class="dc-page">
+  <div class="dc-page" data-ai-endpoint={AI_ENDPOINT}>
     <div class="dc-stars" id="dcStars"></div>
 
     <div class="dc-inner">
       <h1 class="dc-title">Sign Compatibility</h1>
-      <p class="dc-sub">Choose two signs and see how their elements flow together.</p>
+      <p class="dc-sub">Choose two signs, name what you're really asking, and let the mirror show how their elements move together — and where they rub.</p>
 
-      <div class="dc-row">
-        <select id="dcA" class="dc-field"></select>
-        <span class="dc-plus">+</span>
-        <select id="dcB" class="dc-field"></select>
+      <div class="dc-progress" id="dcProgress">
+        <span class="dc-dot on" data-i="0"></span>
+        <span class="dc-dot" data-i="1"></span>
+        <span class="dc-dot" data-i="2"></span>
+        <span class="dc-dot" data-i="3"></span>
       </div>
-      <div><button class="dc-btn" id="dcBtn">💞 See the Match</button></div>
 
-      <div class="dc-result" id="dcResult">
-        <p class="dc-pair" id="dcPair"></p>
-        <div class="dc-score" id="dcScore"></div>
-        <div class="dc-bar"><div class="dc-bar-fill" id="dcBar"></div></div>
-        <p class="dc-oracle" id="dcOracle"></p>
-        <div class="dc-divider"></div>
-        <p class="dc-cta">
-          Curious about the rest of your chart? Start with the
-          <a href="/daily-oracle/">Daily Oracle</a> or ask the
-          <a href="/yes-no-tarot/">Yes / No Tarot</a>.
-        </p>
+      <!-- STEP 0: choose signs -->
+      <div class="dc-step active" data-step="0">
+        <p class="dc-q">Whose energy are you holding up to the light?</p>
+        <p class="dc-q-note">Pick your sign and the one you're wondering about.</p>
+        <div class="dc-row">
+          <select id="dcA" class="dc-field"></select>
+          <span class="dc-plus">+</span>
+          <select id="dcB" class="dc-field"></select>
+        </div>
+        <div><button class="dc-btn" id="dcNext">Continue →</button></div>
+      </div>
+
+      <!-- STEP 1: what kind of bond -->
+      <div class="dc-step" data-step="1">
+        <p class="dc-q">What is this bond to you?</p>
+        <p class="dc-q-note">It shapes what the mirror will look for.</p>
+        <div class="dc-options" id="dcBondOptions">
+          <button class="dc-opt" data-bond="romance"><span class="dc-opt-emoji">💞</span> A romantic pull</button>
+          <button class="dc-opt" data-bond="friendship"><span class="dc-opt-emoji">🤝</span> A friendship</button>
+          <button class="dc-opt" data-bond="family"><span class="dc-opt-emoji">🏠</span> Family or close circle</button>
+        </div>
+      </div>
+
+      <!-- STEP 2: one word -->
+      <div class="dc-step" data-step="2">
+        <p class="dc-q" id="dcWordQ">What is one word for the tension between you two?</p>
+        <p class="dc-q-note">Honest and plain — it becomes the thread of your reading.</p>
+        <input id="dcWord" class="dc-field" type="text" maxlength="40" placeholder="e.g. distance · spark · safety · doubt" />
+        <div><button class="dc-btn" id="dcRevealBtn">✨ Reveal the match</button></div>
+      </div>
+
+      <!-- STEP 3: reveal + result -->
+      <div class="dc-step" data-step="3">
+        <div class="dc-loading" id="dcLoading" style="display:none;">Reading how your elements move together…</div>
+
+        <div class="dc-result" id="dcResult">
+          <p class="dc-pair" id="dcPair"></p>
+          <div class="dc-score" id="dcScore"></div>
+          <div class="dc-bar"><div class="dc-bar-fill" id="dcBar"></div></div>
+          <div class="dc-echo" id="dcEcho" style="display:none;"></div>
+          <p class="dc-oracle" id="dcOracle"></p>
+          <div class="dc-divider"></div>
+
+          <div class="dc-sharewrap">
+            <img class="dc-sharecard" id="dcShareCard" alt="Your compatibility card" style="display:none;" />
+          </div>
+          <div class="dc-share-actions">
+            <button class="dc-btn" id="dcDownloadBtn" style="display:none;">⬇ Download card</button>
+            <button class="dc-btn ghost" id="dcAgainBtn">🔄 Read another pair</button>
+          </div>
+
+          <div class="dc-feedback">
+            <p>Did this land? <a href="/community/" target="_blank">Leave a note on the community board</a> — or share your card.</p>
+          </div>
+
+          <div class="dc-divider"></div>
+          <p class="dc-cta">
+            Curious about the rest of your chart? Start with the
+            <a href="/daily-oracle/">Daily Oracle</a> or ask the
+            <a href="/yes-no-tarot/">Yes / No Tarot</a>.
+          </p>
+          <p class="dc-cta" style="margin-top:1rem;">
+            Keep playing — <a href="/daily-oracle/">draw your daily card</a> or
+            <a href="/yes-no-tarot/">ask the Yes / No Tarot</a>. Or see them all on the
+            <a href="/tools/">Play &amp; Tools</a> page.
+          </p>
+        </div>
       </div>
     </div>
   </div>
 
   <script is:inline>
   (function () {
+    var AI_ENDPOINT = document.querySelector('.dc-page')?.getAttribute('data-ai-endpoint') || '';
+
     var SIGNS = [
       ["Aries","♈"],["Taurus","♉"],["Gemini","♊"],["Cancer","♋"],
       ["Leo","♌"],["Virgo","♍"],["Libra","♎"],["Scorpio","♏"],
@@ -154,33 +243,38 @@ const { title, summary } = Astro.props;
       return Math.max(45, Math.min(98, base + variation));
     }
 
-    function message(s) {
-      if (s >= 85) return "A naturally flowing pair — your elements speak the same language.";
-      if (s >= 75) return "Strong potential. A little effort turns attraction into real ease.";
-      if (s >= 65) return "Worth exploring. Differences ask for patience, not avoidance.";
-      return "An unlikely match that can work if you both choose curiosity over comfort.";
+    function localMessage(s, a, b) {
+      var ea = ELEMENT[a], eb = ELEMENT[b];
+      var shared = (ea === eb) ? 'Your elements speak the same language, which can feel like instant ease — and can also mirror back the exact friction you both avoid.' : 'Different elements pull in different directions, which asks for curiosity over comfort.';
+      if (s >= 85) return shared + ' This is a naturally flowing pair.';
+      if (s >= 75) return shared + ' Strong potential — a little honest effort turns attraction into real ease.';
+      if (s >= 65) return shared + ' Worth exploring. The differences ask for patience, not avoidance.';
+      return shared + ' An unlikely match that can work if you both choose curiosity over comfort.';
     }
 
     function initCompatibility() {
+      var steps = Array.prototype.slice.call(document.querySelectorAll('.dc-step'));
+      var dots = Array.prototype.slice.call(document.querySelectorAll('.dc-dot'));
       var selA = document.getElementById('dcA');
       var selB = document.getElementById('dcB');
-      var btn = document.getElementById('dcBtn');
+      var nextBtn = document.getElementById('dcNext');
+      var bondOptions = document.getElementById('dcBondOptions');
+      var wordInput = document.getElementById('dcWord');
+      var revealBtn = document.getElementById('dcRevealBtn');
+      var againBtn = document.getElementById('dcAgainBtn');
+      var downloadBtn = document.getElementById('dcDownloadBtn');
       var result = document.getElementById('dcResult');
+      var loading = document.getElementById('dcLoading');
       var pairEl = document.getElementById('dcPair');
       var scoreEl = document.getElementById('dcScore');
       var barEl = document.getElementById('dcBar');
+      var echoEl = document.getElementById('dcEcho');
       var oracleEl = document.getElementById('dcOracle');
-      if (!btn || !selA) return;
-      var calc = false;
+      var shareCard = document.getElementById('dcShareCard');
 
-      if (selA.options.length === 0) {
-        SIGNS.forEach(function (s) {
-          var o1 = document.createElement('option'); o1.value = s[0]; o1.textContent = s[1] + ' ' + s[0]; selA.appendChild(o1);
-          var o2 = document.createElement('option'); o2.value = s[0]; o2.textContent = s[1] + ' ' + s[0]; selB.appendChild(o2);
-        });
-        selA.selectedIndex = 0;
-        selB.selectedIndex = 6;
-      }
+      if (!nextBtn || !selA) return;
+      var state = { a: null, b: null, bond: null, word: '' };
+      var busy = false;
 
       var wrap = document.getElementById('dcStars');
       if (wrap && !wrap.dataset.ready) {
@@ -199,31 +293,195 @@ const { title, summary } = Astro.props;
         wrap.appendChild(frag);
       }
 
-      function calcMatch() {
-        if (calc) return;
-        calc = true;
-        btn.disabled = true;
+      if (selA.options.length === 0) {
+        SIGNS.forEach(function (s) {
+          var o1 = document.createElement('option'); o1.value = s[0]; o1.textContent = s[1] + ' ' + s[0]; selA.appendChild(o1);
+          var o2 = document.createElement('option'); o2.value = s[0]; o2.textContent = s[1] + ' ' + s[0]; selB.appendChild(o2);
+        });
+        selA.selectedIndex = 0;
+        selB.selectedIndex = 6;
+      }
+
+      function goTo(stepIdx) {
+        steps.forEach(function (el, i) { el.classList.toggle('active', i === stepIdx); });
+        dots.forEach(function (d, i) { d.className = 'dc-dot' + (i === stepIdx ? ' on' : (i < stepIdx ? ' done' : '')); });
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function escapeHtml(str) {
+        return String(str).replace(/[&<>"']/g, function (c) {
+          return { '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c];
+        });
+      }
+
+      nextBtn.addEventListener('click', function () {
+        state.a = selA.value;
+        state.b = selB.value;
+        goTo(1);
+      });
+
+      bondOptions.addEventListener('click', function (e) {
+        var btn = e.target.closest('.dc-opt');
+        if (!btn) return;
+        state.bond = btn.getAttribute('data-bond');
+        goTo(2);
+      });
+
+      function reveal() {
+        if (busy) return;
+        state.word = wordInput.value.trim();
+        busy = true;
+        goTo(3);
+        loading.style.display = 'block';
         result.classList.remove('show');
         barEl.style.width = '0%';
 
-        var a = selA.value, b = selB.value;
+        var a = state.a, b = state.b;
         var emojiA = SIGNS.filter(function(s){return s[0]===a;})[0][1];
         var emojiB = SIGNS.filter(function(s){return s[0]===b;})[0][1];
         var s = score(a, b);
 
-        setTimeout(function () {
-          pairEl.innerHTML = emojiA + ' ' + a + ' <span style="opacity:.6">×</span> ' + emojiB + ' ' + b;
-          scoreEl.textContent = s + '%';
+        pairEl.innerHTML = emojiA + ' ' + a + ' <span style="opacity:.6">×</span> ' + emojiB + ' ' + b;
+        scoreEl.textContent = s + '%';
+
+        var renderLocal = function () {
+          loading.style.display = 'none';
           barEl.style.width = s + '%';
-          oracleEl.textContent = message(s);
+          oracleEl.innerHTML =
+            '<div class="dc-sec"><span class="dc-sec-label">How the Elements Move</span><p>' + localMessage(s, a, b) + '</p></div>';
+          if (state.word) {
+            echoEl.style.display = 'block';
+            echoEl.innerHTML = 'You named <b>"' + escapeHtml(state.word) + '"</b> — let that word sit with this pairing.';
+          } else {
+            echoEl.style.display = 'none';
+          }
+          finish();
+        };
+
+        var finish = function () {
+          loading.style.display = 'none';
           result.classList.add('show');
-          btn.textContent = '🔄 Recalculate';
-          btn.disabled = false;
-          calc = false;
-        }, 420);
+          againBtn.style.display = 'inline-flex';
+          renderShareCard(function () {
+            shareCard.style.display = 'block';
+            downloadBtn.style.display = 'inline-flex';
+          });
+          busy = false;
+        };
+
+        if (AI_ENDPOINT) {
+          fetch(AI_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              tool: 'compatibility',
+              signA: a,
+              signB: b,
+              word: state.word || null
+            })
+          }).then(function (r) {
+            if (!r.ok) throw new Error('bad status');
+            return r.json();
+          }).then(function (j) {
+            loading.style.display = 'none';
+            barEl.style.width = s + '%';
+            if (j && j.mirror) {
+              oracleEl.innerHTML =
+                '<div class="dc-sec"><span class="dc-sec-label">The Relationship Mirror</span><p>' + escapeHtml(j.mirror) + '</p></div>' +
+                (j.reflection ? '<div class="dc-sec"><span class="dc-sec-label">A Question to Sit With</span><p>' + escapeHtml(j.reflection) + '</p></div>' : '');
+            } else {
+              renderLocal();
+              return;
+            }
+            if (state.word) {
+              echoEl.style.display = 'block';
+              echoEl.innerHTML = 'You named <b>"' + escapeHtml(state.word) + '"</b> — let that word sit with this pairing.';
+            }
+            finish();
+          }).catch(function () { renderLocal(); });
+        } else {
+          setTimeout(renderLocal, 700);
+        }
       }
 
-      btn.addEventListener('click', calcMatch);
+      revealBtn.addEventListener('click', reveal);
+      wordInput.addEventListener('keydown', function (e) { if (e.key === 'Enter') reveal(); });
+
+      againBtn.addEventListener('click', function () {
+        state = { a: null, b: null, bond: null, word: '' };
+        wordInput.value = '';
+        shareCard.style.display = 'none';
+        downloadBtn.style.display = 'none';
+        goTo(0);
+      });
+
+      function renderShareCard(cb) {
+        var c = document.createElement('canvas');
+        c.width = 720; c.height = 1080;
+        var ctx = c.getContext('2d');
+        var a = state.a, b = state.b;
+        var s = score(a, b);
+        var emojiA = SIGNS.filter(function(x){return x[0]===a;})[0][1];
+        var emojiB = SIGNS.filter(function(x){return x[0]===b;})[0][1];
+
+        var bg = ctx.createLinearGradient(0, 0, 0, 1080);
+        bg.addColorStop(0, '#2B2254');
+        bg.addColorStop(0.5, '#1A1534');
+        bg.addColorStop(1, '#0d0819');
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, 720, 1080);
+
+        var glow = ctx.createRadialGradient(360, 300, 20, 360, 300, 520);
+        glow.addColorStop(0, 'rgba(168,85,247,0.28)');
+        glow.addColorStop(1, 'rgba(168,85,247,0)');
+        ctx.fillStyle = glow;
+        ctx.fillRect(0, 0, 720, 1080);
+
+        ctx.strokeStyle = 'rgba(232,164,176,0.5)';
+        ctx.lineWidth = 3;
+        ctx.strokeRect(40, 40, 640, 1000);
+
+        ctx.textAlign = 'center';
+        ctx.fillStyle = '#F3E5AB';
+        ctx.font = '600 60px "Playfair Display", Georgia, serif';
+        ctx.fillText('Sign Compatibility', 360, 150);
+
+        ctx.font = '100px serif';
+        ctx.fillText(emojiA + ' ' + emojiB, 360, 300);
+
+        ctx.fillStyle = '#F3E5AB';
+        ctx.font = '700 56px "Playfair Display", Georgia, serif';
+        ctx.fillText(a + '  ×  ' + b, 360, 390);
+
+        ctx.fillStyle = '#F3E5AB';
+        ctx.font = '700 90px "Playfair Display", Georgia, serif';
+        ctx.fillText(s + '%', 360, 500);
+
+        ctx.strokeStyle = 'rgba(232,164,176,0.5)';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(270, 940);
+        ctx.lineTo(450, 940);
+        ctx.stroke();
+
+        ctx.fillStyle = 'rgba(232,164,176,0.85)';
+        ctx.font = '600 28px "Playfair Display", Georgia, serif';
+        ctx.fillText('is-mind.com/sign-compatibility/', 360, 990);
+
+        shareCard.src = c.toDataURL('image/png');
+        shareCard.dataset.name = (a + '-' + b + '-compatibility.png').toLowerCase().replace(/\s+/g, '-');
+
+        if (cb) cb();
+      }
+
+      downloadBtn.addEventListener('click', function () {
+        var a = document.createElement('a');
+        a.href = shareCard.src;
+        a.download = shareCard.dataset.name || 'sign-compatibility.png';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+      });
     }
 
     document.addEventListener('astro:page-load', initCompatibility);

@@ -1,0 +1,138 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Play & Tools" description="Three little interactive games to spark your intuition — pull a card, ask a question, check your sign match." bodyClass="tools-page">
+  <style is:global>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap');
+
+    .tools-page {
+      --gold: #E8A4B0;
+      --gold-bright: #F3E5AB;
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse at 50% -10%, #2B2254 0%, transparent 55%),
+        radial-gradient(ellipse at 80% 110%, #322968 0%, transparent 50%),
+        linear-gradient(180deg, #1A1534 0%, #1A1534 100%);
+      position: relative;
+      padding: 6rem 1.25rem 6rem;
+    }
+    .tp-stars { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+    .tp-star { position: absolute; border-radius: 50%; background: #fff; opacity: .5; animation: tpTwinkle 4s infinite ease-in-out; }
+    @keyframes tpTwinkle { 0%,100% { opacity:.15; transform: scale(.7);} 50% { opacity:.9; transform: scale(1.2);} }
+
+    .tp-inner { position: relative; z-index: 2; max-width: 1080px; margin: 0 auto; }
+    .tp-head { text-align: center; margin-bottom: 3rem; }
+    .tp-kicker { display: inline-block; font-size: .78rem; letter-spacing: .28em; text-transform: uppercase; color: #E8A4B0; margin-bottom: .8rem; }
+    .tp-title {
+      font-family: 'Playfair Display', Georgia, serif; font-weight: 700;
+      font-size: clamp(2.2rem, 5.5vw, 3.6rem); line-height: 1.1; letter-spacing: .02em; margin: 0 0 .8rem;
+      background: linear-gradient(90deg, #e8d8b8, var(--gold-bright), #c0a880);
+      -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .tp-sub { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: clamp(1.05rem, 2.4vw, 1.3rem); color: rgba(223,214,193,.72); max-width: 36rem; margin: 0 auto; }
+
+    .tp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.6rem; }
+    .tp-card {
+      display: flex; flex-direction: column; align-items: center; text-align: center;
+      background: rgba(255,255,255,.03); border: 1px solid rgba(232,164,176,.28); border-radius: 20px;
+      padding: 2.2rem 1.6rem 1.8rem; text-decoration: none;
+      transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+    }
+    .tp-card:hover { transform: translateY(-6px); border-color: var(--gold-bright); box-shadow: 0 20px 50px -15px rgba(0,0,0,.7), 0 0 0 1px rgba(232,164,176,.4); }
+    .tp-icon { font-size: 3.4rem; margin-bottom: 1rem; filter: drop-shadow(0 0 14px rgba(232,164,176,.5)); }
+    .tp-card-title { font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 1.4rem; color: var(--gold-bright); margin: 0 0 .5rem; }
+    .tp-card-desc { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.1rem; line-height: 1.55; color: rgba(233,224,203,.8); margin: 0 0 1.4rem; flex: 1; }
+    .tp-card-tag { font-family: 'Playfair Display', serif; font-size: .66rem; letter-spacing: .22em; text-transform: uppercase; color: rgba(232,164,176,.65); margin-bottom: 1.1rem; }
+    .tp-btn {
+      display: inline-flex; align-items: center; gap: .4rem;
+      font-family: 'Playfair Display', serif; font-weight: 600; font-size: .95rem; letter-spacing: .04em;
+      padding: .7rem 1.6rem; border-radius: 9999px; color: #1a1206;
+      background: linear-gradient(90deg, var(--gold), var(--gold-bright)); box-shadow: 0 0 24px rgba(232,164,176,.3);
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .tp-card:hover .tp-btn { transform: scale(1.04); box-shadow: 0 0 36px rgba(232,164,176,.55); }
+
+    .tp-loop { text-align: center; margin-top: 3.2rem; }
+    .tp-loop p { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 1.15rem; color: rgba(210,200,180,.72); margin-bottom: 1.4rem; }
+    .tp-loop-links { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    .tp-loop-links a { color: var(--gold-bright); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(243,229,171,.5); font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.08rem; }
+    .tp-loop-links a:hover { color: #fff; border-color: #fff; }
+
+    html:not(.dark) .tools-page { background: radial-gradient(ellipse at 50% -10%, #ece3fb 0%, transparent 55%), linear-gradient(180deg, #f8f6fc 0%, #fbfaff 100%); }
+    html:not(.dark) .tp-sub { color: #5b5470; }
+    html:not(.dark) .tp-star { background: #7c3aed; }
+    html:not(.dark) .tp-card { background: rgba(124,58,237,.04); border-color: rgba(124,58,237,.3); }
+    html:not(.dark) .tp-card-title { color: #6d28d9; }
+    html:not(.dark) .tp-card-desc { color: #3b2f63; }
+    html:not(.dark) .tp-loop p { color: #5b5470; }
+    html:not(.dark) .tp-loop-links a { color: #7c3aed; border-color: rgba(124,58,237,.4); }
+  </style>
+
+  <div class="tools-page">
+    <div class="tp-stars" id="tpStars"></div>
+
+    <div class="tp-inner">
+      <div class="tp-head">
+        <span class="tp-kicker">Play first · Read later</span>
+        <h1 class="tp-title">Your inner world, made playful</h1>
+        <p class="tp-sub">Three little games, no expertise needed. Pull a card, ask a question, check your sign match — each one flows into the next.</p>
+      </div>
+
+      <div class="tp-grid">
+        <a class="tp-card" href="/daily-oracle/">
+          <div class="tp-icon">🔮</div>
+          <div class="tp-card-tag">4-step ritual</div>
+          <h2 class="tp-card-title">Daily Oracle</h2>
+          <p class="tp-card-desc">Pick what's on your mind, choose the card you keep avoiding, name it — then draw today's mirror and carry its card with you.</p>
+          <span class="tp-btn">Draw a card →</span>
+        </a>
+
+        <a class="tp-card" href="/yes-no-tarot/">
+          <div class="tp-icon">✨</div>
+          <div class="tp-card-tag">4-step ritual</div>
+          <h2 class="tp-card-title">Yes / No Tarot</h2>
+          <p class="tp-card-desc">Hold a question, let the cards mirror the energy beneath it, and read the deeper lean it is trying to show you.</p>
+          <span class="tp-btn">Ask the cards →</span>
+        </a>
+
+        <a class="tp-card" href="/sign-compatibility/">
+          <div class="tp-icon">💞</div>
+          <div class="tp-card-tag">4-step ritual</div>
+          <h2 class="tp-card-title">Sign Compatibility</h2>
+          <p class="tp-card-desc">Choose two signs, name the tension between you, and see how their elements move together — and where they rub.</p>
+          <span class="tp-btn">Check the match →</span>
+        </a>
+      </div>
+
+      <div class="tp-loop">
+        <p>Done with one? The others are waiting — they all speak the same inner language.</p>
+        <div class="tp-loop-links">
+          <a href="/daily-oracle/">Daily Oracle</a>
+          <a href="/yes-no-tarot/">Yes / No Tarot</a>
+          <a href="/sign-compatibility/">Sign Compatibility</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+  (function () {
+    var wrap = document.getElementById('tpStars');
+    if (wrap && !wrap.dataset.ready) {
+      wrap.dataset.ready = '1';
+      var frag = document.createDocumentFragment();
+      for (var i = 0; i < 70; i++) {
+        var s = document.createElement('div');
+        s.className = 'tp-star';
+        var size = (Math.random() * 2 + 1).toFixed(1);
+        s.style.width = size + 'px'; s.style.height = size + 'px';
+        s.style.left = (Math.random() * 100).toFixed(2) + '%';
+        s.style.top = (Math.random() * 100).toFixed(2) + '%';
+        s.style.animationDelay = (Math.random() * 4).toFixed(2) + 's';
+        frag.appendChild(s);
+      }
+      wrap.appendChild(frag);
+    }
+  })();
+  </script>
+</BaseLayout>
