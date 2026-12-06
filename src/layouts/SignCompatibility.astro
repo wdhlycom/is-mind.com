@@ -114,6 +114,25 @@ const AI_ENDPOINT = (import.meta.env.ORACLE_AI_ENDPOINT as string) || '';
     .dc-cta a { color: var(--gold-bright); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(243,229,171,.5); }
     .dc-cta a:hover { color: #fff; border-color: #fff; }
 
+    /* ── follow-up chat ── */
+    .dc-chat { max-width: 560px; margin: 1.4rem auto 0; text-align: left; }
+    .dc-chat-title { font-family: 'Playfair Display', serif; font-weight: 600; font-size: 1.15rem; color: var(--gold-bright); margin: 0 0 .3rem; }
+    .dc-chat-sub { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 1rem; color: rgba(210,200,180,.72); margin: 0 0 1rem; }
+    .dc-chat-body { display: flex; flex-direction: column; gap: .6rem; max-height: 340px; overflow-y: auto; padding: .2rem .2rem .4rem; margin-bottom: .8rem; }
+    .dc-chat-msg { max-width: 88%; padding: .65rem .9rem; border-radius: 14px; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.05rem; line-height: 1.5; white-space: pre-wrap; word-break: break-word; }
+    .dc-chat-msg.ai { align-self: flex-start; background: rgba(232,164,176,.12); color: rgba(233,224,203,.95); border: 1px solid rgba(232,164,176,.25); }
+    .dc-chat-msg.user { align-self: flex-end; background: linear-gradient(90deg, #E8A4B0, #F3E5AB); color: #1a1206; }
+    .dc-chat-msg.typing { align-self: flex-start; color: rgba(232,164,176,.75); font-style: italic; }
+    .dc-chat-row { display: flex; align-items: flex-end; gap: .5rem; }
+    .dc-chat-input { flex: 1; resize: none; max-height: 120px; background: rgba(255,255,255,.05); border: 1px solid rgba(232,164,176,.3); border-radius: 12px; padding: .65rem .85rem; color: #f3ead0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.05rem; outline: none; line-height: 1.4; }
+    .dc-chat-input:focus { border-color: #F3E5AB; }
+    .dc-chat-send { flex-shrink: 0; padding: .7rem 1.1rem; }
+    .dc-chat-send:disabled { opacity: .5; cursor: not-allowed; }
+    html:not(.dark) .dc-chat-title { color: #6d28d9; }
+    html:not(.dark) .dc-chat-sub { color: #5b5470; }
+    html:not(.dark) .dc-chat-msg.ai { background: rgba(124,58,237,.06); color: #3b2f63; border-color: rgba(124,58,237,.25); }
+    html:not(.dark) .dc-chat-input { color: #2a2342; background: rgba(124,58,237,.04); border-color: rgba(124,58,237,.3); }
+
     html:not(.dark) .dc-page { background: radial-gradient(ellipse at 50% -10%, #ece3fb 0%, transparent 55%), linear-gradient(180deg, #f8f6fc 0%, #fbfaff 100%); }
     html:not(.dark) .dc-sub { color: #5b5470; }
     html:not(.dark) .dc-star { background: #7c3aed; }
@@ -199,6 +218,18 @@ const AI_ENDPOINT = (import.meta.env.ORACLE_AI_ENDPOINT as string) || '';
 
           <div class="dc-feedback">
             <p>Did this land? <a href="/community/" target="_blank">Leave a note on the community board</a> — or share your card.</p>
+          </div>
+
+          <!-- Follow-up chat -->
+          <div class="dc-divider"></div>
+          <div class="dc-chat" id="dcChat">
+            <p class="dc-chat-title">🔮 Keep talking to the guide</p>
+            <p class="dc-chat-sub">Ask about this pairing — why the friction, how to meet it, what to try next. The guide remembers your two signs and your word.</p>
+            <div class="dc-chat-body" id="dcChatBody"></div>
+            <div class="dc-chat-row">
+              <textarea id="dcChatInput" class="dc-chat-input" rows="1" placeholder="Ask the guide…" maxlength="500"></textarea>
+              <button id="dcChatSend" class="dc-btn dc-chat-send" aria-label="Send">➤</button>
+            </div>
           </div>
 
           <div class="dc-divider"></div>
@@ -482,6 +513,72 @@ const AI_ENDPOINT = (import.meta.env.ORACLE_AI_ENDPOINT as string) || '';
         a.click();
         document.body.removeChild(a);
       });
+
+      // ── follow-up chat ──
+      var chatBody = document.getElementById('dcChatBody');
+      var chatInput = document.getElementById('dcChatInput');
+      var chatSend = document.getElementById('dcChatSend');
+      var chatHistory = [];
+      var chatBusy = false;
+
+      function chatContextText() {
+        if (!state.a || !state.b) return '';
+        return '用户正在看「' + state.a + '」与「' + state.b + '」两个星座的关系' +
+          (state.bond === 'romance' ? '，属于感情关系' : state.bond === 'friendship' ? '，属于友情' : state.bond === 'family' ? '，属于家人/亲近关系' : '') +
+          (state.word ? '，用户自己形容这段关系的词是「' + state.word + '」' : '') + '。';
+      }
+
+      function addChatMsg(role, text) {
+        var d = document.createElement('div');
+        d.className = 'dc-chat-msg ' + role;
+        d.textContent = text;
+        chatBody.appendChild(d);
+        chatBody.scrollTop = chatBody.scrollHeight;
+        return d;
+      }
+      function setChatTyping(on) {
+        var t = chatBody.querySelector('.dc-chat-msg.typing');
+        if (on && !t) { t = document.createElement('div'); t.className = 'dc-chat-msg typing'; t.textContent = '…'; chatBody.appendChild(t); }
+        else if (!on && t) { t.remove(); }
+        chatBody.scrollTop = chatBody.scrollHeight;
+      }
+      function chatFallback(text) {
+        return "I hear you — " + text.slice(0, 60) + ". I'm not connected to the guide right now, but the card and sign tools still work. Try them below.";
+      }
+      async function sendChat() {
+        var text = (chatInput.value || '').trim();
+        if (!text || chatBusy) return;
+        chatInput.value = '';
+        addChatMsg('user', text);
+        chatHistory.push({ role: 'user', content: text });
+
+        if (!AI_ENDPOINT) { setTimeout(function () { addChatMsg('ai', chatFallback(text)); }, 400); return; }
+
+        chatBusy = true; chatSend.disabled = true; setChatTyping(true);
+        try {
+          var ctx = chatContextText();
+          var r = await fetch(AI_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ mode: 'chat', context: ctx, messages: chatHistory.slice(-20) })
+          });
+          if (!r.ok) throw new Error('bad status');
+          var j = await r.json();
+          var reply = j.reply || chatFallback(text);
+          addChatMsg('ai', reply);
+          chatHistory.push({ role: 'assistant', content: reply });
+        } catch (e) {
+          addChatMsg('ai', chatFallback(text));
+        } finally {
+          chatBusy = false; chatSend.disabled = false; setChatTyping(false);
+        }
+      }
+      chatSend.addEventListener('click', sendChat);
+      chatInput.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendChat(); }
+      });
+
+      if (AI_ENDPOINT) window.__ORACLE_AI_ENDPOINT__ = AI_ENDPOINT;
     }
 
     document.addEventListener('astro:page-load', initCompatibility);

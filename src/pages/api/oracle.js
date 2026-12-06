@@ -1,23 +1,25 @@
-// api/oracle.js —— 部署在 Vercel 上，作为三个互动板块（抽牌/是或否/星座）共用的 AI 中转。
-// 作用：接收网页发来的「板块 + 状态 + 牌名/星座 + 用户写的一个词」，
-//       用服务端密钥调用 DeepSeek，把结果转回网页。密钥不出服务器。
+// api/oracle.js —— 部署在 Vercel 上，作为互动板块（抽牌/是或否/星座 + 自由对话）共用的 AI 中转。
+// 两种模式：
+//   1. reading  —— 一次性的牌面/星座解读（返回 {mirror, reflection}）
+//   2. chat     —— 多轮自由对话（接收 messages 数组，返回 {reply}）
+// 密钥不出服务器。
 
-// DeepSeek 配置（优先读环境变量，没配就用默认值）
 const AI_API_URL = process.env.AI_API_URL || 'https://api.deepseek.com/chat/completions';
 const AI_MODEL = process.env.AI_MODEL || 'deepseek-chat';
 
+const CORS_ORIGINS = [
+  'https://is-mind.com',
+  'https://www.is-mind.com',
+  'http://localhost:4321',
+  'http://localhost:4322',
+  'http://localhost:3000',
+];
+
 export default async function handler(req, res) {
-  // CORS：允许来自本站的跨域请求（本地预览可能跑 4321/4322 等端口）
+  // ---- CORS ----
   const origin = req.headers.origin || '';
-  const allowedOrigins = [
-    'https://is-mind.com',
-    'https://www.is-mind.com',
-    'http://localhost:4321',
-    'http://localhost:4322',
-    'http://localhost:3000',
-  ];
   if (origin) {
-    if (allowedOrigins.includes(origin)) {
+    if (CORS_ORIGINS.includes(origin)) {
       res.setHeader('Access-Control-Allow-Origin', origin);
       res.setHeader('Vary', 'Origin');
     } else {
@@ -28,13 +30,10 @@ export default async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
   res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
 
-  // 预检请求
   if (req.method === 'OPTIONS') {
     res.status(204).end();
     return;
   }
-
-  // 只允许 POST
   if (req.method !== 'POST') {
     res.status(405).json({ error: 'Method not allowed' });
     return;
@@ -48,16 +47,90 @@ export default async function handler(req, res) {
     return;
   }
 
-  const { tool, focus, card, reversed, signA, signB, word } = body || {};
-
-  // 密钥：在 Vercel 环境变量里配，名字叫 AI_API_KEY（填你的 DeepSeek key）
   const API_KEY = process.env.AI_API_KEY;
   if (!API_KEY) {
     res.status(500).json({ error: 'Server not configured' });
     return;
   }
 
-  // 根据板块拼 prompt
+  const mode = body?.mode || 'reading';
+
+  if (mode === 'chat') {
+    return handleChat(body, res);
+  }
+  return handleReading(body, res);
+}
+
+// ============ 多轮自由对话 ============
+async function handleChat(body, res) {
+  const messages = Array.isArray(body?.messages) ? body.messages : [];
+  if (messages.length === 0) {
+    res.status(400).json({ error: 'Missing messages' });
+    return;
+  }
+
+  // 从上下文里带上的牌面/星座信息（可选），让 AI 记住用户正在解读什么
+  const context = body?.context || '';
+  const system = [
+    '你是 is-mind.com 的灵性引导者，用荣格心理学的视角温柔地对话。',
+    '你是一个温和、克制、有共情的倾听者，不是算命先生。',
+    '你绝不预测具体吉凶祸福，绝不给出医疗、财务、法律建议，绝不说教。',
+    '你的方式是「镜照」：把用户还没说出口的内心状态轻轻照见出来，而不是替用户做决定。',
+    '每次回复控制在 40–90 词，口语化、真诚，像一位懂心理学的朋友在聊天。',
+    '如果用户情绪低落，先接住情绪，再轻轻引导。',
+    '用英文回复，除非用户用中文，那你就用中文。',
+    context ? `\n当前对话的背景是：${context}\n请自然地延续这个背景，不要生硬地重述。` : '',
+  ].join('\n');
+
+  const payloadMessages = [
+    { role: 'system', content: system },
+    ...messages.slice(-20), // 最多带最近 20 条，防止超长
+  ];
+
+  try {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 30000); // 聊天给 30 秒
+
+    const r = await fetch(AI_API_URL, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Authorization': `Bearer ${API_KEY}`,
+      },
+      body: JSON.stringify({
+        model: AI_MODEL,
+        messages: payloadMessages,
+        temperature: 0.85,
+        max_tokens: 700,
+      }),
+      signal: controller.signal,
+    });
+    clearTimeout(timer);
+
+    if (!r.ok) {
+      const t = await r.text();
+      console.error('AI chat error', r.status, t.slice(0, 300));
+      res.status(502).json({ error: 'Upstream error' });
+      return;
+    }
+
+    const data = await r.json();
+    const reply = data?.choices?.[0]?.message?.content || '';
+    res.status(200).json({ reply });
+  } catch (e) {
+    if (e.name === 'AbortError') {
+      res.status(504).json({ error: 'Upstream timeout' });
+    } else {
+      console.error(e);
+      res.status(500).json({ error: 'Internal error' });
+    }
+  }
+}
+
+// ============ 一次性解读 ============
+async function handleReading(body, res) {
+  const { tool, focus, card, reversed, signA, signB, word } = body || {};
+
   let prompt;
   const toolName = tool || 'oracle';
 
@@ -76,7 +149,6 @@ export default async function handler(req, res) {
       `严格按以下 JSON 格式输出，不要输出任何其他文字：\n` +
       `{"mirror":"...","reflection":"..."}`;
   } else {
-    // oracle（抽牌）与 yesno（是/否）共用这一套
     if (!card) {
       res.status(400).json({ error: 'Missing card' });
       return;
@@ -104,7 +176,7 @@ export default async function handler(req, res) {
 
   try {
     const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 15000); // 15 秒超时
+    const timer = setTimeout(() => controller.abort(), 15000);
 
     const r = await fetch(AI_API_URL, {
       method: 'POST',
@@ -131,7 +203,6 @@ export default async function handler(req, res) {
 
     const data = await r.json();
     const content = data?.choices?.[0]?.message?.content || '';
-    // 从 AI 输出里抠出 JSON（AI 有时会多输出前后缀或 ```json 包裹）
     const stripped = content.replace(/```json|```/g, '');
     const match = stripped.match(/\{[\s\S]*\}/);
     let parsed = null;
@@ -145,7 +216,6 @@ export default async function handler(req, res) {
     });
   } catch (e) {
     if (e.name === 'AbortError') {
-      console.error('AI timeout');
       res.status(504).json({ error: 'Upstream timeout' });
     } else {
       console.error(e);

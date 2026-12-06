@@ -78,7 +78,6 @@ const organizationSchema = {
               <a href="/energy/" class="text-white/85 hover:text-[#E8A4B0] font-bold text-sm whitespace-nowrap transition-colors duration-300">Energy & Chakras</a>
               <a href="/astrology/" class="text-white/85 hover:text-[#E8A4B0] font-bold text-sm whitespace-nowrap transition-colors duration-300">Astrology & Symbols</a>
               <a href="/reviews/" class="text-white/85 hover:text-[#E8A4B0] font-bold text-sm whitespace-nowrap transition-colors duration-300">Reviews & Tools</a>
-              <a href="/tools/" class="text-white/85 hover:text-[#E8A4B0] font-bold text-sm whitespace-nowrap transition-colors duration-300">Play &amp; Tools</a>
               <a href="/tags/" class="text-white/85 hover:text-[#E8A4B0] font-bold text-sm whitespace-nowrap transition-colors duration-300">Index</a>
             </div>
           </div>
@@ -143,7 +142,6 @@ const organizationSchema = {
         <a href="/energy/" class="text-white font-bold py-2 border-b border-gray-700/50">Energy & Chakras</a>
         <a href="/astrology/" class="text-white font-bold py-2 border-b border-gray-700/50">Astrology & Symbols</a>
         <a href="/reviews/" class="text-white font-bold py-2 border-b border-gray-700/50">Reviews & Tools</a>
-        <a href="/tools/" class="text-white font-bold py-2 border-b border-gray-700/50">Play &amp; Tools</a>
         <a href="/tags/" class="text-white font-bold py-2 border-b border-gray-700/50">Index</a>
         <a href="/about/" class="text-white font-bold py-2 border-b border-gray-700/50">About us</a>
         <form action="/search/" method="get" class="pt-2">
@@ -177,6 +175,25 @@ const organizationSchema = {
       </svg>
       <span class="community-fab-text">Message</span>
     </a>
+
+    <!-- Floating AI chat (all pages) — dismissible via the X. -->
+    <button id="mystic-fab" class="mystic-fab" aria-label="Chat with the guide">
+      <span class="mystic-fab-icon">🔮</span>
+      <span class="mystic-fab-text">Ask the guide</span>
+    </button>
+    <div id="mystic-panel" class="mystic-panel" role="dialog" aria-label="Chat with the guide">
+      <div class="mystic-head">
+        <span class="mystic-title">🔮 Ask the guide</span>
+        <button id="mystic-close" class="mystic-close" aria-label="Close chat">&times;</button>
+      </div>
+      <div class="mystic-body" id="mystic-body">
+        <div class="mystic-msg ai">Hi, I'm your guide. Tell me what's on your mind — love, work, or something harder to name. We can talk, and I can also point you to a card or a sign match.</div>
+      </div>
+      <div class="mystic-input-row">
+        <textarea id="mystic-input" class="mystic-input" rows="1" placeholder="Type here…" maxlength="500"></textarea>
+        <button id="mystic-send" class="mystic-send" aria-label="Send">➤</button>
+      </div>
+    </div>
 
     <footer class="py-6 text-center" style="background: #211B43;">
       <div class="w-full px-3 sm:px-6">
@@ -296,6 +313,94 @@ const organizationSchema = {
         });
       }
 
+      // ── AI chat floating widget ──
+      function initMysticChat(){
+        var fab = document.getElementById('mystic-fab');
+        var panel = document.getElementById('mystic-panel');
+        var close = document.getElementById('mystic-close');
+        var body = document.getElementById('mystic-body');
+        var input = document.getElementById('mystic-input');
+        var send = document.getElementById('mystic-send');
+        if(!fab || !panel) return;
+
+        // AI endpoint injected via a global set by the page, or read from body attr
+        var aiEndpoint = window.__ORACLE_AI_ENDPOINT__ || document.body.getAttribute('data-ai-endpoint') || '';
+        var history = []; // {role, content}
+        var busy = false;
+
+        function open(){ panel.classList.add('open'); if(input) setTimeout(function(){ input.focus(); }, 60); }
+        function closeP(){ panel.classList.remove('open'); }
+        fab.addEventListener('click', function(){ panel.classList.contains('open') ? closeP() : open(); });
+        close.addEventListener('click', closeP);
+
+        function addMsg(role, text){
+          var d = document.createElement('div');
+          d.className = 'mystic-msg ' + role;
+          d.textContent = text;
+          body.appendChild(d);
+          body.scrollTop = body.scrollHeight;
+          return d;
+        }
+
+        function setTyping(on){
+          var t = body.querySelector('.mystic-msg.typing');
+          if(on && !t){
+            t = document.createElement('div');
+            t.className = 'mystic-msg typing';
+            t.textContent = '…';
+            body.appendChild(t);
+          } else if(!on && t){
+            t.remove();
+          }
+          body.scrollTop = body.scrollHeight;
+        }
+
+        function fallbackReply(text){
+          // local, no-AI fallback: mirror the question gently
+          return "I hear you. " + text.slice(0, 60) + " — tell me a little more, and I'll sit with it. (I'm offline for now, but the card and sign tools still work below.)";
+        }
+
+        async function doSend(){
+          var text = (input.value || '').trim();
+          if(!text || busy) return;
+          input.value = '';
+          addMsg('user', text);
+          history.push({ role: 'user', content: text });
+
+          if(!aiEndpoint){
+            setTimeout(function(){ addMsg('ai', fallbackReply(text)); }, 400);
+            return;
+          }
+
+          busy = true;
+          send.disabled = true;
+          setTyping(true);
+          try {
+            var r = await fetch(aiEndpoint, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ mode: 'chat', messages: history.slice(-20) })
+            });
+            if(!r.ok) throw new Error('bad status');
+            var j = await r.json();
+            var reply = j.reply || fallbackReply(text);
+            addMsg('ai', reply);
+            history.push({ role: 'assistant', content: reply });
+          } catch(e) {
+            addMsg('ai', fallbackReply(text));
+          } finally {
+            busy = false;
+            send.disabled = false;
+            setTyping(false);
+          }
+        }
+
+        send.addEventListener('click', doSend);
+        input.addEventListener('keydown', function(e){
+          if(e.key === 'Enter' && !e.shiftKey){ e.preventDefault(); doSend(); }
+        });
+      }
+
       function initAll(){
         applyStoredTheme();
         var t = document.getElementById('theme-toggle');
@@ -304,6 +409,7 @@ const organizationSchema = {
         initMobileMenu();
         initLogoPlayer();
         initLangToggle();
+        initMysticChat();
       }
 
       document.addEventListener('astro:page-load', initAll);
@@ -315,6 +421,69 @@ const organizationSchema = {
     })();
     </script>
     <style is:global>
+      /* ── AI chat floating widget (all pages) ── */
+      .mystic-fab {
+        position: fixed; right: 20px; bottom: 92px; z-index: 90;
+        display: flex; align-items: center; gap: .45rem;
+        background: linear-gradient(90deg, #E8A4B0, #F3E5AB);
+        color: #1a1206; border: none; border-radius: 9999px;
+        padding: .7rem 1.15rem; font-family: 'Playfair Display', Georgia, serif;
+        font-weight: 600; font-size: .92rem; cursor: pointer;
+        box-shadow: 0 6px 24px -4px rgba(232,164,176,.55);
+        transition: transform .25s ease, box-shadow .25s ease;
+      }
+      .mystic-fab:hover { transform: translateY(-2px); box-shadow: 0 12px 34px -4px rgba(232,164,176,.7); }
+      .mystic-fab-icon { font-size: 1.1rem; }
+      .mystic-panel {
+        position: fixed; right: 20px; bottom: 148px; z-index: 91;
+        width: min(360px, calc(100vw - 40px)); max-height: 70vh;
+        display: none; flex-direction: column;
+        background: linear-gradient(160deg, #1b1130 0%, #0c0718 100%);
+        border: 1px solid rgba(232,164,176,.4); border-radius: 18px;
+        overflow: hidden; box-shadow: 0 24px 70px -15px rgba(0,0,0,.85), 0 0 0 1px rgba(232,164,176,.25);
+      }
+      .mystic-panel.open { display: flex; }
+      .mystic-head {
+        display: flex; align-items: center; justify-content: space-between;
+        padding: .85rem 1.1rem; border-bottom: 1px solid rgba(232,164,176,.25);
+        background: rgba(232,164,176,.06);
+      }
+      .mystic-title { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; font-size: 1rem; color: #F3E5AB; }
+      .mystic-close {
+        background: none; border: none; color: rgba(223,214,193,.7); font-size: 1.6rem;
+        line-height: 1; cursor: pointer; padding: 0 .2rem; transition: color .2s ease;
+      }
+      .mystic-close:hover { color: #E8A4B0; }
+      .mystic-body {
+        flex: 1; overflow-y: auto; padding: 1rem 1.1rem;
+        display: flex; flex-direction: column; gap: .7rem;
+      }
+      .mystic-msg {
+        max-width: 85%; padding: .7rem .95rem; border-radius: 14px;
+        font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.05rem; line-height: 1.5;
+        white-space: pre-wrap; word-break: break-word;
+      }
+      .mystic-msg.ai { align-self: flex-start; background: rgba(232,164,176,.12); color: rgba(233,224,203,.95); border: 1px solid rgba(232,164,176,.25); }
+      .mystic-msg.user { align-self: flex-end; background: linear-gradient(90deg, #E8A4B0, #F3E5AB); color: #1a1206; }
+      .mystic-msg.typing { align-self: flex-start; color: rgba(232,164,176,.75); font-style: italic; }
+      .mystic-input-row { display: flex; align-items: flex-end; gap: .5rem; padding: .7rem .9rem; border-top: 1px solid rgba(232,164,176,.25); }
+      .mystic-input {
+        flex: 1; resize: none; max-height: 120px;
+        background: rgba(255,255,255,.05); border: 1px solid rgba(232,164,176,.3); border-radius: 12px;
+        padding: .65rem .85rem; color: #f3ead0; font-family: 'Cormorant Garamond', Georgia, serif;
+        font-size: 1.05rem; outline: none; line-height: 1.4;
+      }
+      .mystic-input:focus { border-color: #F3E5AB; }
+      .mystic-send {
+        flex-shrink: 0; width: 40px; height: 40px; border-radius: 50%; border: none; cursor: pointer;
+        background: linear-gradient(90deg, #E8A4B0, #F3E5AB); color: #1a1206; font-size: 1.05rem;
+        transition: transform .2s ease, opacity .2s ease;
+      }
+      .mystic-send:disabled { opacity: .5; cursor: not-allowed; }
+      .mystic-send:hover:not(:disabled) { transform: scale(1.06); }
+      .mystic-tools { margin-top: .4rem; font-size: .9rem; color: rgba(232,164,176,.85); }
+      .mystic-tools a { color: #F3E5AB; text-decoration: underline; }
+
       /* ── Image lightbox (click to zoom) ── */
       .prose img { cursor: zoom-in; }
       .lb-overlay {
