@@ -1,0 +1,301 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Moon Calendar" description="Enter a date and see the moon's phase on that day — and what it meant for your mood." bodyClass="mc-page">
+  <style is:global>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap');
+
+    .mc-page {
+      --gold: #E8A4B0; --gold-bright: #F3E5AB;
+      min-height: 100vh;
+      background: radial-gradient(ellipse at 50% -10%, #1f1b45 0%, transparent 55%), radial-gradient(ellipse at 80% 110%, #2a2158 0%, transparent 50%), linear-gradient(180deg, #12102e 0%, #12102e 100%);
+      position: relative; padding: 5rem 1.25rem 6rem;
+    }
+    .mc-stars { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+    .mc-star { position: absolute; border-radius: 50%; background: #fff; opacity: .5; animation: mcTwinkle 4s infinite ease-in-out; }
+    @keyframes mcTwinkle { 0%,100% { opacity:.15; transform: scale(.7);} 50% { opacity:.9; transform: scale(1.2);} }
+
+    .mc-inner { position: relative; z-index: 2; max-width: 680px; margin: 0 auto; text-align: center; }
+    .mc-kicker { display: inline-block; font-size: .78rem; letter-spacing: .28em; text-transform: uppercase; color: #E8A4B0; margin-bottom: .8rem; }
+    .mc-title { font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: clamp(2.1rem, 5.5vw, 3.3rem); line-height: 1.1; margin: 0 0 .9rem; background: linear-gradient(90deg, #e8d8b8, var(--gold-bright), #c0a880); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+    .mc-sub { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: clamp(1.05rem, 2.4vw, 1.25rem); color: rgba(223,214,193,.72); max-width: 30rem; margin: 0 auto 2.6rem; line-height: 1.6; }
+
+    .mc-step { display: none; animation: mcIn .5s ease both; }
+    .mc-step.active { display: block; }
+    @keyframes mcIn { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+
+    .mc-q { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; font-size: clamp(1.25rem, 3vw, 1.65rem); line-height: 1.35; color: #f3ead0; margin: 0 auto 1.4rem; max-width: 32rem; }
+    .mc-q-note { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 1rem; color: rgba(210,200,180,.6); margin: -0.6rem auto 1.6rem; max-width: 30rem; }
+    .mc-field { width: 100%; max-width: 26rem; margin: 0 auto 1.4rem; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.2rem; color: #f3ead0; background: rgba(255,255,255,.04); border: 1px solid rgba(232,164,176,.35); border-radius: 12px; padding: .9rem 1.1rem; text-align: center; outline: none; transition: border-color .3s ease, box-shadow .3s ease; }
+    .mc-field:focus { border-color: var(--gold-bright); box-shadow: 0 0 18px rgba(232,164,176,.25); }
+
+    .mc-result { max-width: 560px; margin: 0 auto; }
+    .mc-moon { position: relative; width: 200px; height: 200px; margin: 0 auto 1.6rem; }
+    .mc-moon-body { position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle at 38% 38%, #fdf6e3, #f3e5c0 55%, #d9c78f); box-shadow: 0 0 60px rgba(243,229,171,.35), 0 18px 50px -15px rgba(0,0,0,.7); transition: all 1.2s ease; }
+    .mc-moon-body.new { background: radial-gradient(circle at 38% 38%, #3a3358, #241d3e 70%); box-shadow: 0 0 30px rgba(150,140,190,.2), 0 18px 50px -15px rgba(0,0,0,.7); }
+    .mc-moon-body.waxing { background: radial-gradient(circle at 50% 50%, #fdf6e3 0%, #f3e5c0 50%, #2a2450 50%, #1a1534 100%); box-shadow: 0 0 50px rgba(243,229,171,.3), 0 18px 50px -15px rgba(0,0,0,.7); }
+    .mc-moon-body.waning { background: radial-gradient(circle at 50% 50%, #fdf6e3 0%, #f3e5c0 50%, #1a1534 50%, #1a1534 100%); box-shadow: 0 0 50px rgba(243,229,171,.3), 0 18px 50px -15px rgba(0,0,0,.7); }
+    .mc-moon-name { font-family: 'Playfair Display', serif; font-weight: 700; font-size: clamp(1.6rem, 5vw, 2.2rem); margin: 0 0 .4rem; background: linear-gradient(90deg, var(--gold-bright), #fff3cf, var(--gold-bright)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+    .mc-moon-sub { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 1.05rem; color: rgba(232,164,176,.8); margin-bottom: 1.4rem; }
+    .mc-meaning { max-width: 36rem; margin: 0 auto 1.8rem; text-align: left; }
+    .mc-meaning p { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.15rem; line-height: 1.65; color: rgba(233,224,203,.9); margin: 0 0 1rem; }
+    .mc-reflect { margin: 1rem 0 1.6rem; padding: .9rem 1.1rem; border-radius: 12px; background: rgba(232,164,176,.07); border: 1px dashed rgba(232,164,176,.35); font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 1.15rem; color: rgba(243,229,171,.9); text-align: center; }
+
+    .mc-btn { display: inline-flex; align-items: center; gap: .5rem; font-family: 'Playfair Display', serif; font-weight: 600; font-size: .95rem; letter-spacing: .04em; padding: .75rem 1.6rem; border-radius: 9999px; cursor: pointer; color: #1a1206; border: none; background: linear-gradient(90deg, var(--gold), var(--gold-bright)); box-shadow: 0 0 24px rgba(232,164,176,.3); transition: transform .25s ease, box-shadow .25s ease; }
+    .mc-btn:hover { transform: translateY(-2px); box-shadow: 0 0 36px rgba(232,164,176,.55); }
+    .mc-btn.ghost { background: transparent; color: var(--gold-bright); border: 1px solid rgba(232,164,176,.4); box-shadow: none; }
+    .mc-btn.ghost:hover { background: rgba(232,164,176,.08); }
+
+    .mc-soundrow { display: flex; gap: .7rem; justify-content: center; flex-wrap: wrap; margin-top: 1.2rem; }
+    .mc-toggle { display: inline-flex; align-items: center; gap: .45rem; cursor: pointer; user-select: none; font-family: 'Cormorant Garamond', Georgia, serif; font-size: .98rem; color: rgba(223,214,193,.78); border: 1px solid rgba(232,164,176,.25); border-radius: 9999px; padding: .42rem .95rem; transition: border-color .25s ease, background .25s ease; }
+    .mc-toggle:hover { border-color: var(--gold-bright); }
+    .mc-toggle input { accent-color: #E8A4B0; width: 15px; height: 15px; cursor: pointer; margin: 0; }
+    .mc-toggle.on { background: rgba(232,164,176,.1); border-color: var(--gold-bright); }
+
+    .mc-sharewrap { max-width: 340px; margin: 1.6rem auto 1.2rem; }
+    .mc-sharecard { width: 100%; border-radius: 16px; display: block; box-shadow: 0 18px 50px -12px rgba(0,0,0,.7), 0 0 0 1px rgba(232,164,176,.3); }
+    .mc-share-actions { display: flex; gap: .8rem; justify-content: center; flex-wrap: wrap; margin-top: .8rem; }
+
+    .mc-divider { width: 80px; height: 1px; margin: 2.4rem auto; background: linear-gradient(90deg, transparent, rgba(232,164,176,.5), transparent); }
+    .mc-cta { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.08rem; line-height: 1.6; color: rgba(210,200,180,.78); max-width: 40rem; margin: 0 auto; }
+    .mc-cta a { color: var(--gold-bright); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(243,229,171,.5); }
+    .mc-cta a:hover { color: #fff; border-color: #fff; }
+
+    html:not(.dark) .mc-page { background: radial-gradient(ellipse at 50% -10%, #ece3fb 0%, transparent 55%), linear-gradient(180deg, #f8f6fc 0%, #fbfaff 100%); }
+    html:not(.dark) .mc-star { background: #7c3aed; }
+    html:not(.dark) .mc-sub, html:not(.dark) .mc-cta { color: #5b5470; }
+    html:not(.dark) .mc-q { color: #3b2f63; }
+    html:not(.dark) .mc-q-note { color: #8b84a6; }
+    html:not(.dark) .mc-field { color: #2a2342; background: rgba(124,58,237,.04); border-color: rgba(124,58,237,.3); }
+    html:not(.dark) .mc-meaning p { color: #3b2f63; }
+    html:not(.dark) .mc-toggle { color: #5b5470; border-color: rgba(124,58,237,.3); }
+  </style>
+
+  <div class="mc-page">
+    <div class="mc-stars" id="mcStars"></div>
+
+    <div class="mc-inner">
+      <span class="mc-kicker">The moon on the day you were born</span>
+      <h1 class="mc-title">Your Moon Phase</h1>
+      <p class="mc-sub">The moon was in a particular phase on any day you choose. Enter a date — a birthday, an anniversary — and see what the sky was saying.</p>
+
+      <div class="mc-step active" id="mcStep">
+        <p class="mc-q">Which date do you want to look at?</p>
+        <p class="mc-q-note">Any day — the moon remembers them all.</p>
+        <input id="mcDate" class="mc-field" type="date" />
+        <div><button class="mc-btn" id="mcRevealBtn">🌙 Show me the moon</button></div>
+      </div>
+
+      <div class="mc-result" id="mcResult" style="display:none;">
+        <div class="mc-moon"><div class="mc-moon-body" id="mcMoon"></div></div>
+        <h2 class="mc-moon-name" id="mcName"></h2>
+        <div class="mc-moon-sub" id="mcSub"></div>
+        <div class="mc-meaning" id="mcMeaning"></div>
+        <div class="mc-reflect" id="mcReflect"></div>
+
+        <div class="mc-sharewrap"><img class="mc-sharecard" id="mcShareCard" alt="Your moon phase" style="display:none;" /></div>
+        <div class="mc-share-actions">
+          <button class="mc-btn" id="mcDownloadBtn" style="display:none;">⬇ Download card</button>
+          <button class="mc-btn ghost" id="mcAgainBtn">🔄 Pick another day</button>
+        </div>
+        <div class="mc-soundrow">
+          <label class="mc-toggle" id="mcSoundToggle" title="Moon sounds"><input type="checkbox" id="mcSoundChk" checked /><span>Sound</span></label>
+          <label class="mc-toggle" id="mcVoiceToggle" title="Read aloud"><input type="checkbox" id="mcVoiceChk" checked /><span>Read aloud</span></label>
+        </div>
+      </div>
+
+      <div class="mc-divider"></div>
+      <p class="mc-cta">
+        Found your moon? See your numbers — <a href="/numerology/">find your life path</a>,
+        <a href="/aura-color/">read your aura</a>, or
+        <a href="/zodiac-wheel/">spin the wheel</a>. Every game lives on the
+        <a href="/reviews/">Reviews &amp; Tools</a> page.
+      </p>
+    </div>
+  </div>
+
+  <script src="/mystic-audio.js" defer></script>
+  <script is:inline>
+  (function () {
+    var stars = document.getElementById('mcStars');
+    if (stars && !stars.dataset.ready) {
+      stars.dataset.ready = '1';
+      var frag = document.createDocumentFragment();
+      for (var i = 0; i < 70; i++) {
+        var s = document.createElement('div');
+        s.className = 'mc-star';
+        var size = (Math.random() * 2 + 1).toFixed(1);
+        s.style.width = size + 'px'; s.style.height = size + 'px';
+        s.style.left = (Math.random() * 100).toFixed(2) + '%';
+        s.style.top = (Math.random() * 100).toFixed(2) + '%';
+        s.style.animationDelay = (Math.random() * 4).toFixed(2) + 's';
+        frag.appendChild(s);
+      }
+      stars.appendChild(frag);
+    }
+
+    var MA = window.MysticAudio || null;
+    var soundOn = true, voiceOn = true;
+    try {
+      if (localStorage.getItem('moon-sound') === '0') soundOn = false;
+      if (localStorage.getItem('moon-voice') === '0') voiceOn = false;
+    } catch (e) {}
+
+    var PHASES = [
+      { name: "New Moon", sub: "the dark seed, the quiet beginning", css: "new",
+        meaning: "The New Moon is the blank page — a time of beginnings, intention, and things not yet visible. Born under it, you carry the energy of fresh starts. You begin things easily, and your challenge is to tend what you start past the first spark.",
+        reflect: "What are you ready to begin — and willing to nurture past the excitement?" },
+      { name: "Waxing Crescent", sub: "the first sliver of light", css: "waxing",
+        meaning: "The Waxing Crescent is hope taking form — the first small proof that the intention is working. You are a builder of momentum. Your gift is turning a flicker into a flame; your lesson is patience, because the best things still grow slowly.",
+        reflect: "What small thing is growing in you that deserves more of your attention?" },
+      { name: "First Quarter", sub: "the point of decision", css: "waxing",
+        meaning: "The First Quarter is the moment of decision — the halfway point where you must push or turn back. You are decisive and action-oriented, and you thrive when there is a clear challenge. Your lesson is to commit, not to endlessly second-guess.",
+        reflect: "Where are you standing at a fork, refusing to choose?" },
+      { name: "Waxing Gibbous", sub: "the refinement before fullness", css: "waxing",
+        meaning: "The Waxing Gibbous is the polish before completion — refining, adjusting, perfecting. You have a gift for detail and craft. Your lesson is to know when something is good enough, and to release it rather than endlessly refining.",
+        reflect: "What are you still polishing that is already ready?" },
+      { name: "Full Moon", sub: "the peak, the revelation", css: "full",
+        meaning: "The Full Moon is culmination — the moment everything is lit up, for better and worse. You feel things intensely and you illuminate what is hidden around you. Your lesson is to ride the emotional high tide without being swept away by it.",
+        reflect: "What is being illuminated in your life right now that you cannot look away from?" },
+      { name: "Waning Gibbous", sub: "the giving back", css: "waning",
+        meaning: "The Waning Gibbous is the harvest shared — gratitude, teaching, giving back what you have learned. You are a natural teacher and giver. Your lesson is to receive as well as you give, and to let others care for you in return.",
+        reflect: "What have you learned that you are meant to pass on?" },
+      { name: "Last Quarter", sub: "the release, the letting go", css: "waning",
+        meaning: "The Last Quarter is the time of release — clearing out what no longer serves, forgiving, finishing. You are a natural closer and healer of endings. Your lesson is to let go gracefully, without turning every ending into a battle.",
+        reflect: "What are you holding onto that is asking to be released?" },
+      { name: "Waning Crescent", sub: "the surrender before rebirth", css: "waning",
+        meaning: "The Waning Crescent is the surrender before the new — rest, reflection, and turning inward. You are deeply reflective and wise about cycles. Your lesson is to trust the dark as much as the light, and to rest without guilt.",
+        reflect: "Where is life asking you to rest and trust that the next beginning will come?" }
+    ];
+
+    // Moon phase calculation using a known new moon epoch (2000-01-06) and the 29.53-day cycle
+    function moonPhase(dateStr) {
+      var parts = dateStr.split('-');
+      var d = new Date(parts[0], parts[1] - 1, parts[2]);
+      var epoch = new Date(2000, 0, 6).getTime();
+      var diffDays = (d.getTime() - epoch) / 86400000;
+      var phase = ((diffDays % 29.53058867) + 29.53058867) % 29.53058867;
+      var idx = Math.floor((phase / 29.53058867) * 8) % 8;
+      return idx;
+    }
+
+    var stepEl = document.getElementById('mcStep');
+    var dateInput = document.getElementById('mcDate');
+    var revealBtn = document.getElementById('mcRevealBtn');
+    var resultEl = document.getElementById('mcResult');
+    var moonEl = document.getElementById('mcMoon');
+    var nameEl = document.getElementById('mcName');
+    var subEl = document.getElementById('mcSub');
+    var meaningEl = document.getElementById('mcMeaning');
+    var reflectEl = document.getElementById('mcReflect');
+    var shareCard = document.getElementById('mcShareCard');
+    var downloadBtn = document.getElementById('mcDownloadBtn');
+    var againBtn = document.getElementById('mcAgainBtn');
+    var soundChk = document.getElementById('mcSoundChk');
+    var voiceChk = document.getElementById('mcVoiceChk');
+    var soundToggle = document.getElementById('mcSoundToggle');
+    var voiceToggle = document.getElementById('mcVoiceToggle');
+
+    function reveal() {
+      var v = dateInput.value;
+      if (!v) { dateInput.focus(); return; }
+      var p = PHASES[moonPhase(v)];
+      stepEl.style.display = 'none';
+      moonEl.className = 'mc-moon-body ' + p.css;
+      nameEl.textContent = p.name;
+      subEl.textContent = p.sub;
+      meaningEl.innerHTML = '<p>' + p.meaning + '</p>';
+      reflectEl.textContent = p.reflect;
+      resultEl.style.display = 'block';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (soundOn && MA) MA.playReveal();
+      if (voiceOn && MA) MA.speak(p.name + '. ' + p.meaning + ' ' + p.reflect);
+      renderShareCard(p, function () {
+        shareCard.style.display = 'block';
+        downloadBtn.style.display = 'inline-flex';
+      });
+    }
+
+    function renderShareCard(p, cb) {
+      var c = document.createElement('canvas');
+      c.width = 720; c.height = 1080;
+      var ctx = c.getContext('2d');
+      var bg = ctx.createLinearGradient(0, 0, 0, 1080);
+      bg.addColorStop(0, '#1f1b45'); bg.addColorStop(0.5, '#12102e'); bg.addColorStop(1, '#0a0820');
+      ctx.fillStyle = bg; ctx.fillRect(0, 0, 720, 1080);
+      var glow = ctx.createRadialGradient(360, 360, 40, 360, 360, 480);
+      glow.addColorStop(0, 'rgba(243,229,171,0.3)'); glow.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = glow; ctx.fillRect(0, 0, 720, 1080);
+      ctx.strokeStyle = 'rgba(232,164,176,0.5)'; ctx.lineWidth = 3; ctx.strokeRect(40, 40, 640, 1000);
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#F3E5AB'; ctx.font = '600 54px "Playfair Display", Georgia, serif';
+      ctx.fillText('Your Moon Phase', 360, 150);
+      // moon
+      ctx.fillStyle = '#f3e5c0';
+      ctx.beginPath(); ctx.arc(360, 360, 150, 0, Math.PI * 2); ctx.fill();
+      if (p.css === 'new') { ctx.fillStyle = '#2a2450'; ctx.beginPath(); ctx.arc(360, 360, 150, 0, Math.PI * 2); ctx.fill(); }
+      else if (p.css === 'waxing' || p.css === 'waning') {
+        ctx.fillStyle = '#1a1534';
+        ctx.beginPath(); ctx.arc(360, 360, 150, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#f3e5c0';
+        ctx.beginPath(); ctx.arc(p.css === 'waxing' ? 360 : 360, 360, 150, -Math.PI / 2, Math.PI / 2); ctx.fill();
+      }
+      ctx.fillStyle = '#F3E5AB'; ctx.font = '700 54px "Playfair Display", Georgia, serif';
+      ctx.fillText(p.name, 360, 620);
+      ctx.fillStyle = 'rgba(232,164,176,0.9)'; ctx.font = 'italic 500 32px "Cormorant Garamond", Georgia, serif';
+      ctx.fillText(p.sub, 360, 680);
+      ctx.fillStyle = 'rgba(233,224,203,0.9)'; ctx.font = '500 30px "Cormorant Garamond", Georgia, serif';
+      wrapText(ctx, p.reflect, 360, 750, 560, 42);
+      ctx.strokeStyle = 'rgba(232,164,176,0.5)'; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(270, 940); ctx.lineTo(450, 940); ctx.stroke();
+      ctx.fillStyle = 'rgba(232,164,176,0.85)'; ctx.font = '600 28px "Playfair Display", Georgia, serif';
+      ctx.fillText('is-mind.com/moon-calendar/', 360, 990);
+      shareCard.src = c.toDataURL('image/png');
+      shareCard.dataset.name = 'moon-' + p.name.toLowerCase().replace(/\s+/g, '-') + '.png';
+      if (cb) cb();
+    }
+    function wrapText(ctx, text, x, y, maxWidth, lineHeight) {
+      var words = text.split(' '); var line = ''; var cy = y;
+      for (var i = 0; i < words.length; i++) {
+        var test = line + words[i] + ' ';
+        if (ctx.measureText(test).width > maxWidth && line) { ctx.fillText(line.trim(), x, cy); line = words[i] + ' '; cy += lineHeight; }
+        else { line = test; }
+      }
+      ctx.fillText(line.trim(), x, cy);
+    }
+
+    revealBtn.addEventListener('click', reveal);
+    dateInput.addEventListener('keydown', function (e) { if (e.key === 'Enter') reveal(); });
+
+    againBtn.addEventListener('click', function () {
+      resultEl.style.display = 'none';
+      stepEl.style.display = 'block';
+      shareCard.style.display = 'none';
+      downloadBtn.style.display = 'none';
+      dateInput.value = '';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    downloadBtn.addEventListener('click', function () {
+      var a = document.createElement('a');
+      a.href = shareCard.src; a.download = shareCard.dataset.name || 'moon-phase.png';
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    });
+
+    soundChk.checked = soundOn; voiceChk.checked = voiceOn;
+    soundToggle.classList.toggle('on', soundOn); voiceToggle.classList.toggle('on', voiceOn);
+    soundChk.addEventListener('change', function () {
+      soundOn = soundChk.checked;
+      try { localStorage.setItem('moon-sound', soundOn ? '1' : '0'); } catch (e) {}
+      soundToggle.classList.toggle('on', soundOn);
+      if (soundOn && MA) { MA.ensureCtx(); MA.playBell(); }
+    });
+    voiceChk.addEventListener('change', function () {
+      voiceOn = voiceChk.checked;
+      try { localStorage.setItem('moon-voice', voiceOn ? '1' : '0'); } catch (e) {}
+      voiceToggle.classList.toggle('on', voiceOn);
+      if (!voiceOn && MA) MA.stopSpeak(); else if (MA) MA.speak('Read aloud is on.');
+    });
+  })();
+  </script>
+</BaseLayout>

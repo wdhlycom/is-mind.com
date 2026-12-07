@@ -128,7 +128,7 @@ const langAboutUrl = isZhHome ? '/zh/about/' : isEsHome ? '/es/about/' : '';
 {entry && kind === 'section' && isEsHome && <LanguageHome title={entry.data.title ?? 'Español'} description={entry.data.description} aboutUrl="/es/about/" lang="es" />}
 {entry && kind === 'section' && isAboutParent && <AboutSection entry={entry} subPages={aboutSubs} />}
 {entry && kind === 'section' && isDailyOracle && <DailyOracle title={entry.data.title ?? 'Daily Oracle'} summary={entry.data.description} />}
-{entry && kind === 'section' && isYesNo && <YesNoTarot title={entry.data.title ?? 'Yes / No Tarot'} summary={entry.data.description} />}
+{entry && kind === 'section' && isYesNo && <YesNoTarot title={entry.data.title ?? 'Rune Cast'} summary={entry.data.description} />}
 {entry && kind === 'section' && isSignCompat && <SignCompatibility title={entry.data.title ?? 'Sign Compatibility'} summary={entry.data.description} />}
 {entry && kind === 'section' && isTarot && <TarotSection title={entry.data.title ?? ''} summary={entry.data.summary} items={items} />}
 {entry && kind === 'section' && isEnergy && <EnergySection title={entry.data.title ?? ''} summary={entry.data.summary} items={items} />}

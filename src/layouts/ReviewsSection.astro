@@ -162,6 +162,29 @@ const particles = Array.from({ length: 44 }, (_, i) => ({
     .reviews-divider { margin-top: 4rem; }
     .reviews-divider .reviews-rule { flex: 1; height: 1px; background: linear-gradient(to right, transparent, rgba(255,228,0,0.45), transparent); }
     .reviews-divider h2 { font-family: 'EB Garamond', Georgia, serif; font-size: 1.8rem; font-weight: 700; color: #fff; white-space: nowrap; }
+
+    /* ── Play & Games section (interactive tools merged into Reviews & Tools) ── */
+    .play-section { position: relative; z-index: 10; margin-top: 3rem; }
+    .play-intro { text-align: center; max-width: 42rem; margin: 0 auto 2.5rem; }
+    .play-intro h2 { font-family: 'EB Garamond', Georgia, serif; font-size: 2rem; font-weight: 700; color: #ffe480; margin-bottom: 0.6rem; letter-spacing: 0.01em; }
+    .play-intro p { color: #d3c2e5; font-weight: 300; font-size: 1.05rem; line-height: 1.6; }
+    .play-grid { display: grid; grid-template-columns: 1fr; gap: 1.4rem; }
+    @media (min-width: 640px) { .play-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1024px) { .play-grid { grid-template-columns: repeat(3, 1fr); } }
+    .play-card {
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      background: linear-gradient(160deg, rgba(50,20,70,0.5) 0%, rgba(30,12,50,0.68) 100%);
+      border: 1px solid rgba(255,228,0,0.07); border-radius: 1rem; padding: 1.7rem 1.4rem; text-align: center;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); position: relative; overflow: hidden;
+      display: flex; flex-direction: column; align-items: center; text-decoration: none;
+    }
+    .play-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(255,228,0,0.3), transparent); }
+    .play-card:hover { transform: translateY(-6px); border-color: rgba(255,228,0,0.4); box-shadow: 0 0 30px rgba(255,228,0,0.14), 0 0 60px rgba(255,200,0,0.06); }
+    .play-icon { font-size: 2.4rem; line-height: 1; margin-bottom: 0.85rem; }
+    .play-card h3 { font-family: 'EB Garamond', Georgia, serif; color: #fff; font-size: 1.35rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .play-desc { color: #d3c2e5; font-weight: 300; font-size: 0.92rem; line-height: 1.6; margin-bottom: 1.1rem; flex: 1; }
+    .play-btn { display: inline-block; padding: 0.55rem 1.4rem; border-radius: 9999px; font-weight: 700; font-size: 0.85rem; background: linear-gradient(90deg, #ffe400, #ffd700); color: #2a1a00; text-decoration: none; transition: all 0.3s ease; box-shadow: 0 4px 14px rgba(255,215,0,0.3); margin-top: auto; }
+    .play-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(255,215,0,0.45); }
   </style>
 
   <div class="review-page min-h-screen pt-3 px-4 pb-14 md:pt-4 md:px-6 md:pb-20 relative overflow-hidden bg-gradient-to-b from-[#2C1A48] via-[#21123D] via-[#1A0D33] to-[#120829]">
@@ -233,6 +256,69 @@ const particles = Array.from({ length: 44 }, (_, i) => ({
       <p class="text-center mb-8" style="color: #9a8fb0; font-size: 0.9rem;">
         <a href="/disclosure/" style="color:#ffd700; text-decoration:underline;">Read our full Affiliate Disclosure →</a>
       </p>
+
+      <section class="play-section">
+        <div class="play-intro">
+          <h2>🎲 Play &amp; Games</h2>
+          <p>Pull a card, cast the runes, spin the wheel — nine little rituals to spark your intuition, no expertise needed.</p>
+        </div>
+        <div class="play-grid">
+          <a class="play-card" href="/daily-oracle/">
+            <div class="play-icon">🔮</div>
+            <h3>Daily Oracle</h3>
+            <p class="play-desc">Draw today's card and read its one-line guidance.</p>
+            <span class="play-btn">Draw a card →</span>
+          </a>
+          <a class="play-card" href="/yes-no-tarot/">
+            <div class="play-icon">ᚱ</div>
+            <h3>Rune Cast</h3>
+            <p class="play-desc">Cast three runes and read the pattern they fall into.</p>
+            <span class="play-btn">Cast the runes →</span>
+          </a>
+          <a class="play-card" href="/sign-compatibility/">
+            <div class="play-icon">💞</div>
+            <h3>Sign Compatibility</h3>
+            <p class="play-desc">Choose two signs and see how their elements move.</p>
+            <span class="play-btn">Check the match →</span>
+          </a>
+          <a class="play-card" href="/fortune-cookie/">
+            <div class="play-icon">🥠</div>
+            <h3>Fortune Cookie</h3>
+            <p class="play-desc">Crack it open and find a small piece of wisdom.</p>
+            <span class="play-btn">Crack one open →</span>
+          </a>
+          <a class="play-card" href="/zodiac-wheel/">
+            <div class="play-icon">🎡</div>
+            <h3>Zodiac Wheel</h3>
+            <p class="play-desc">Spin the wheel and let a sign find you.</p>
+            <span class="play-btn">Spin the wheel →</span>
+          </a>
+          <a class="play-card" href="/aura-color/">
+            <div class="play-icon">🌈</div>
+            <h3>Aura Color</h3>
+            <p class="play-desc">Answer a few questions and see your energy's color.</p>
+            <span class="play-btn">Read your aura →</span>
+          </a>
+          <a class="play-card" href="/shadow-mirror/">
+            <div class="play-icon">🌑</div>
+            <h3>Shadow Mirror</h3>
+            <p class="play-desc">Face the part of yourself you keep in the dark.</p>
+            <span class="play-btn">Face your shadow →</span>
+          </a>
+          <a class="play-card" href="/numerology/">
+            <div class="play-icon">🔢</div>
+            <h3>Life Path Number</h3>
+            <p class="play-desc">Enter your birthday and find your numerology path.</p>
+            <span class="play-btn">Find your number →</span>
+          </a>
+          <a class="play-card" href="/moon-calendar/">
+            <div class="play-icon">🌙</div>
+            <h3>Moon Calendar</h3>
+            <p class="play-desc">See the moon's phase on any day you choose.</p>
+            <span class="play-btn">Find your moon →</span>
+          </a>
+        </div>
+      </section>
 
       <section class="tools-section">
         <div class="tools-intro">

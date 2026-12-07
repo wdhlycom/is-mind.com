@@ -1,6 +1,6 @@
 ---
-title: "Yes / No Tarot"
-description: "Ask anything in your head and let the cards give you a clear lean."
+title: "Rune Cast"
+description: "Cast three runes and read the pattern they fall into — the old northern way of asking."
 type: yes-no-tarot
 layout: list
 sitemap:

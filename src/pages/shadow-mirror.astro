@@ -1,0 +1,347 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Shadow Mirror" description="Answer three honest questions and see the part of yourself you keep in the dark." bodyClass="sm-page">
+  <style is:global>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap');
+
+    .sm-page {
+      --gold: #E8A4B0; --gold-bright: #F3E5AB;
+      min-height: 100vh;
+      background: radial-gradient(ellipse at 50% -10%, #2B2254 0%, transparent 55%), radial-gradient(ellipse at 80% 110%, #322968 0%, transparent 50%), linear-gradient(180deg, #1A1534 0%, #1A1534 100%);
+      position: relative; padding: 5rem 1.25rem 6rem;
+    }
+    .sm-stars { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+    .sm-star { position: absolute; border-radius: 50%; background: #fff; opacity: .5; animation: smTwinkle 4s infinite ease-in-out; }
+    @keyframes smTwinkle { 0%,100% { opacity:.15; transform: scale(.7);} 50% { opacity:.9; transform: scale(1.2);} }
+
+    .sm-inner { position: relative; z-index: 2; max-width: 680px; margin: 0 auto; text-align: center; }
+    .sm-kicker { display: inline-block; font-size: .78rem; letter-spacing: .28em; text-transform: uppercase; color: #E8A4B0; margin-bottom: .8rem; }
+    .sm-title { font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: clamp(2.1rem, 5.5vw, 3.3rem); line-height: 1.1; margin: 0 0 .9rem; background: linear-gradient(90deg, #e8d8b8, var(--gold-bright), #c0a880); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+    .sm-sub { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: clamp(1.05rem, 2.4vw, 1.25rem); color: rgba(223,214,193,.72); max-width: 32rem; margin: 0 auto 2.6rem; line-height: 1.6; }
+
+    .sm-progress { display: flex; justify-content: center; gap: .6rem; margin-bottom: 2.2rem; }
+    .sm-dot { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,.14); transition: all .4s ease; }
+    .sm-dot.on { background: var(--gold); box-shadow: 0 0 12px rgba(232,164,176,.7); }
+    .sm-dot.done { background: rgba(232,164,176,.45); }
+
+    .sm-step { display: none; animation: smIn .5s ease both; }
+    .sm-step.active { display: block; }
+    @keyframes smIn { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+
+    .sm-q { font-family: 'Playfair Display', Georgia, serif; font-weight: 600; font-size: clamp(1.25rem, 3vw, 1.65rem); line-height: 1.35; color: #f3ead0; margin: 0 auto 1rem; max-width: 32rem; }
+    .sm-q-note { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 1rem; color: rgba(210,200,180,.6); margin: -0.4rem auto 1.6rem; max-width: 30rem; }
+    .sm-field { width: 100%; max-width: 30rem; margin: 0 auto 1.4rem; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.15rem; color: #f3ead0; background: rgba(255,255,255,.04); border: 1px solid rgba(232,164,176,.35); border-radius: 12px; padding: .9rem 1.1rem; text-align: center; outline: none; transition: border-color .3s ease, box-shadow .3s ease; }
+    .sm-field::placeholder { color: rgba(223,214,193,.4); }
+    .sm-field:focus { border-color: var(--gold-bright); box-shadow: 0 0 18px rgba(232,164,176,.25); }
+    .sm-field.long { min-height: 84px; text-align: left; resize: vertical; }
+
+    .sm-result { max-width: 560px; margin: 0 auto; }
+    .sm-mirror { position: relative; width: 200px; height: 260px; margin: 0 auto 1.6rem; }
+    .sm-mirror-frame { position: absolute; inset: 0; border-radius: 50% 50% 50% 50% / 6% 6% 6% 6%; background: linear-gradient(160deg, #3a2b5c, #241a3c); border: 2px solid rgba(232,164,176,.45); box-shadow: 0 20px 60px -15px rgba(0,0,0,.8), 0 0 0 1px rgba(232,164,176,.2), inset 0 0 30px rgba(0,0,0,.5); overflow: hidden; }
+    .sm-mirror-shade { position: absolute; inset: 0; background: radial-gradient(circle at 50% 45%, rgba(232,164,176,.28), rgba(20,10,40,.6) 70%); transition: background 1.2s ease; }
+    .sm-mirror-glyph { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 5rem; filter: drop-shadow(0 0 18px rgba(232,164,176,.5)); animation: smFloat 5s ease-in-out infinite; }
+    @keyframes smFloat { 0%,100% { transform: translateY(0);} 50% { transform: translateY(-8px);} }
+    .sm-shadow-name { font-family: 'Playfair Display', serif; font-weight: 700; font-size: clamp(1.7rem, 5vw, 2.4rem); margin: 0 0 .4rem; background: linear-gradient(90deg, var(--gold-bright), #fff3cf, var(--gold-bright)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+    .sm-shadow-sub { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 1.05rem; color: rgba(232,164,176,.8); margin-bottom: 1.4rem; }
+    .sm-meaning { max-width: 36rem; margin: 0 auto 1.8rem; text-align: left; }
+    .sm-meaning p { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.15rem; line-height: 1.65; color: rgba(233,224,203,.9); margin: 0 0 1rem; }
+    .sm-reflect { margin: 1rem 0 1.6rem; padding: .9rem 1.1rem; border-radius: 12px; background: rgba(232,164,176,.07); border: 1px dashed rgba(232,164,176,.35); font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 1.15rem; color: rgba(243,229,171,.9); text-align: center; }
+
+    .sm-btn { display: inline-flex; align-items: center; gap: .5rem; font-family: 'Playfair Display', serif; font-weight: 600; font-size: .95rem; letter-spacing: .04em; padding: .75rem 1.6rem; border-radius: 9999px; cursor: pointer; color: #1a1206; border: none; background: linear-gradient(90deg, var(--gold), var(--gold-bright)); box-shadow: 0 0 24px rgba(232,164,176,.3); transition: transform .25s ease, box-shadow .25s ease; }
+    .sm-btn:hover { transform: translateY(-2px); box-shadow: 0 0 36px rgba(232,164,176,.55); }
+    .sm-btn.ghost { background: transparent; color: var(--gold-bright); border: 1px solid rgba(232,164,176,.4); box-shadow: none; }
+    .sm-btn.ghost:hover { background: rgba(232,164,176,.08); }
+
+    .sm-soundrow { display: flex; gap: .7rem; justify-content: center; flex-wrap: wrap; margin-top: 1.2rem; }
+    .sm-toggle { display: inline-flex; align-items: center; gap: .45rem; cursor: pointer; user-select: none; font-family: 'Cormorant Garamond', Georgia, serif; font-size: .98rem; color: rgba(223,214,193,.78); border: 1px solid rgba(232,164,176,.25); border-radius: 9999px; padding: .42rem .95rem; transition: border-color .25s ease, background .25s ease; }
+    .sm-toggle:hover { border-color: var(--gold-bright); }
+    .sm-toggle input { accent-color: #E8A4B0; width: 15px; height: 15px; cursor: pointer; margin: 0; }
+    .sm-toggle.on { background: rgba(232,164,176,.1); border-color: var(--gold-bright); }
+
+    .sm-sharewrap { max-width: 340px; margin: 1.6rem auto 1.2rem; }
+    .sm-sharecard { width: 100%; border-radius: 16px; display: block; box-shadow: 0 18px 50px -12px rgba(0,0,0,.7), 0 0 0 1px rgba(232,164,176,.3); }
+    .sm-share-actions { display: flex; gap: .8rem; justify-content: center; flex-wrap: wrap; margin-top: .8rem; }
+
+    .sm-divider { width: 80px; height: 1px; margin: 2.4rem auto; background: linear-gradient(90deg, transparent, rgba(232,164,176,.5), transparent); }
+    .sm-cta { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.08rem; line-height: 1.6; color: rgba(210,200,180,.78); max-width: 40rem; margin: 0 auto; }
+    .sm-cta a { color: var(--gold-bright); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(243,229,171,.5); }
+    .sm-cta a:hover { color: #fff; border-color: #fff; }
+
+    html:not(.dark) .sm-page { background: radial-gradient(ellipse at 50% -10%, #ece3fb 0%, transparent 55%), linear-gradient(180deg, #f8f6fc 0%, #fbfaff 100%); }
+    html:not(.dark) .sm-star { background: #7c3aed; }
+    html:not(.dark) .sm-sub, html:not(.dark) .sm-cta { color: #5b5470; }
+    html:not(.dark) .sm-q { color: #3b2f63; }
+    html:not(.dark) .sm-q-note { color: #8b84a6; }
+    html:not(.dark) .sm-field { color: #2a2342; background: rgba(124,58,237,.04); border-color: rgba(124,58,237,.3); }
+    html:not(.dark) .sm-meaning p { color: #3b2f63; }
+    html:not(.dark) .sm-toggle { color: #5b5470; border-color: rgba(124,58,237,.3); }
+  </style>
+
+  <div class="sm-page">
+    <div class="sm-stars" id="smStars"></div>
+
+    <div class="sm-inner">
+      <span class="sm-kicker">A mirror that does not flatter</span>
+      <h1 class="sm-title">Face your shadow</h1>
+      <p class="sm-sub">Answer three honest questions — the ones you usually skip — and see the part of yourself you keep in the dark.</p>
+
+      <div class="sm-progress" id="smProgress">
+        <span class="sm-dot on" data-i="0"></span><span class="sm-dot" data-i="1"></span><span class="sm-dot" data-i="2"></span><span class="sm-dot" data-i="3"></span>
+      </div>
+
+      <div id="smSteps"></div>
+
+      <div class="sm-result" id="smResult" style="display:none;">
+        <div class="sm-mirror">
+          <div class="sm-mirror-frame">
+            <div class="sm-mirror-shade" id="smShade"></div>
+            <div class="sm-mirror-glyph" id="smGlyph">🌑</div>
+          </div>
+        </div>
+        <h2 class="sm-shadow-name" id="smName"></h2>
+        <div class="sm-shadow-sub" id="smSub"></div>
+        <div class="sm-meaning" id="smMeaning"></div>
+        <div class="sm-reflect" id="smReflect"></div>
+
+        <div class="sm-sharewrap"><img class="sm-sharecard" id="smShareCard" alt="Your shadow mirror" style="display:none;" /></div>
+        <div class="sm-share-actions">
+          <button class="sm-btn" id="smDownloadBtn" style="display:none;">⬇ Download card</button>
+          <button class="sm-btn ghost" id="smAgainBtn">🔄 Look again</button>
+        </div>
+        <div class="sm-soundrow">
+          <label class="sm-toggle" id="smSoundToggle" title="Mirror sounds"><input type="checkbox" id="smSoundChk" checked /><span>Sound</span></label>
+          <label class="sm-toggle" id="smVoiceToggle" title="Read aloud"><input type="checkbox" id="smVoiceChk" checked /><span>Read aloud</span></label>
+        </div>
+      </div>
+
+      <div class="sm-divider"></div>
+      <p class="sm-cta">
+        Met your shadow? Now see your light — <a href="/aura-color/">read your aura</a>,
+        <a href="/numerology/">find your life path</a>, or
+        <a href="/daily-oracle/">draw a card</a>. Every game lives on the
+        <a href="/reviews/">Reviews &amp; Tools</a> page.
+      </p>
+    </div>
+  </div>
+
+  <script src="/mystic-audio.js" defer></script>
+  <script is:inline>
+  (function () {
+    var stars = document.getElementById('smStars');
+    if (stars && !stars.dataset.ready) {
+      stars.dataset.ready = '1';
+      var frag = document.createDocumentFragment();
+      for (var i = 0; i < 55; i++) {
+        var s = document.createElement('div');
+        s.className = 'sm-star';
+        var size = (Math.random() * 2 + 1).toFixed(1);
+        s.style.width = size + 'px'; s.style.height = size + 'px';
+        s.style.left = (Math.random() * 100).toFixed(2) + '%';
+        s.style.top = (Math.random() * 100).toFixed(2) + '%';
+        s.style.animationDelay = (Math.random() * 4).toFixed(2) + 's';
+        frag.appendChild(s);
+      }
+      stars.appendChild(frag);
+    }
+
+    var MA = window.MysticAudio || null;
+    var soundOn = true, voiceOn = true;
+    try {
+      if (localStorage.getItem('shadow-sound') === '0') soundOn = false;
+      if (localStorage.getItem('shadow-voice') === '0') voiceOn = false;
+    } catch (e) {}
+
+    var QUESTIONS = [
+      { q: "What do you criticize most harshly in other people?", note: "This is usually the shadow, projected outward." },
+      { q: "Who do you secretly envy — and for what?", note: "Envy points to a desire you have disowned." },
+      { q: "What do you hide, even from people who love you?", note: "The hidden thing is often the key, not the shame." }
+    ];
+
+    // shadow archetypes, keyed to a keyword scan of the user's answers
+    var SHADOWS = [
+      { key: ["anger","angry","mad","fury","rage","hate"], name: "The Caged Lion", glyph: "🦁", hex: "#c0392b",
+        meaning: "You carry a force you have learned to call 'too much' — anger, intensity, a will that does not bend. So you cage it, and it leaks out as irritation, control, or sudden flashes you regret. The lion is not your enemy. It is the guardian of a boundary you never got to set.",
+        reflect: "Where have you swallowed your 'no' until it turned into rage?" },
+      { key: ["jealous","envy","want","deserve","compare","better"], name: "The Hungry Self", glyph: "🐍", hex: "#8e44ad",
+        meaning: "There is a hunger in you — for recognition, for love, for the life someone else seems to have. You were taught wanting is greedy, so you pushed it down, and now it hisses from underneath. This hunger is not sin. It is a compass pointing at what you have refused to admit you need.",
+        reflect: "What is the want you keep pretending you do not have?" },
+      { key: ["afraid","fear","scared","anxious","worry","alone","lonely"], name: "The Trembling Child", glyph: "🌑", hex: "#34495e",
+        meaning: "Beneath the composed surface lives a scared, young part of you that never got held. It shows up as anxiety, over-preparing, or a loneliness you hide well. This part does not need to be fixed. It needs you to stop abandoning it every time it reaches for you.",
+        reflect: "What would it take to sit with that fear instead of running from it?" },
+      { key: ["hide","secret","ashamed","shame","guilt","wrong","bad"], name: "The Locked Room", glyph: "🗝️", hex: "#2c3e50",
+        meaning: "You keep a part of yourself locked away — a secret, a shame, a version of you that was told it was wrong. The locked room takes enormous energy to guard, and it is exhausting you. What is inside is rarely as terrible as the guarding of it.",
+        reflect: "What would change if you told one person the truth you are hiding?" },
+      { key: ["control","perfect","fail","failure","mistake","weak"], name: "The Judge", glyph: "⚖️", hex: "#7f8c8d",
+        meaning: "You hold yourself to a standard no human could meet, and you punish every fall. The Judge is the voice of someone who once taught you love was conditional. It has protected you, but it is now the thing standing between you and rest.",
+        reflect: "Whose voice is it, really, when you tell yourself you are not enough?" },
+      { key: ["people","friend","relationship","love","hurt","betray"], name: "The Guarded Heart", glyph: "🛡️", hex: "#c0392b",
+        meaning: "You have been hurt, so you built a wall and called it wisdom. The guarded heart keeps people at a careful distance — close enough to matter, far enough to stay safe. But the same wall that keeps out pain keeps out the love you are starving for.",
+        reflect: "Who are you keeping at arm's length because closeness once cost you too much?" }
+    ];
+    var FALLBACK = { name: "The Quiet Stranger", glyph: "🌘", hex: "#4a3b6b",
+      meaning: "There is a part of you that does not fully show up — a stranger even to yourself. It appears as vague restlessness, a sense of something unexpressed. It is not asking to be defined. It is asking to be noticed, a little at a time.",
+      reflect: "What have you been too busy to notice inside yourself lately?" };
+
+    var stepsEl = document.getElementById('smSteps');
+    var dots = Array.prototype.slice.call(document.querySelectorAll('.sm-dot'));
+    var resultEl = document.getElementById('smResult');
+    var answers = [];
+    var idx = 0;
+
+    var glyphEl = document.getElementById('smGlyph');
+    var shadeEl = document.getElementById('smShade');
+    var nameEl = document.getElementById('smName');
+    var subEl = document.getElementById('smSub');
+    var meaningEl = document.getElementById('smMeaning');
+    var reflectEl = document.getElementById('smReflect');
+    var shareCard = document.getElementById('smShareCard');
+    var downloadBtn = document.getElementById('smDownloadBtn');
+    var againBtn = document.getElementById('smAgainBtn');
+    var soundChk = document.getElementById('smSoundChk');
+    var voiceChk = document.getElementById('smVoiceChk');
+    var soundToggle = document.getElementById('smSoundToggle');
+    var voiceToggle = document.getElementById('smVoiceToggle');
+
+    function renderStep(i) {
+      stepsEl.innerHTML = '';
+      dots.forEach(function (d, di) { d.className = 'sm-dot' + (di === i ? ' on' : (di < i ? ' done' : '')); });
+      var q = QUESTIONS[i];
+      var div = document.createElement('div');
+      div.className = 'sm-step active';
+      var h = document.createElement('p'); h.className = 'sm-q'; h.textContent = q.q;
+      var note = document.createElement('p'); note.className = 'sm-q-note'; note.textContent = q.note;
+      var field = document.createElement('textarea');
+      field.className = 'sm-field long';
+      field.placeholder = 'Type honestly…';
+      field.maxLength = 300;
+      var btn = document.createElement('button');
+      btn.className = 'sm-btn';
+      btn.textContent = i < QUESTIONS.length - 1 ? 'Next →' : '✨ Show me';
+      btn.style.marginTop = '.6rem';
+      div.appendChild(h); div.appendChild(note); div.appendChild(field);
+      var btnWrap = document.createElement('div'); btnWrap.appendChild(btn);
+      div.appendChild(btnWrap);
+      stepsEl.appendChild(div);
+
+      function go() {
+        answers.push(field.value.trim());
+        if (soundOn && MA) MA.playFlip();
+        if (i < QUESTIONS.length - 1) renderStep(i + 1);
+        else finish();
+      }
+      btn.addEventListener('click', go);
+      field.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); go(); }
+      });
+      field.focus();
+    }
+
+    function finish() {
+      var joined = answers.join(' ').toLowerCase();
+      var shadow = FALLBACK;
+      for (var i = 0; i < SHADOWS.length; i++) {
+        for (var j = 0; j < SHADOWS[i].key.length; j++) {
+          if (joined.indexOf(SHADOWS[i].key[j]) !== -1) { shadow = SHADOWS[i]; break; }
+        }
+        if (shadow !== FALLBACK) break;
+      }
+      stepsEl.innerHTML = '';
+      dots.forEach(function (d) { d.className = 'sm-dot done'; });
+
+      glyphEl.textContent = shadow.glyph;
+      shadeEl.style.background = 'radial-gradient(circle at 50% 45%, ' + shadow.hex + 'aa, rgba(20,10,40,.7) 70%)';
+      nameEl.textContent = shadow.name;
+      subEl.textContent = 'the part of you that has been waiting to be seen';
+      meaningEl.innerHTML = '<p>' + shadow.meaning + '</p>';
+      reflectEl.textContent = shadow.reflect;
+
+      resultEl.style.display = 'block';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (soundOn && MA) MA.playReveal();
+      if (voiceOn && MA) MA.speak(shadow.name + '. ' + shadow.meaning + ' ' + shadow.reflect);
+
+      renderShareCard(shadow, function () {
+        shareCard.style.display = 'block';
+        downloadBtn.style.display = 'inline-flex';
+      });
+    }
+
+    function renderShareCard(shadow, cb) {
+      var c = document.createElement('canvas');
+      c.width = 720; c.height = 1080;
+      var ctx = c.getContext('2d');
+      var bg = ctx.createLinearGradient(0, 0, 0, 1080);
+      bg.addColorStop(0, '#1A1534'); bg.addColorStop(0.5, '#120b28'); bg.addColorStop(1, '#08051a');
+      ctx.fillStyle = bg; ctx.fillRect(0, 0, 720, 1080);
+      var glow = ctx.createRadialGradient(360, 340, 30, 360, 340, 420);
+      glow.addColorStop(0, shadow.hex + '88'); glow.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = glow; ctx.fillRect(0, 0, 720, 1080);
+      ctx.strokeStyle = 'rgba(232,164,176,0.45)'; ctx.lineWidth = 3; ctx.strokeRect(40, 40, 640, 1000);
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#F3E5AB'; ctx.font = '600 54px "Playfair Display", Georgia, serif';
+      ctx.fillText('Your Shadow Mirror', 360, 140);
+      ctx.fillStyle = 'rgba(223,214,193,0.7)'; ctx.font = 'italic 500 30px "Cormorant Garamond", Georgia, serif';
+      ctx.fillText('the part of you kept in the dark', 360, 195);
+      // mirror oval
+      ctx.fillStyle = shadow.hex + '55';
+      ctx.beginPath(); ctx.ellipse(360, 380, 130, 170, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.strokeStyle = 'rgba(232,164,176,0.6)'; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.ellipse(360, 380, 130, 170, 0, 0, Math.PI * 2); ctx.stroke();
+      ctx.font = '110px serif'; ctx.fillText(shadow.glyph, 360, 420);
+      ctx.fillStyle = '#F3E5AB'; ctx.font = '700 58px "Playfair Display", Georgia, serif';
+      ctx.fillText(shadow.name, 360, 640);
+      ctx.fillStyle = 'rgba(233,224,203,0.9)'; ctx.font = '500 30px "Cormorant Garamond", Georgia, serif';
+      wrapText(ctx, shadow.reflect, 360, 720, 560, 42);
+      ctx.strokeStyle = 'rgba(232,164,176,0.5)'; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(270, 940); ctx.lineTo(450, 940); ctx.stroke();
+      ctx.fillStyle = 'rgba(232,164,176,0.85)'; ctx.font = '600 28px "Playfair Display", Georgia, serif';
+      ctx.fillText('is-mind.com/shadow-mirror/', 360, 990);
+      shareCard.src = c.toDataURL('image/png');
+      shareCard.dataset.name = 'shadow-' + shadow.name.toLowerCase().replace(/\s+/g, '-') + '.png';
+      if (cb) cb();
+    }
+    function wrapText(ctx, text, x, y, maxWidth, lineHeight) {
+      var words = text.split(' '); var line = ''; var cy = y;
+      for (var i = 0; i < words.length; i++) {
+        var test = line + words[i] + ' ';
+        if (ctx.measureText(test).width > maxWidth && line) { ctx.fillText(line.trim(), x, cy); line = words[i] + ' '; cy += lineHeight; }
+        else { line = test; }
+      }
+      ctx.fillText(line.trim(), x, cy);
+    }
+
+    againBtn.addEventListener('click', function () {
+      answers = []; idx = 0;
+      resultEl.style.display = 'none';
+      shareCard.style.display = 'none';
+      downloadBtn.style.display = 'none';
+      renderStep(0);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    downloadBtn.addEventListener('click', function () {
+      var a = document.createElement('a');
+      a.href = shareCard.src; a.download = shareCard.dataset.name || 'shadow-mirror.png';
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    });
+
+    soundChk.checked = soundOn; voiceChk.checked = voiceOn;
+    soundToggle.classList.toggle('on', soundOn); voiceToggle.classList.toggle('on', voiceOn);
+    soundChk.addEventListener('change', function () {
+      soundOn = soundChk.checked;
+      try { localStorage.setItem('shadow-sound', soundOn ? '1' : '0'); } catch (e) {}
+      soundToggle.classList.toggle('on', soundOn);
+      if (soundOn && MA) { MA.ensureCtx(); MA.playBell(); }
+    });
+    voiceChk.addEventListener('change', function () {
+      voiceOn = voiceChk.checked;
+      try { localStorage.setItem('shadow-voice', voiceOn ? '1' : '0'); } catch (e) {}
+      voiceToggle.classList.toggle('on', voiceOn);
+      if (!voiceOn && MA) MA.stopSpeak(); else if (MA) MA.speak('Read aloud is on.');
+    });
+
+    renderStep(0);
+  })();
+  </script>
+</BaseLayout>
