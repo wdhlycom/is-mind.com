@@ -927,9 +927,9 @@ const webSiteSchema = {
         <div class="text-center mb-12">
           <span class="inline-block text-[#E8A4B0] text-sm tracking-[0.25em] uppercase mb-3">Sacred Guidance</span>
           <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Start here — pick a card, ask a question</h2>
-          <p class="text-lg text-gray-300 max-w-2xl mx-auto">Nine little games to spark intuition. Tap any card to flip it, then open the tool.</p>
+          <p class="text-lg text-gray-300 max-w-2xl mx-auto">Three favorite games to spark intuition. Tap any card to flip it, then open the tool.</p>
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
           <!-- Daily Oracle -->
           <div class="tool-reveal glass-morphism mystical-border p-1 group cursor-pointer" onclick="toggleToolCard(this)" style="height: 240px;">
             <div class="tool-reveal-inner">
@@ -975,102 +975,6 @@ const webSiteSchema = {
                 <h3 class="text-sm font-bold text-purple-800 mb-1">Sign Compatibility</h3>
                 <p class="text-purple-700 text-xs text-center mb-3 leading-relaxed">Choose two signs and see how you match.</p>
                 <a href="/sign-compatibility/" class="text-purple-900 font-semibold text-xs underline decoration-2 underline-offset-2" onclick="event.stopPropagation();">Open tool →</a>
-              </div>
-            </div>
-          </div>
-          <!-- Fortune Cookie -->
-          <div class="tool-reveal glass-morphism mystical-border p-1 group cursor-pointer" onclick="toggleToolCard(this)" style="height: 240px;">
-            <div class="tool-reveal-inner">
-              <div class="card-front p-4 flex flex-col items-center justify-center bg-gradient-to-br from-purple-900/80 to-indigo-900/80">
-                <div class="text-4xl mb-3 text-amber-300 group-hover:scale-110 transition-transform">🥠</div>
-                <h3 class="text-lg font-bold text-white mb-1">Fortune Cookie</h3>
-                <p class="text-gray-300 text-xs">Tap to flip</p>
-              </div>
-              <div class="card-back p-5 flex flex-col items-center justify-center bg-gradient-to-br from-amber-50/95 to-amber-100/95">
-                <div class="text-3xl mb-2 text-purple-800">🥠</div>
-                <h3 class="text-sm font-bold text-purple-800 mb-1">Fortune Cookie</h3>
-                <p class="text-purple-700 text-xs text-center mb-3 leading-relaxed">Crack it open and find a small piece of wisdom.</p>
-                <a href="/fortune-cookie/" class="text-purple-900 font-semibold text-xs underline decoration-2 underline-offset-2" onclick="event.stopPropagation();">Open tool →</a>
-              </div>
-            </div>
-          </div>
-          <!-- Zodiac Wheel -->
-          <div class="tool-reveal glass-morphism mystical-border p-1 group cursor-pointer" onclick="toggleToolCard(this)" style="height: 240px;">
-            <div class="tool-reveal-inner">
-              <div class="card-front p-4 flex flex-col items-center justify-center bg-gradient-to-br from-purple-900/80 to-indigo-900/80">
-                <div class="text-4xl mb-3 text-pink-300 group-hover:scale-110 transition-transform">🎡</div>
-                <h3 class="text-lg font-bold text-white mb-1">Zodiac Wheel</h3>
-                <p class="text-gray-300 text-xs">Tap to flip</p>
-              </div>
-              <div class="card-back p-5 flex flex-col items-center justify-center bg-gradient-to-br from-amber-50/95 to-amber-100/95">
-                <div class="text-3xl mb-2 text-purple-800">🎡</div>
-                <h3 class="text-sm font-bold text-purple-800 mb-1">Zodiac Wheel</h3>
-                <p class="text-purple-700 text-xs text-center mb-3 leading-relaxed">Spin the wheel and let a sign find you.</p>
-                <a href="/zodiac-wheel/" class="text-purple-900 font-semibold text-xs underline decoration-2 underline-offset-2" onclick="event.stopPropagation();">Open tool →</a>
-              </div>
-            </div>
-          </div>
-          <!-- Aura Color -->
-          <div class="tool-reveal glass-morphism mystical-border p-1 group cursor-pointer" onclick="toggleToolCard(this)" style="height: 240px;">
-            <div class="tool-reveal-inner">
-              <div class="card-front p-4 flex flex-col items-center justify-center bg-gradient-to-br from-purple-900/80 to-indigo-900/80">
-                <div class="text-4xl mb-3 text-emerald-300 group-hover:scale-110 transition-transform">🌈</div>
-                <h3 class="text-lg font-bold text-white mb-1">Aura Color</h3>
-                <p class="text-gray-300 text-xs">Tap to flip</p>
-              </div>
-              <div class="card-back p-5 flex flex-col items-center justify-center bg-gradient-to-br from-amber-50/95 to-amber-100/95">
-                <div class="text-3xl mb-2 text-purple-800">🌈</div>
-                <h3 class="text-sm font-bold text-purple-800 mb-1">Aura Color</h3>
-                <p class="text-purple-700 text-xs text-center mb-3 leading-relaxed">Answer a few questions and see your energy's color.</p>
-                <a href="/aura-color/" class="text-purple-900 font-semibold text-xs underline decoration-2 underline-offset-2" onclick="event.stopPropagation();">Open tool →</a>
-              </div>
-            </div>
-          </div>
-          <!-- Shadow Mirror -->
-          <div class="tool-reveal glass-morphism mystical-border p-1 group cursor-pointer" onclick="toggleToolCard(this)" style="height: 240px;">
-            <div class="tool-reveal-inner">
-              <div class="card-front p-4 flex flex-col items-center justify-center bg-gradient-to-br from-purple-900/80 to-indigo-900/80">
-                <div class="text-4xl mb-3 text-purple-300 group-hover:scale-110 transition-transform">🌑</div>
-                <h3 class="text-lg font-bold text-white mb-1">Shadow Mirror</h3>
-                <p class="text-gray-300 text-xs">Tap to flip</p>
-              </div>
-              <div class="card-back p-5 flex flex-col items-center justify-center bg-gradient-to-br from-amber-50/95 to-amber-100/95">
-                <div class="text-3xl mb-2 text-purple-800">🌑</div>
-                <h3 class="text-sm font-bold text-purple-800 mb-1">Shadow Mirror</h3>
-                <p class="text-purple-700 text-xs text-center mb-3 leading-relaxed">Face the part of yourself you keep in the dark.</p>
-                <a href="/shadow-mirror/" class="text-purple-900 font-semibold text-xs underline decoration-2 underline-offset-2" onclick="event.stopPropagation();">Open tool →</a>
-              </div>
-            </div>
-          </div>
-          <!-- Life Path Number -->
-          <div class="tool-reveal glass-morphism mystical-border p-1 group cursor-pointer" onclick="toggleToolCard(this)" style="height: 240px;">
-            <div class="tool-reveal-inner">
-              <div class="card-front p-4 flex flex-col items-center justify-center bg-gradient-to-br from-purple-900/80 to-indigo-900/80">
-                <div class="text-4xl mb-3 text-amber-200 group-hover:scale-110 transition-transform">🔢</div>
-                <h3 class="text-lg font-bold text-white mb-1">Life Path Number</h3>
-                <p class="text-gray-300 text-xs">Tap to flip</p>
-              </div>
-              <div class="card-back p-5 flex flex-col items-center justify-center bg-gradient-to-br from-amber-50/95 to-amber-100/95">
-                <div class="text-3xl mb-2 text-purple-800">🔢</div>
-                <h3 class="text-sm font-bold text-purple-800 mb-1">Life Path Number</h3>
-                <p class="text-purple-700 text-xs text-center mb-3 leading-relaxed">Enter your birthday and find your numerology path.</p>
-                <a href="/numerology/" class="text-purple-900 font-semibold text-xs underline decoration-2 underline-offset-2" onclick="event.stopPropagation();">Open tool →</a>
-              </div>
-            </div>
-          </div>
-          <!-- Moon Calendar -->
-          <div class="tool-reveal glass-morphism mystical-border p-1 group cursor-pointer" onclick="toggleToolCard(this)" style="height: 240px;">
-            <div class="tool-reveal-inner">
-              <div class="card-front p-4 flex flex-col items-center justify-center bg-gradient-to-br from-purple-900/80 to-indigo-900/80">
-                <div class="text-4xl mb-3 text-indigo-300 group-hover:scale-110 transition-transform">🌙</div>
-                <h3 class="text-lg font-bold text-white mb-1">Moon Calendar</h3>
-                <p class="text-gray-300 text-xs">Tap to flip</p>
-              </div>
-              <div class="card-back p-5 flex flex-col items-center justify-center bg-gradient-to-br from-amber-50/95 to-amber-100/95">
-                <div class="text-3xl mb-2 text-purple-800">🌙</div>
-                <h3 class="text-sm font-bold text-purple-800 mb-1">Moon Calendar</h3>
-                <p class="text-purple-700 text-xs text-center mb-3 leading-relaxed">See the moon's phase on any day you choose.</p>
-                <a href="/moon-calendar/" class="text-purple-900 font-semibold text-xs underline decoration-2 underline-offset-2" onclick="event.stopPropagation();">Open tool →</a>
               </div>
             </div>
           </div>
