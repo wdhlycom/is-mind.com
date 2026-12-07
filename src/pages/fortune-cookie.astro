@@ -65,10 +65,26 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     .fc-half.left svg { transform: translateX(0); }
     .fc-half.right { right: 0; }
     .fc-half.right svg { transform: translateX(-100%); }
-    .fc-split .fc-half.left { transform: translateX(-46px) rotate(-14deg); }
-    .fc-split .fc-half.right { transform: translateX(46px) rotate(14deg); }
+
+    /* default split: left-right with a twist */
     .fc-split .fc-cookie-whole { opacity: 0; }
     .fc-split .fc-half { opacity: 1; }
+    .fc-split.split-a .fc-half.left { transform: translateX(-46px) rotate(-14deg); }
+    .fc-split.split-a .fc-half.right { transform: translateX(46px) rotate(14deg); }
+
+    /* style-b: halves fly up and down */
+    .fc-split.split-b .fc-half.left { transform: translate(-30px, -52px) rotate(-20deg); }
+    .fc-split.split-b .fc-half.right { transform: translate(30px, 52px) rotate(20deg); }
+
+    /* style-c: diagonal split */
+    .fc-split.split-c .fc-half.left { transform: translate(-58px, 40px) rotate(-28deg); }
+    .fc-split.split-c .fc-half.right { transform: translate(58px, -40px) rotate(28deg); }
+
+    /* style-d: bounce apart with a settle */
+    .fc-split.split-d .fc-half.left { transform: translateX(-64px) rotate(-18deg); animation: fcSettleL .9s cubic-bezier(.34,1.56,.64,1); }
+    .fc-split.split-d .fc-half.right { transform: translateX(64px) rotate(18deg); animation: fcSettleR .9s cubic-bezier(.34,1.56,.64,1); }
+    @keyframes fcSettleL { 0% { transform: translateX(-14px) rotate(-4deg); } 55% { transform: translateX(-74px) rotate(-22deg); } 100% { transform: translateX(-64px) rotate(-18deg); } }
+    @keyframes fcSettleR { 0% { transform: translateX(14px) rotate(4deg); } 55% { transform: translateX(74px) rotate(22deg); } 100% { transform: translateX(64px) rotate(18deg); } }
 
     /* fortune slip — floats up with a glow, then gently bobs */
     .fc-slip {
@@ -119,17 +135,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     .fc-toggle input { accent-color: #E8A4B0; width: 16px; height: 16px; cursor: pointer; }
     .fc-toggle.on { background: rgba(232,164,176,.12); border-color: var(--gold-bright); }
 
-    /* ambient music toggle — placed top-right of the stage area */
-    .fc-ambient {
-      display: inline-flex; align-items: center; gap: .5rem; cursor: pointer;
-      font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1rem; color: rgba(223,214,193,.75);
-      border: 1px solid rgba(232,164,176,.25); border-radius: 9999px; padding: .45rem 1rem;
-      transition: border-color .25s ease, background .25s ease; user-select: none;
-    }
-    .fc-ambient:hover { border-color: var(--gold-bright); }
-    .fc-ambient input { accent-color: #E8A4B0; width: 15px; height: 15px; cursor: pointer; }
-    .fc-ambient.on { background: rgba(232,164,176,.1); border-color: var(--gold-bright); }
-
     .fc-rarity { display: inline-block; margin-top: 1.2rem; font-family: 'Playfair Display', serif; font-size: .7rem; letter-spacing: .24em; text-transform: uppercase; color: rgba(232,164,176,.7); }
     .fc-rarity.rare { color: #c9a7ff; }
     .fc-rarity.legendary { color: #ffd76e; text-shadow: 0 0 14px rgba(255,215,110,.5); }
@@ -144,7 +149,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     html:not(.dark) .fc-sub { color: #5b5470; }
     html:not(.dark) .fc-cta { color: #5b5470; }
     html:not(.dark) .fc-toggle { color: #3b2f63; border-color: rgba(124,58,237,.3); background: rgba(124,58,237,.04); }
-    html:not(.dark) .fc-ambient { color: #5b5470; border-color: rgba(124,58,237,.3); }
     html:not(.dark) .fc-slip { background: linear-gradient(160deg, #fffdf4, #f3e5c0); }
   </style>
 
@@ -230,10 +234,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <input type="checkbox" id="fcVoiceChk" checked />
           <span>Read aloud</span>
         </label>
-        <label class="fc-ambient" id="fcAmbientToggle" title="Soft background ambience">
-          <input type="checkbox" id="fcAmbientChk" />
-          <span>Ambience</span>
-        </label>
       </div>
 
       <div class="fc-divider"></div>
@@ -295,8 +295,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     var voiceChk = document.getElementById('fcVoiceChk');
     var soundToggle = document.getElementById('fcSoundToggle');
     var voiceToggle = document.getElementById('fcVoiceToggle');
-    var ambientChk = document.getElementById('fcAmbientChk');
-    var ambientToggle = document.getElementById('fcAmbientToggle');
     var canvas = document.getElementById('fcParticles');
 
     var opened = false;
@@ -427,57 +425,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       });
     }
 
-    // ── gentle ambient drone (very soft, low volume) ──
-    var ambientNodes = null;
-    function startAmbient() {
-      var ctx = ensureCtx();
-      if (!ctx) return;
-      stopAmbient();
-      var master = ctx.createGain();
-      master.gain.value = 0.0;
-      master.gain.linearRampToValueAtTime(0.05, ctx.currentTime + 2.5); // fade in, kept very quiet
-      var filter = ctx.createBiquadFilter();
-      filter.type = 'lowpass';
-      filter.frequency.value = 800;
-      master.connect(filter); filter.connect(ctx.destination);
-
-      var freqs = [110, 164.8, 220]; // A2, E3, A3 — soft open chord
-      freqs.forEach(function (f) {
-        var o = ctx.createOscillator();
-        o.type = 'sine';
-        o.frequency.value = f;
-        o.detune.value = (Math.random() * 8 - 4);
-        var og = ctx.createGain();
-        og.gain.value = 0.22;
-        o.connect(og); og.connect(master);
-        o.start();
-      });
-      // slow LFO breathing
-      var lfo = ctx.createOscillator();
-      lfo.frequency.value = 0.08;
-      var lfoGain = ctx.createGain();
-      lfoGain.gain.value = 0.015;
-      lfo.connect(lfoGain); lfoGain.connect(master.gain);
-      lfo.start();
-
-      ambientNodes = { master: master, lfo: lfo, os: [] };
-    }
-    function stopAmbient() {
-      if (!ambientNodes) return;
-      try {
-        ambientNodes.master.gain.linearRampToValueAtTime(0.0001, (audioCtx ? audioCtx.currentTime : 0) + 0.5);
-        var nodes = ambientNodes;
-        setTimeout(function () {
-          try {
-            nodes.os.forEach(function (o) { o.stop(); });
-            nodes.lfo.stop();
-            nodes.master.disconnect();
-          } catch (e) {}
-        }, 600);
-      } catch (e) {}
-      ambientNodes = null;
-    }
-
     // ── speech (pick a soft female voice if available) ──
     var cachedVoice = null;
     function pickVoice() {
@@ -513,17 +460,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       window.speechSynthesis.onvoiceschanged = function () { cachedVoice = pickVoice(); };
     }
 
-    // ── persistence (sound & voice default ON, ambient default OFF) ──
+    // ── persistence (sound & voice default ON) ──
     function readPrefs() {
       var s = localStorage.getItem('fc-sound');
       var v = localStorage.getItem('fc-voice');
-      var a = localStorage.getItem('fc-ambient');
       soundChk.checked = s === null ? true : s === '1';
       voiceChk.checked = v === null ? true : v === '1';
-      ambientChk.checked = a === '1';
       soundToggle.classList.toggle('on', soundChk.checked);
       voiceToggle.classList.toggle('on', voiceChk.checked);
-      ambientToggle.classList.toggle('on', ambientChk.checked);
     }
     soundChk.addEventListener('change', function () {
       localStorage.setItem('fc-sound', soundChk.checked ? '1' : '0');
@@ -535,11 +479,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       voiceToggle.classList.toggle('on', voiceChk.checked);
       if (!voiceChk.checked) window.speechSynthesis && window.speechSynthesis.cancel();
       else { ensureCtx(); speak("Read aloud is on."); }
-    });
-    ambientChk.addEventListener('change', function () {
-      localStorage.setItem('fc-ambient', ambientChk.checked ? '1' : '0');
-      ambientToggle.classList.toggle('on', ambientChk.checked);
-      if (ambientChk.checked) { startAmbient(); } else { stopAmbient(); }
     });
 
     function pickFortune() {
@@ -554,10 +493,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       opened = true;
       if (soundChk.checked) playCrack();
 
+      // pick a random crack style each time
+      var styles = ['split-a', 'split-b', 'split-c', 'split-d'];
+      var style = styles[Math.floor(Math.random() * styles.length)];
+
       cookie.classList.add('cracking');
       setTimeout(function () {
         cookie.classList.remove('cracking');
-        cookie.classList.add('fc-split');
+        cookie.classList.add('fc-split', style);
         plate.classList.add('glow');
 
         var f = pickFortune();
@@ -568,7 +511,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         rarityEl.className = 'fc-rarity ' + f.rarity;
         rarityEl.style.visibility = 'visible';
 
-        // slip + particles + sound together
+        // let the crack land first, THEN reveal the slip ~1.5s later
         setTimeout(function () {
           slip.classList.add('show');
           if (f.rarity === 'legendary') slip.classList.add('legendary');
@@ -581,7 +524,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
           if (soundChk.checked) { playBell(); playReveal(); }
           if (voiceChk.checked) speak(f.text);
-        }, 380);
+        }, 1500);
       }, 480);
 
       crackBtn.disabled = false;
@@ -589,7 +532,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
     function reset() {
       opened = false;
-      cookie.classList.remove('fc-split');
+      cookie.classList.remove('fc-split', 'split-a', 'split-b', 'split-c', 'split-d');
       plate.classList.remove('glow');
       slip.classList.remove('show', 'legendary');
       rarityEl.style.visibility = 'hidden';
