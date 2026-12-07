@@ -1,0 +1,404 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Fortune Cookie" description="Crack open a fortune cookie and let a small piece of wisdom find you. A playful daily ritual — sound and voice are yours to switch on." bodyClass="fc-page">
+  <style is:global>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap');
+
+    .fc-page {
+      --gold: #E8A4B0;
+      --gold-bright: #F3E5AB;
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse at 50% -10%, #2B2254 0%, transparent 55%),
+        radial-gradient(ellipse at 80% 110%, #322968 0%, transparent 50%),
+        linear-gradient(180deg, #1A1534 0%, #1A1534 100%);
+      position: relative;
+      padding: 5rem 1.25rem 6rem;
+    }
+    .fc-stars { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+    .fc-star { position: absolute; border-radius: 50%; background: #fff; opacity: .5; animation: fcTwinkle 4s infinite ease-in-out; }
+    @keyframes fcTwinkle { 0%,100% { opacity:.15; transform: scale(.7);} 50% { opacity:.9; transform: scale(1.2);} }
+
+    .fc-inner { position: relative; z-index: 2; max-width: 640px; margin: 0 auto; text-align: center; }
+
+    .fc-kicker { display: inline-block; font-size: .78rem; letter-spacing: .28em; text-transform: uppercase; color: #E8A4B0; margin-bottom: .8rem; }
+    .fc-title {
+      font-family: 'Playfair Display', Georgia, serif; font-weight: 700;
+      font-size: clamp(2.1rem, 5.5vw, 3.3rem); line-height: 1.1; letter-spacing: .02em; margin: 0 0 .9rem;
+      background: linear-gradient(90deg, #e8d8b8, var(--gold-bright), #c0a880);
+      -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .fc-sub { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: clamp(1.05rem, 2.4vw, 1.25rem); color: rgba(223,214,193,.72); max-width: 30rem; margin: 0 auto 2.6rem; line-height: 1.6; }
+
+    /* ── stage ── */
+    .fc-stage { position: relative; min-height: 320px; display: flex; align-items: center; justify-content: center; }
+    .fc-plate {
+      position: relative; width: 300px; height: 150px;
+      background: radial-gradient(circle at 50% 40%, rgba(232,164,176,.16), rgba(232,164,176,.03) 70%);
+      border-radius: 50%; box-shadow: 0 18px 40px -18px rgba(0,0,0,.7), inset 0 0 40px rgba(232,164,176,.08);
+      display: flex; align-items: center; justify-content: center;
+    }
+
+    /* the cookie itself — pure CSS + SVG feel */
+    .fc-cookie { position: relative; width: 170px; height: 170px; cursor: pointer; transition: transform .35s ease; transform-origin: center; }
+    .fc-cookie:hover { transform: scale(1.05); }
+    .fc-cookie:active { transform: scale(.97); }
+    .fc-cookie svg { width: 100%; height: 100%; display: block; filter: drop-shadow(0 12px 22px rgba(0,0,0,.5)); }
+    .fc-cookie .fc-crumbs { position: absolute; inset: 0; opacity: 0; pointer-events: none; }
+
+    /* crack animation — two halves split apart */
+    .fc-cookie.cracking { animation: fcShake .5s ease; }
+    @keyframes fcShake {
+      0%,100% { transform: rotate(0); }
+      20% { transform: rotate(-5deg); }
+      40% { transform: rotate(5deg); }
+      60% { transform: rotate(-4deg); }
+      80% { transform: rotate(3deg); }
+    }
+    .fc-half { position: absolute; top: 0; width: 50%; height: 100%; overflow: hidden; transition: transform .8s cubic-bezier(.22,1,.36,1), opacity .8s ease; }
+    .fc-half svg { width: 200%; height: 100%; display: block; }
+    .fc-half.left { left: 0; }
+    .fc-half.left svg { transform: translateX(0); }
+    .fc-half.right { right: 0; }
+    .fc-half.right svg { transform: translateX(-100%); }
+    .fc-split .fc-half.left { transform: translateX(-38px) rotate(-12deg); }
+    .fc-split .fc-half.right { transform: translateX(38px) rotate(12deg); }
+    .fc-split .fc-cookie-whole { opacity: 0; }
+    .fc-split .fc-half { opacity: 1; }
+    .fc-half { opacity: 0; }
+
+    /* fortune slip rising out of the crack */
+    .fc-slip {
+      position: absolute; left: 50%; top: 50%; z-index: 3;
+      transform: translate(-50%, -50%) scale(.3); opacity: 0;
+      width: 230px; padding: 1.6rem 1.4rem;
+      background: linear-gradient(160deg, #fbf3dd, #f3e5c0);
+      border-radius: 10px; box-shadow: 0 20px 50px -12px rgba(0,0,0,.8), 0 0 0 1px rgba(243,229,171,.4);
+      transition: transform 1s cubic-bezier(.22,1,.36,1), opacity .7s ease;
+      color: #4a3416;
+    }
+    .fc-slip.show { transform: translate(-50%, -52%) scale(1); opacity: 1; }
+    .fc-slip-kicker { font-size: .62rem; letter-spacing: .3em; text-transform: uppercase; color: #b8860b; margin-bottom: .7rem; font-family: 'Playfair Display', serif; }
+    .fc-slip-text { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.28rem; line-height: 1.55; font-weight: 600; margin: 0; }
+    .fc-slip-lucky { margin-top: .9rem; font-family: 'Playfair Display', serif; font-size: .78rem; letter-spacing: .1em; color: #9a7614; }
+    .fc-slip-lucky b { font-size: 1.1rem; color: #c0392b; }
+
+    /* ── controls row ── */
+    .fc-controls { display: flex; align-items: center; justify-content: center; gap: 1.1rem; margin-top: 2rem; flex-wrap: wrap; }
+    .fc-btn {
+      display: inline-flex; align-items: center; gap: .45rem; cursor: pointer;
+      font-family: 'Playfair Display', serif; font-weight: 600; font-size: .95rem; letter-spacing: .04em;
+      padding: .72rem 1.5rem; border-radius: 9999px; color: #1a1206;
+      background: linear-gradient(90deg, var(--gold), var(--gold-bright));
+      box-shadow: 0 0 24px rgba(232,164,176,.3); border: none;
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .fc-btn:hover { transform: translateY(-2px); box-shadow: 0 0 36px rgba(232,164,176,.55); }
+    .fc-btn:disabled { opacity: .5; cursor: not-allowed; transform: none; }
+
+    .fc-toggle {
+      display: inline-flex; align-items: center; gap: .5rem; cursor: pointer;
+      font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.02rem; color: rgba(223,214,193,.82);
+      background: rgba(255,255,255,.04); border: 1px solid rgba(232,164,176,.3); border-radius: 9999px;
+      padding: .5rem 1.1rem; transition: border-color .25s ease, background .25s ease; user-select: none;
+    }
+    .fc-toggle:hover { border-color: var(--gold-bright); }
+    .fc-toggle input { accent-color: #E8A4B0; width: 16px; height: 16px; cursor: pointer; }
+    .fc-toggle.on { background: rgba(232,164,176,.12); border-color: var(--gold-bright); }
+
+    /* ── rarity badge ── */
+    .fc-rarity { display: inline-block; margin-top: 1.2rem; font-family: 'Playfair Display', serif; font-size: .7rem; letter-spacing: .24em; text-transform: uppercase; color: rgba(232,164,176,.7); }
+    .fc-rarity.rare { color: #c9a7ff; }
+    .fc-rarity.legendary { color: #ffd76e; text-shadow: 0 0 14px rgba(255,215,110,.5); }
+
+    .fc-divider { width: 80px; height: 1px; margin: 2.4rem auto; background: linear-gradient(90deg, transparent, rgba(232,164,176,.5), transparent); }
+    .fc-cta { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.08rem; line-height: 1.6; color: rgba(210,200,180,.78); max-width: 40rem; margin: 0 auto; }
+    .fc-cta a { color: var(--gold-bright); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(243,229,171,.5); }
+    .fc-cta a:hover { color: #fff; border-color: #fff; }
+
+    html:not(.dark) .fc-page { background: radial-gradient(ellipse at 50% -10%, #ece3fb 0%, transparent 55%), linear-gradient(180deg, #f8f6fc 0%, #fbfaff 100%); }
+    html:not(.dark) .fc-star { background: #7c3aed; }
+    html:not(.dark) .fc-sub { color: #5b5470; }
+    html:not(.dark) .fc-cta { color: #5b5470; }
+    html:not(.dark) .fc-toggle { color: #3b2f63; border-color: rgba(124,58,237,.3); background: rgba(124,58,237,.04); }
+    html:not(.dark) .fc-slip { background: linear-gradient(160deg, #fffdf4, #f3e5c0); }
+  </style>
+
+  <div class="fc-page">
+    <div class="fc-stars" id="fcStars"></div>
+
+    <div class="fc-inner">
+      <span class="fc-kicker">A little ritual</span>
+      <h1 class="fc-title">Crack open a fortune</h1>
+      <p class="fc-sub">Hold a question in mind. Pick up the cookie. Then break it open — and let a small piece of wisdom find you.</p>
+
+      <div class="fc-stage">
+        <div class="fc-plate" id="fcPlate">
+          <div class="fc-cookie" id="fcCookie" role="button" tabindex="0" aria-label="Crack open the fortune cookie">
+            <!-- whole cookie -->
+            <svg class="fc-cookie-whole" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="fcDough" cx="42%" cy="36%" r="75%">
+                  <stop offset="0%" stop-color="#f0c789"/>
+                  <stop offset="55%" stop-color="#d9a15c"/>
+                  <stop offset="100%" stop-color="#b5763a"/>
+                </radialGradient>
+                <radialGradient id="fcDoughEdge" cx="50%" cy="50%" r="60%">
+                  <stop offset="0%" stop-color="#c88a4c"/>
+                  <stop offset="100%" stop-color="#8f5a2a"/>
+                </radialGradient>
+              </defs>
+              <!-- cookie: two lobes like a folded fortune cookie -->
+              <path d="M100 42 C 62 52, 40 82, 50 116 C 58 142, 82 158, 100 150 C 118 158, 142 142, 150 116 C 160 82, 138 52, 100 42 Z" fill="url(#fcDoughEdge)"/>
+              <path d="M100 48 C 68 58, 48 84, 56 112 C 62 134, 80 148, 100 142 C 120 148, 138 134, 144 112 C 152 84, 132 58, 100 48 Z" fill="url(#fcDough)"/>
+              <!-- fold crease -->
+              <path d="M100 48 C 100 84, 100 112, 100 142" stroke="#9c632e" stroke-width="3" fill="none" opacity=".45"/>
+              <!-- a few bake marks -->
+              <circle cx="72" cy="88" r="4" fill="#b5763a" opacity=".5"/>
+              <circle cx="128" cy="96" r="3" fill="#b5763a" opacity=".5"/>
+              <circle cx="88" cy="122" r="3" fill="#a8682f" opacity=".4"/>
+            </svg>
+
+            <!-- left half (for the split) -->
+            <div class="fc-half left">
+              <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <radialGradient id="fcDoughL" cx="42%" cy="36%" r="75%">
+                    <stop offset="0%" stop-color="#f0c789"/>
+                    <stop offset="55%" stop-color="#d9a15c"/>
+                    <stop offset="100%" stop-color="#b5763a"/>
+                  </radialGradient>
+                </defs>
+                <path d="M100 42 C 62 52, 40 82, 50 116 C 58 142, 82 158, 100 150 C 100 118, 100 76, 100 42 Z" fill="url(#fcDoughL)"/>
+              </svg>
+            </div>
+            <!-- right half -->
+            <div class="fc-half right">
+              <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <radialGradient id="fcDoughR" cx="42%" cy="36%" r="75%">
+                    <stop offset="0%" stop-color="#f0c789"/>
+                    <stop offset="55%" stop-color="#d9a15c"/>
+                    <stop offset="100%" stop-color="#b5763a"/>
+                  </radialGradient>
+                </defs>
+                <path d="M100 42 C 138 52, 160 82, 150 116 C 142 142, 118 158, 100 150 C 100 118, 100 76, 100 42 Z" fill="url(#fcDoughR)"/>
+              </svg>
+            </div>
+
+            <!-- the fortune slip -->
+            <div class="fc-slip" id="fcSlip">
+              <div class="fc-slip-kicker" id="fcSlipKicker">Your fortune</div>
+              <p class="fc-slip-text" id="fcSlipText">…</p>
+              <div class="fc-slip-lucky">Lucky number <b id="fcLuckyNum">—</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fc-rarity" id="fcRarity" style="visibility:hidden">—</div>
+
+      <div class="fc-controls">
+        <button class="fc-btn" id="fcCrackBtn" disabled>Break another cookie</button>
+        <label class="fc-toggle" id="fcSoundToggle" title="Crack & bell sounds — off by default">
+          <input type="checkbox" id="fcSoundChk" />
+          <span>Sound</span>
+        </label>
+        <label class="fc-toggle" id="fcVoiceToggle" title="Read the fortune aloud — off by default">
+          <input type="checkbox" id="fcVoiceChk" />
+          <span>Read aloud</span>
+        </label>
+      </div>
+
+      <div class="fc-divider"></div>
+
+      <p class="fc-cta">
+        Craving more? Draw a <a href="/daily-oracle/">Daily Oracle card</a>, ask the
+        <a href="/yes-no-tarot/">Yes / No Tarot</a>, or <a href="/sign-compatibility/">check two signs</a>.
+        And when one lands, <a href="/community/">leave a note on the board</a>.
+      </p>
+    </div>
+  </div>
+
+  <script is:inline>
+  (function () {
+    var stars = document.getElementById('fcStars');
+    if (stars && !stars.dataset.ready) {
+      stars.dataset.ready = '1';
+      var frag = document.createDocumentFragment();
+      for (var i = 0; i < 70; i++) {
+        var s = document.createElement('div');
+        s.className = 'fc-star';
+        var size = (Math.random() * 2 + 1).toFixed(1);
+        s.style.width = size + 'px'; s.style.height = size + 'px';
+        s.style.left = (Math.random() * 100).toFixed(2) + '%';
+        s.style.top = (Math.random() * 100).toFixed(2) + '%';
+        s.style.animationDelay = (Math.random() * 4).toFixed(2) + 's';
+        frag.appendChild(s);
+      }
+      stars.appendChild(frag);
+    }
+
+    // ── fortune library: { text, lucky, rarity } ──
+    var FORTUNES = [
+      { text: "The door you keep hesitating in front of has been unlocked all along.", lucky: 7, rarity: 'common' },
+      { text: "You are not behind. You are gathering the right kind of slowness.", lucky: 12, rarity: 'common' },
+      { text: "What you call a distraction is your intuition asking for a second look.", lucky: 3, rarity: 'common' },
+      { text: "Someone is about to thank you for a kindness you have already forgotten.", lucky: 21, rarity: 'common' },
+      { text: "The answer you want and the answer you need are not always the same shape.", lucky: 9, rarity: 'common' },
+      { text: "A small change in how you start the morning will quietly rewrite your week.", lucky: 15, rarity: 'common' },
+      { text: "You are allowed to want the thing you keep pretending you do not want.", lucky: 5, rarity: 'rare' },
+      { text: "The part of you that says 'not yet' is trying to protect you from a faster, smaller version of your dream.", lucky: 33, rarity: 'rare' },
+      { text: "Peace is not the absence of noise. It is knowing which noise is yours to carry.", lucky: 11, rarity: 'rare' },
+      { text: "You will meet a version of yourself you thought you had outgrown — be gentle with them.", lucky: 2, rarity: 'rare' },
+      { text: "What you are searching for has already started searching for you.", lucky: 8, rarity: 'rare' },
+      { text: "The courage you need is not loud. It is the quiet decision to stop explaining yourself to people who never asked.", lucky: 17, rarity: 'legendary' },
+      { text: "This is the season your patience becomes your power. Do not rush the harvest.", lucky: 42, rarity: 'legendary' },
+      { text: "A thread you thought was broken was only waiting for you to pick up the other end.", lucky: 1, rarity: 'legendary' }
+    ];
+
+    var cookie = document.getElementById('fcCookie');
+    var slip = document.getElementById('fcSlip');
+    var slipText = document.getElementById('fcSlipText');
+    var slipKicker = document.getElementById('fcSlipKicker');
+    var luckyNum = document.getElementById('fcLuckyNum');
+    var rarityEl = document.getElementById('fcRarity');
+    var crackBtn = document.getElementById('fcCrackBtn');
+    var soundChk = document.getElementById('fcSoundChk');
+    var voiceChk = document.getElementById('fcVoiceChk');
+    var soundToggle = document.getElementById('fcSoundToggle');
+    var voiceToggle = document.getElementById('fcVoiceToggle');
+
+    var opened = false;
+
+    // ── Web Audio: crack + bell, synthesized (no audio files needed) ──
+    var audioCtx = null;
+    function ensureCtx() {
+      if (!audioCtx) {
+        var AC = window.AudioContext || window.webkitAudioContext;
+        if (AC) audioCtx = new AC();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+      return audioCtx;
+    }
+
+    function playCrack() {
+      var ctx = ensureCtx();
+      if (!ctx) return;
+      // short filtered noise burst = crunch
+      var dur = 0.25;
+      var buffer = ctx.createBuffer(1, ctx.sampleRate * dur, ctx.sampleRate);
+      var data = buffer.getChannelData(0);
+      for (var i = 0; i < data.length; i++) {
+        var t = i / data.length;
+        data[i] = (Math.random() * 2 - 1) * Math.pow(1 - t, 2.5);
+      }
+      var src = ctx.createBufferSource();
+      src.buffer = buffer;
+      var filter = ctx.createBiquadFilter();
+      filter.type = 'highpass';
+      filter.frequency.value = 1800;
+      var gain = ctx.createGain();
+      gain.gain.value = 0.5;
+      src.connect(filter); filter.connect(gain); gain.connect(ctx.destination);
+      src.start();
+    }
+
+    function playBell() {
+      var ctx = ensureCtx();
+      if (!ctx) return;
+      var now = ctx.currentTime;
+      var o = ctx.createOscillator();
+      o.type = 'sine';
+      o.frequency.value = 1180;
+      var g = ctx.createGain();
+      g.gain.setValueAtTime(0.0001, now);
+      g.gain.exponentialRampToValueAtTime(0.35, now + 0.02);
+      g.gain.exponentialRampToValueAtTime(0.0001, now + 1.4);
+      o.connect(g); g.connect(ctx.destination);
+      o.start(now); o.stop(now + 1.5);
+    }
+
+    // ── speech ──
+    function speak(text) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(text);
+      u.lang = 'en-US';
+      u.rate = 0.95;
+      u.pitch = 1.0;
+      window.speechSynthesis.speak(u);
+    }
+
+    // ── toggle persistence ──
+    function readPrefs() {
+      soundChk.checked = localStorage.getItem('fc-sound') === '1';
+      voiceChk.checked = localStorage.getItem('fc-voice') === '1';
+      soundToggle.classList.toggle('on', soundChk.checked);
+      voiceToggle.classList.toggle('on', voiceChk.checked);
+    }
+    soundChk.addEventListener('change', function () {
+      localStorage.setItem('fc-sound', soundChk.checked ? '1' : '0');
+      soundToggle.classList.toggle('on', soundChk.checked);
+      if (soundChk.checked) { ensureCtx(); playBell(); } // confirm the sound is on
+    });
+    voiceChk.addEventListener('change', function () {
+      localStorage.setItem('fc-voice', voiceChk.checked ? '1' : '0');
+      voiceToggle.classList.toggle('on', voiceChk.checked);
+      if (!voiceChk.checked) window.speechSynthesis && window.speechSynthesis.cancel();
+    });
+
+    function pickFortune() {
+      // rarity-weighted: common ~65%, rare ~27%, legendary ~8%
+      var r = Math.random();
+      var pool = r < 0.65 ? 'common' : (r < 0.92 ? 'rare' : 'legendary');
+      var matches = FORTUNES.filter(function (f) { return f.rarity === pool; });
+      return matches[Math.floor(Math.random() * matches.length)];
+    }
+
+    function crack() {
+      if (opened) return;
+      opened = true;
+      if (soundChk.checked) { playCrack(); }
+
+      cookie.classList.add('cracking');
+      setTimeout(function () {
+        cookie.classList.remove('cracking');
+        cookie.classList.add('fc-split');
+
+        var f = pickFortune();
+        slipText.textContent = f.text;
+        luckyNum.textContent = f.lucky;
+        slipKicker.textContent = f.rarity === 'legendary' ? 'A rare fortune' : (f.rarity === 'rare' ? 'A kind fortune' : 'Your fortune');
+        rarityEl.textContent = f.rarity === 'legendary' ? 'Legendary fortune' : (f.rarity === 'rare' ? 'Rare fortune' : 'A small fortune');
+        rarityEl.className = 'fc-rarity ' + f.rarity;
+        rarityEl.style.visibility = 'visible';
+
+        setTimeout(function () {
+          slip.classList.add('show');
+          if (soundChk.checked) playBell();
+          if (voiceChk.checked) speak(f.text);
+        }, 380);
+      }, 480);
+
+      crackBtn.disabled = false;
+    }
+
+    function reset() {
+      opened = false;
+      cookie.classList.remove('fc-split');
+      slip.classList.remove('show');
+      rarityEl.style.visibility = 'hidden';
+      crackBtn.disabled = true;
+      window.speechSynthesis && window.speechSynthesis.cancel();
+    }
+
+    cookie.addEventListener('click', crack);
+    cookie.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); crack(); } });
+    crackBtn.addEventListener('click', reset);
+
+    readPrefs();
+  })();
+  </script>
+</BaseLayout>
