@@ -1,0 +1,378 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Zodiac Wheel" description="Spin the wheel and let the stars pick a sign for you — a playful way to meet today's energy." bodyClass="zw-page">
+  <style is:global>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap');
+
+    .zw-page {
+      --gold: #E8A4B0;
+      --gold-bright: #F3E5AB;
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse at 50% -10%, #2B2254 0%, transparent 55%),
+        radial-gradient(ellipse at 80% 110%, #322968 0%, transparent 50%),
+        linear-gradient(180deg, #1A1534 0%, #1A1534 100%);
+      position: relative;
+      padding: 5rem 1.25rem 6rem;
+      overflow-x: hidden;
+    }
+    .zw-stars { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+    .zw-star { position: absolute; border-radius: 50%; background: #fff; opacity: .5; animation: zwTwinkle 4s infinite ease-in-out; }
+    @keyframes zwTwinkle { 0%,100% { opacity:.15; transform: scale(.7);} 50% { opacity:.9; transform: scale(1.2);} }
+
+    .zw-inner { position: relative; z-index: 2; max-width: 640px; margin: 0 auto; text-align: center; }
+
+    .zw-kicker { display: inline-block; font-size: .78rem; letter-spacing: .28em; text-transform: uppercase; color: #E8A4B0; margin-bottom: .8rem; }
+    .zw-title {
+      font-family: 'Playfair Display', Georgia, serif; font-weight: 700;
+      font-size: clamp(2.1rem, 5.5vw, 3.3rem); line-height: 1.1; letter-spacing: .02em; margin: 0 0 .9rem;
+      background: linear-gradient(90deg, #e8d8b8, var(--gold-bright), #c0a880);
+      -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .zw-sub { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: clamp(1.05rem, 2.4vw, 1.25rem); color: rgba(223,214,193,.72); max-width: 30rem; margin: 0 auto 2.4rem; line-height: 1.6; }
+
+    /* ── wheel stage ── */
+    .zw-stage { position: relative; width: 340px; height: 340px; margin: 0 auto 1.6rem; }
+    .zw-pointer {
+      position: absolute; top: -8px; left: 50%; transform: translateX(-50%); z-index: 5;
+      width: 0; height: 0; border-left: 15px solid transparent; border-right: 15px solid transparent;
+      border-top: 30px solid var(--gold-bright);
+      filter: drop-shadow(0 0 10px rgba(243,229,171,.7));
+    }
+    .zw-wheel { position: absolute; inset: 0; transition: transform 4.6s cubic-bezier(.17,.8,.22,1); will-change: transform; }
+    .zw-wheel svg { width: 100%; height: 100%; display: block; filter: drop-shadow(0 12px 34px rgba(0,0,0,.6)); }
+    .zw-hub {
+      position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
+      width: 74px; height: 74px; border-radius: 50%; z-index: 4;
+      background: radial-gradient(circle at 40% 35%, #fff8e1, #e8a4b0 60%, #c76d84);
+      border: 2px solid rgba(243,229,171,.8);
+      box-shadow: 0 0 26px rgba(232,164,176,.6), inset 0 0 14px rgba(255,255,255,.5);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem; color: #6b2d3c; font-family: 'Playfair Display', serif; font-weight: 700;
+    }
+
+    .zw-result { min-height: 120px; }
+    .zw-result-sign {
+      font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.9rem; color: var(--gold-bright);
+      margin: 0 0 .3rem; opacity: 0; transform: translateY(8px); transition: opacity .6s ease, transform .6s ease;
+    }
+    .zw-result-sign.show { opacity: 1; transform: translateY(0); }
+    .zw-result-text {
+      font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.22rem; line-height: 1.6;
+      color: rgba(233,224,203,.88); max-width: 30rem; margin: 0 auto;
+      opacity: 0; transform: translateY(8px); transition: opacity .7s ease .15s, transform .7s ease .15s;
+    }
+    .zw-result-text.show { opacity: 1; transform: translateY(0); }
+
+    /* ── controls ── */
+    .zw-controls { display: flex; align-items: center; justify-content: center; gap: 1.1rem; margin-top: 1.6rem; flex-wrap: wrap; }
+    .zw-btn {
+      display: inline-flex; align-items: center; gap: .45rem; cursor: pointer;
+      font-family: 'Playfair Display', serif; font-weight: 600; font-size: .98rem; letter-spacing: .04em;
+      padding: .78rem 1.7rem; border-radius: 9999px; color: #1a1206;
+      background: linear-gradient(90deg, var(--gold), var(--gold-bright));
+      box-shadow: 0 0 24px rgba(232,164,176,.3); border: none;
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .zw-btn:hover { transform: translateY(-2px); box-shadow: 0 0 36px rgba(232,164,176,.55); }
+    .zw-btn:disabled { opacity: .5; cursor: not-allowed; transform: none; }
+    .zw-btn.ghost { background: transparent; color: rgba(223,214,193,.85); border: 1px solid rgba(232,164,176,.4); box-shadow: none; }
+    .zw-btn.ghost:hover { background: rgba(232,164,176,.08); box-shadow: none; }
+
+    .zw-toggle {
+      display: inline-flex; align-items: center; gap: .45rem; cursor: pointer; user-select: none;
+      font-family: 'Cormorant Garamond', Georgia, serif; font-size: .98rem; color: rgba(223,214,193,.78);
+      border: 1px solid rgba(232,164,176,.25); border-radius: 9999px; padding: .42rem .95rem;
+      transition: border-color .25s ease, background .25s ease;
+    }
+    .zw-toggle:hover { border-color: var(--gold-bright); }
+    .zw-toggle input { accent-color: #E8A4B0; width: 15px; height: 15px; cursor: pointer; margin: 0; }
+    .zw-toggle.on { background: rgba(232,164,176,.1); border-color: var(--gold-bright); }
+
+    .zw-sharewrap { margin-top: 1.6rem; }
+    .zw-sharecard { max-width: 320px; border-radius: 16px; box-shadow: 0 18px 50px -14px rgba(0,0,0,.8), 0 0 0 1px rgba(243,229,171,.4); display: none; }
+
+    .zw-divider { width: 100%; height: 1px; background: linear-gradient(90deg, transparent, rgba(232,164,176,.4), transparent); margin: 2.4rem 0; }
+    .zw-cta { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.08rem; line-height: 1.6; color: rgba(210,200,180,.78); max-width: 40rem; margin: 0 auto; }
+    .zw-cta a { color: var(--gold-bright); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(243,229,171,.5); }
+    .zw-cta a:hover { color: #fff; border-color: #fff; }
+
+    html:not(.dark) .zw-page { background: radial-gradient(ellipse at 50% -10%, #ece3fb 0%, transparent 55%), linear-gradient(180deg, #f8f6fc 0%, #fbfaff 100%); }
+    html:not(.dark) .zw-sub { color: #5b5470; }
+    html:not(.dark) .zw-star { background: #7c3aed; }
+    html:not(.dark) .zw-result-text { color: #3b2f63; }
+    html:not(.dark) .zw-cta { color: #5b5470; }
+    html:not(.dark) .zw-cta a { color: #7c3aed; border-color: rgba(124,58,237,.4); }
+    html:not(.dark) .zw-toggle { color: #5b5470; border-color: rgba(124,58,237,.3); }
+    html:not(.dark) .zw-btn.ghost { color: #5b5470; border-color: rgba(124,58,237,.3); }
+  </style>
+
+  <div class="zw-page">
+    <div class="zw-stars" id="zwStars"></div>
+
+    <div class="zw-inner">
+      <span class="zw-kicker">Let the stars choose</span>
+      <h1 class="zw-title">Spin the Wheel of Signs</h1>
+      <p class="zw-sub">Close your eyes, think of a question — then let the wheel land wherever it will. Sometimes the sign that finds you is the one you needed.</p>
+
+      <div class="zw-stage">
+        <div class="zw-pointer" aria-hidden="true"></div>
+        <div class="zw-wheel" id="zwWheel">
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" id="zwSvg"></svg>
+        </div>
+        <div class="zw-hub" id="zwHub">✦</div>
+      </div>
+
+      <div class="zw-result">
+        <h2 class="zw-result-sign" id="zwSign"></h2>
+        <p class="zw-result-text" id="zwText"></p>
+      </div>
+
+      <div class="zw-controls">
+        <button class="zw-btn" id="zwSpinBtn">✦ Spin the wheel</button>
+        <label class="zw-toggle" id="zwSoundToggle" title="Spin & bell sounds"><input type="checkbox" id="zwSoundChk" checked /><span>Sound</span></label>
+        <label class="zw-toggle" id="zwVoiceToggle" title="Read the sign aloud"><input type="checkbox" id="zwVoiceChk" checked /><span>Read aloud</span></label>
+      </div>
+
+      <div class="zw-sharewrap">
+        <img class="zw-sharecard" id="zwShareCard" alt="Your zodiac wheel result" />
+        <div style="margin-top:.9rem;">
+          <button class="zw-btn ghost" id="zwDownloadBtn" style="display:none;">⬇ Download card</button>
+        </div>
+      </div>
+
+      <div class="zw-divider"></div>
+      <p class="zw-cta">
+        The wheel landed on a sign — now go deeper. <a href="/daily-oracle/">Draw a card</a>,
+        <a href="/yes-no-tarot/">ask a question</a>, or <a href="/sign-compatibility/">check a match</a>.
+        Or <a href="/fortune-cookie/">crack a cookie</a>. And when one lands, <a href="/community/">leave a note</a>.
+      </p>
+    </div>
+  </div>
+
+  <script src="/mystic-audio.js" defer></script>
+  <script is:inline>
+  (function () {
+    var SIGNS = [
+      { sym: '♈', name: 'Aries', glyph: '♈', text: 'The spark that starts things. Today favors a bold first step — do not wait for permission you already gave yourself.' },
+      { sym: '♉', name: 'Taurus', glyph: '♉', text: 'The steady builder. Slow down and let things ripen; what you nurture today pays a patient reward.' },
+      { sym: '♊', name: 'Gemini', glyph: '♊', text: 'The curious twin. Two ideas are calling — follow both a little, and let them cross-pollinate.' },
+      { sym: '♋', name: 'Cancer', glyph: '♋', text: 'The tender shell. Tend your inner tide today; a gentle word to yourself is not weakness, it is home.' },
+      { sym: '♌', name: 'Leo', glyph: '♌', text: 'The warm sun. Let yourself be seen — your light is not asking for permission, only for a little courage.' },
+      { sym: '♍', name: 'Virgo', glyph: '♍', text: 'The careful hands. Perfection is not the goal; a small, honest improvement today is already enough.' },
+      { sym: '♎', name: 'Libra', glyph: '♎', text: 'The balancing scale. A choice sits before you — weigh it, then choose the option that lets you rest easy.' },
+      { sym: '♏', name: 'Scorpio', glyph: '♏', text: 'The deep diver. Something beneath the surface is asking to be named. Trust the depth, not the fear of it.' },
+      { sym: '♐', name: 'Sagittarius', glyph: '♐', text: 'The far arrow. Aim at the horizon again — even a small step toward a big dream resets your whole week.' },
+      { sym: '♑', name: 'Capricorn', glyph: '♑', text: 'The patient peak. The climb is long, but you have climbed before. One sure foothold at a time.' },
+      { sym: '♒', name: 'Aquarius', glyph: '♒', text: 'The odd current. Your different way of seeing is the gift — do not flatten it to fit the room.' },
+      { sym: '♓', name: 'Pisces', glyph: '♓', text: 'The dream that swims. Let your imagination wander today; it is not escape, it is where the answer lives.' }
+    ];
+
+    var svg = document.getElementById('zwSvg');
+    var wheel = document.getElementById('zwWheel');
+    var spinBtn = document.getElementById('zwSpinBtn');
+    var signEl = document.getElementById('zwSign');
+    var textEl = document.getElementById('zwText');
+    var shareCard = document.getElementById('zwShareCard');
+    var downloadBtn = document.getElementById('zwDownloadBtn');
+    var soundChk = document.getElementById('zwSoundChk');
+    var voiceChk = document.getElementById('zwVoiceChk');
+    var soundToggle = document.getElementById('zwSoundToggle');
+    var voiceToggle = document.getElementById('zwVoiceToggle');
+
+    var MA = window.MysticAudio || null;
+    var soundOn = true, voiceOn = true;
+    try {
+      if (localStorage.getItem('zw-sound') === '0') soundOn = false;
+      if (localStorage.getItem('zw-voice') === '0') voiceOn = false;
+    } catch (e) {}
+
+    // stars
+    var wrap = document.getElementById('zwStars');
+    if (wrap && !wrap.dataset.ready) {
+      wrap.dataset.ready = '1';
+      var frag = document.createDocumentFragment();
+      for (var i = 0; i < 60; i++) {
+        var s = document.createElement('div');
+        s.className = 'zw-star';
+        var size = (Math.random() * 2 + 1).toFixed(1);
+        s.style.width = size + 'px'; s.style.height = size + 'px';
+        s.style.left = (Math.random() * 100).toFixed(2) + '%';
+        s.style.top = (Math.random() * 100).toFixed(2) + '%';
+        s.style.animationDelay = (Math.random() * 4).toFixed(2) + 's';
+        frag.appendChild(s);
+      }
+      wrap.appendChild(frag);
+    }
+
+    // build the 12-segment wheel
+    var NS = 'http://www.w3.org/2000/svg';
+    var CX = 200, CY = 200, R = 190;
+    var palette = ['#3a2d6b', '#2f2457', '#4a3480', '#332a5e', '#42307a', '#2a2050', '#4f3a88', '#372b66', '#46347c', '#2d235a', '#533f90', '#312760'];
+    var sliceAngle = 360 / SIGNS.length;
+
+    function polar(cx, cy, r, deg) {
+      var rad = (deg - 90) * Math.PI / 180;
+      return [cx + r * Math.cos(rad), cy + r * Math.sin(rad)];
+    }
+
+    SIGNS.forEach(function (sign, i) {
+      var a0 = i * sliceAngle;
+      var a1 = (i + 1) * sliceAngle;
+      var p0 = polar(CX, CY, R, a0);
+      var p1 = polar(CX, CY, R, a1);
+      var largeArc = sliceAngle > 180 ? 1 : 0;
+
+      var path = document.createElementNS(NS, 'path');
+      var d = 'M ' + CX + ' ' + CY + ' L ' + p0[0] + ' ' + p0[1] + ' A ' + R + ' ' + R + ' 0 ' + largeArc + ' 1 ' + p1[0] + ' ' + p1[1] + ' Z';
+      path.setAttribute('d', d);
+      path.setAttribute('fill', palette[i]);
+      path.setAttribute('stroke', 'rgba(243,229,171,.35)');
+      path.setAttribute('stroke-width', '1.5');
+      svg.appendChild(path);
+
+      // sign glyph label
+      var mid = (a0 + a1) / 2;
+      var gpos = polar(CX, CY, R * 0.72, mid);
+      var txt = document.createElementNS(NS, 'text');
+      txt.setAttribute('x', gpos[0]);
+      txt.setAttribute('y', gpos[1]);
+      txt.setAttribute('fill', '#f6ecc9');
+      txt.setAttribute('font-size', '34');
+      txt.setAttribute('text-anchor', 'middle');
+      txt.setAttribute('dominant-baseline', 'central');
+      txt.setAttribute('font-family', 'Georgia, serif');
+      txt.textContent = sign.glyph;
+      svg.appendChild(txt);
+
+      // name label
+      var npos = polar(CX, CY, R * 0.48, mid);
+      var nm = document.createElementNS(NS, 'text');
+      nm.setAttribute('x', npos[0]);
+      nm.setAttribute('y', npos[1]);
+      nm.setAttribute('fill', 'rgba(246,236,201,.75)');
+      nm.setAttribute('font-size', '13');
+      nm.setAttribute('text-anchor', 'middle');
+      nm.setAttribute('dominant-baseline', 'central');
+      nm.setAttribute('font-family', 'Cormorant Garamond, Georgia, serif');
+      nm.textContent = sign.name;
+      svg.appendChild(nm);
+    });
+
+    var currentRotation = 0;
+    var spinning = false;
+
+    function spin() {
+      if (spinning) return;
+      spinning = true;
+      spinBtn.disabled = true;
+      signEl.classList.remove('show');
+      textEl.classList.remove('show');
+      shareCard.style.display = 'none';
+      downloadBtn.style.display = 'none';
+      if (soundOn && MA) MA.playShuffle();
+
+      // spin a random number of full turns + a random landing slice
+      var extraTurns = 5 + Math.floor(Math.random() * 4);
+      var target = currentRotation + extraTurns * 360 + Math.floor(Math.random() * 360);
+      currentRotation = target;
+
+      wheel.style.transition = 'transform 4.6s cubic-bezier(.17,.8,.22,1)';
+      wheel.style.transform = 'rotate(' + target + 'deg)';
+
+      setTimeout(function () {
+        spinning = false;
+        spinBtn.disabled = false;
+        // figure out which sign is under the pointer (pointer at top = 0deg)
+        var normalized = ((target % 360) + 360) % 360;
+        var idx = Math.floor(normalized / sliceAngle) % SIGNS.length;
+        var sign = SIGNS[idx];
+
+        signEl.textContent = sign.glyph + ' ' + sign.name;
+        textEl.textContent = sign.text;
+        signEl.classList.add('show');
+        textEl.classList.add('show');
+
+        if (soundOn && MA) { MA.playBell(); setTimeout(function(){ MA.playReveal(); }, 160); }
+        if (voiceOn && MA) MA.speak(sign.name + '. ' + sign.text);
+
+        renderShareCard(sign);
+      }, 4800);
+    }
+
+    function renderShareCard(sign) {
+      var c = document.createElement('canvas');
+      c.width = 720; c.height = 720;
+      var ctx = c.getContext('2d');
+      // background
+      var g = ctx.createLinearGradient(0, 0, 720, 720);
+      g.addColorStop(0, '#1b1130'); g.addColorStop(1, '#0c0718');
+      ctx.fillStyle = g; ctx.fillRect(0, 0, 720, 720);
+      // glow
+      var rg = ctx.createRadialGradient(360, 360, 40, 360, 360, 360);
+      rg.addColorStop(0, 'rgba(124,58,237,.45)'); rg.addColorStop(1, 'rgba(124,58,237,0)');
+      ctx.fillStyle = rg; ctx.fillRect(0, 0, 720, 720);
+      // glyph
+      ctx.fillStyle = '#F3E5AB';
+      ctx.font = '160px Georgia, serif';
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText(sign.glyph, 360, 240);
+      // name
+      ctx.fillStyle = '#f6ecc9';
+      ctx.font = '600 60px "Playfair Display", Georgia, serif';
+      ctx.fillText(sign.name, 360, 360);
+      // text (wrapped)
+      ctx.fillStyle = 'rgba(233,224,203,.9)';
+      ctx.font = 'italic 34px "Cormorant Garamond", Georgia, serif';
+      var words = sign.text.split(' ');
+      var lines = [];
+      var line = '';
+      for (var i = 0; i < words.length; i++) {
+        var test = line ? line + ' ' + words[i] : words[i];
+        if (ctx.measureText(test).width > 560 && line) { lines.push(line); line = words[i]; }
+        else line = test;
+      }
+      if (line) lines.push(line);
+      lines.forEach(function (ln, j) { ctx.fillText(ln, 360, 440 + j * 46); });
+      // footer
+      ctx.fillStyle = 'rgba(232,164,176,.8)';
+      ctx.font = '20px "Cormorant Garamond", Georgia, serif';
+      ctx.fillText('is-mind.com · spin the wheel', 360, 680);
+
+      shareCard.src = c.toDataURL('image/png');
+      shareCard.dataset.name = 'zodiac-wheel-' + sign.name.toLowerCase() + '.png';
+      shareCard.style.display = 'block';
+      downloadBtn.style.display = 'inline-flex';
+    }
+
+    spinBtn.addEventListener('click', spin);
+
+    downloadBtn.addEventListener('click', function () {
+      var a = document.createElement('a');
+      a.href = shareCard.src;
+      a.download = shareCard.dataset.name || 'zodiac-wheel.png';
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    });
+
+    // toggles
+    if (soundChk) soundChk.checked = soundOn;
+    if (voiceChk) voiceChk.checked = voiceOn;
+    if (soundToggle) soundToggle.classList.toggle('on', soundOn);
+    if (voiceToggle) voiceToggle.classList.toggle('on', voiceOn);
+    if (soundChk) soundChk.addEventListener('change', function () {
+      soundOn = soundChk.checked;
+      try { localStorage.setItem('zw-sound', soundOn ? '1' : '0'); } catch (e) {}
+      soundToggle.classList.toggle('on', soundOn);
+      if (soundOn && MA) { MA.ensureCtx(); MA.playBell(); }
+    });
+    if (voiceChk) voiceChk.addEventListener('change', function () {
+      voiceOn = voiceChk.checked;
+      try { localStorage.setItem('zw-voice', voiceOn ? '1' : '0'); } catch (e) {}
+      voiceToggle.classList.toggle('on', voiceOn);
+      if (!voiceOn && MA) MA.stopSpeak();
+      else if (MA) MA.speak('Read aloud is on.');
+    });
+  })();
+  </script>
+</BaseLayout>
