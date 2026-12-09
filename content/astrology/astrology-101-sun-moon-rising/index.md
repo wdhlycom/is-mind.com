@@ -20,7 +20,7 @@ One honest note before the magic. I'd rather tell you now than have you find out
 
 ---
 
-Sarah and her roommate were both Leos. Same sun sign, born three days apart. And they couldn't be more different: Sarah was the one who'd rather stay home with a book and a candle, overthinking every text; her roommate was the one throwing parties, dating three people at once, and somehow making friends in every checkout line.
+Illustrative example: Sarah and her roommate were both Leos. Same sun sign, born three days apart. And they couldn't be more different: Sarah was the one who'd rather stay home with a book and a candle, overthinking every text; her roommate was the one throwing parties, dating three people at once, and somehow making friends in every checkout line.
 
 "Both Leos?" people said. "How?"
 
@@ -81,7 +81,7 @@ A Leo sun is learning radiance and self-expression. A Capricorn sun is learning 
 
 The moon moves fast, changing signs every couple of days — so your moon sign is far more personal than your sun sign. It's your **inner world**: what you need to feel safe, your instincts, the reactions that arrive before you think.
 
-A moon in Cancer needs to feel sheltered and connected; a moon in Aries needs to feel free and immediate; a moon in Virgo needs to feel useful and in order. Sun-sign compatibility is a party trick; **moon-sign compatibility is the real chemistry.** When two people's moons understand each other, the sun signs barely matter. Our [what your zodiac sign needs in a partner](/astrology/zodiac-sign-partner-needs/) piece breaks that down sign by sign.
+A moon in Cancer needs to feel sheltered and connected; a moon in Aries needs to feel free and immediate; a moon in Virgo needs to feel useful and in order. Sun-sign compatibility is a rough sketch; moon signs often matter more in daily life. When two people's moons understand each other, the sun signs barely matter. Our [what your zodiac sign needs in a partner](/astrology/zodiac-sign-partner-needs/) piece breaks that down sign by sign.
 
 ![A woman sitting on her bedroom floor at 2 a.m., phone in hand, a text she keeps drafting and deleting](astrology-101-sun-moon-rising-03.png)
 
@@ -113,13 +113,13 @@ That's the whole entry point. Everything else — aspects, transits, progression
 
 I said I'd come back to this, so here it is — the part I can't skip, because I promised.
 
-Most of the reason horoscopes feel accurate is something psychologists call the **Forer effect**. In 1948 Bertram Forer handed his students an identical, vague, flattering personality sketch and asked them to rate how well it described them. The average was 4.26 out of 5. In 1985 Shawn Carlson ran a careful test and found astrologers matched birth charts to personality profiles at about chance level.
+Most of the reason horoscopes feel accurate is something psychologists call the **Forer effect**. In 1949 Bertram Forer published the results of a classroom exercise: he handed his students an identical, vague, flattering personality sketch and asked them to rate how well it described them. The average was 4.26 out of 5. In 1985 Shawn Carlson ran a careful test and found astrologers matched birth charts to personality profiles at about chance level.
 
 I'm not telling you this to talk you out of astrology. I'm telling you so you can use it without letting it use you. Read a horoscope the way you'd read a good friend's take on you: useful for spotting a pattern you're already living, not for making the decision for you.
 
 Astrology — like the chakra system or the enneagram — is a **diagnostic framework**, a set of lenses for naming what's already happening. It has lasted because it hands people a vocabulary for experience they were having anyway.
 
-![A 1948 classroom where every student reads an identical personality sketch and rates how accurately it describes them](astrology-101-sun-moon-rising-02.png)
+![A classroom where every student reads an identical personality sketch and rates how accurately it describes them](astrology-101-sun-moon-rising-02.png)
 
 ## Tools for reading your chart
 
@@ -144,3 +144,8 @@ She still doesn't know her rising sign — her parents don't remember the birth 
 You don't need the whole sky to start. You need three signs and the willingness to recognize yourself.
 
 *Ready to go deeper? Explore what the planets reveal about love with [Venus retrograde and your sign](/astrology/venus-retrograde/) and [what your zodiac sign needs in a partner](/astrology/zodiac-sign-partner-needs/), or learn to time your actions with [planetary hours and magical timing](/astrology/planetary-hours-magical-timing/).*
+
+## References
+
+1. Forer, B. R. (1949). The fallacy of personal validation: A classroom demonstration of gullibility. *Journal of Abnormal and Social Psychology, 44*(1), 118–123. https://doi.org/10.1037/h0059240
+2. Carlson, S. (1985). A double-blind test of astrology. *Nature, 318*, 419–425. https://doi.org/10.1038/318419a0

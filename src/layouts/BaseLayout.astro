@@ -19,6 +19,10 @@ const siteTitle = 'is-mind.com: The engine for your mind';
 const fullTitle = title ? `${title} | is-mind.com` : siteTitle;
 const desc = description ?? 'Decode the Language of Your Soul — ancient wisdom meets modern insight.';
 
+// Canonical URL for this page. Use the current pathname so every page points
+// to its own clean URL (trailing slash consistent with the built output).
+const canonicalURL = new URL(Astro.url.pathname, 'https://is-mind.com/').href;
+
 // Site-wide Organization schema (E-E-A-T entity signal). Injected on every page
 // so Google can connect is-mind.com to its social profiles via sameAs.
 const organizationSchema = {
@@ -45,6 +49,7 @@ const organizationSchema = {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={desc} />
+    <link rel="canonical" href={canonicalURL} />
     <!-- Pinterest site claim verification -->
     <meta name="p:domain_verify" content="53eaf5de7f4734d15449b8dc2e5dbd86" />
     <link rel="icon" type="image/png" href="/img/logo.png" />

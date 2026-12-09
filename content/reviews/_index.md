@@ -1,4 +1,4 @@
 ---
 title: Reviews & Tools
-description: Honest reviews of spiritual tools, services, and resources to support your mystical journey.
+description: "Honest reviews of psychic platforms, tarot decks and spiritual tools — what each costs, what it does well, and who it suits."
 ---

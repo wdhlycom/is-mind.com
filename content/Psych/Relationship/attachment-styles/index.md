@@ -7,7 +7,7 @@ tags:
   - relationship patterns
   - attachment styles
 directory: "relationship-dynamics"
-summary: "Why do you chase, flee, or stay calm in love? Attachment theory — the most replicated finding in relationship psychology — says the answer was written in your earliest relationships. Here are the four attachment styles, how to spot your own, the situational shifts, and the surprising good news: your style isn't a life sentence. It's a starting point you can change."
+summary: "Why do you chase, flee, or stay calm in love? Attachment theory — one of the most studied ideas in relationship psychology — says the answer was written in your earliest relationships. Here are the four attachment styles, how to spot your own, the situational shifts, and the surprising good news: your style isn't a life sentence. It's a starting point you can change."
 pin_a: "You're not 'too sensitive.' You just learned to love a certain way — and you can learn another."
 pin_b: "The way you love isn't random. It's a map drawn in childhood. Here's how to read it."
 ---
@@ -96,7 +96,7 @@ The research is genuinely encouraging on this one. People *do* change, and the p
 
 1. **Name it.** Simply recognizing "I'm doing my anxious thing" or "I'm pulling away again" interrupts the pattern. Awareness is the first crack in a lifelong reflex.
 
-2. **Choose secure partners.** The single most reliable way to heal insecure attachment is to attach to someone secure. A partner who stays calm, follows through, and doesn't punish your needs teaches your nervous system — over years — that closeness is safe.
+2. **Choose secure partners.** One well-supported path is a secure relationship — with a partner, friend or therapist. Therapy has at least as much evidence behind it. A person who stays calm, follows through, and doesn't punish your needs can make closeness feel safer over time.
 
 3. **Learn to self-soothe.** Anxious attachment needs to learn: *I can survive the gap between texts.* Avoidant attachment needs to learn: *closeness won't swallow me.* Therapy, mindfulness, and even just catching the spiral early all help. The shift often comes faster than people expect — the first time you notice yourself spiraling and choose not to send the message, the system has already started updating.
 
@@ -127,10 +127,10 @@ If you'd like a sounding board for what you're noticing in yourself, the <a href
 ## FAQ
 
 **Which attachment style is the most common?**
-In Western samples, roughly 50–60% of adults score secure, 20% anxious, 25% avoidant, and 5% disorganized. The numbers shift with culture, age, and life stage, and they shift even more when you measure "system activation" instead of self-report.
+In Western adult samples, secure attachment is the most common style, followed by avoidant and anxious styles; disorganized attachment is the least common. Exact shares vary a lot by sample and measure, so treat any single percentage with caution.
 
 **Can your attachment style change in one relationship?**
-Yes — the research on "earned secure attachment" (Mary Main and Erik Hesse, 1990s) shows that adults who had difficult childhoods but who can reflect coherently on what happened to them have adult relationships that look much like the relationships of people who had secure childhoods. The change is real and shows up in their kids. It usually takes 1–2 years of consistent work.
+Yes — the research on "earned secure attachment" (Mary Main and Erik Hesse, 1990s) shows that adults who had difficult childhoods but who can reflect coherently on what happened to them have adult relationships that look much like the relationships of people who had secure childhoods. The change is real and shows up in their kids. Change is usually gradual — months of steady practice, not a single insight.
 
 **Should I tell my partner about my attachment style?**
 Carefully, and only after you've done some work on it yourself. Telling a partner "I'm anxious" without context can become a way of dodging responsibility for your behavior. Telling a partner "this is what my system does under stress, and here's the specific thing I want to do about it" is a different conversation. The first is a confession; the second is a plan.

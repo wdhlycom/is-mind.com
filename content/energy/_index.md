@@ -1,4 +1,4 @@
 ---
 title: Energy & Chakras
-description: Harmonize your subtle energy bodies, activating life force flow for optimal spiritual and physical vitality.
+description: "Chakras, energy body basics and morning rituals — beginner-friendly practices for grounding, balance and clearer intuition."
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Kasamba Review: Twenty-Five Years of Quiet Rooms, Not Loud Stages"
+title: "Kasamba Review: Twenty-Seven Years of Quiet Rooms, Not Loud Stages"
 author: "Sage Mercer"
 date: "2026-08-06"
 tags:
@@ -16,17 +16,17 @@ pin_b: "Three free minutes with each new advisor isn't a gift. It's the differen
 
 There's a kind of help that doesn't need a camera. You're not looking for a show. You're looking for someone who'll sit with a hard question — your relationship, your dead parent, a pattern you can't shake — and take it seriously.
 
-Kasamba has spent twenty-five years being that room.
+Kasamba has spent 27 years (founded 1999) being that room.
 
 Here's what it is, what it costs, what a session actually feels like, and where it stops short.
 
 ## TL;DR
 
-Here's my honest read: Kasamba is one of the longest-running online psychic platforms in the world, founded in 1999, and the longest-running text-and-phone platform specifically. It does three things well: it specializes in love, soulmates, and karmic work; it has a long bench of advisors with years—sometimes decades—of public track records; and it offers a genuinely useful try-before-you-buy mechanic in three free minutes with every new advisor. The trade-offs are real: no live video, top-tier readers are pricey ($20–$30/min is normal), and the satisfaction guarantee is limited to your first session. If your question is the kind that wants time to unfold rather than a quick show, Kasamba is in a different category from most platforms. If you want face-to-face energy and a free live preview, [Oranum](/reviews/oranum/) is the better fit.
+Here's my honest read: Kasamba is one of the longest-running online psychic platforms in the world, founded in 1999, and one of the longest-running text-and-phone platforms (founded 1999). It does three things well: it specializes in love, soulmates, and karmic work; it has a long bench of advisors with years—sometimes decades—of public track records; and it offers a genuinely useful try-before-you-buy mechanic in three free minutes with every new advisor. The trade-offs are real: no live video, top-tier readers are pricey ($20–$30/min is normal), and the satisfaction guarantee is limited to your first session. If your question is the kind that wants time to unfold rather than a quick show, Kasamba is in a different category from most platforms. If you want face-to-face energy and a free live preview, [Oranum](/reviews/oranum/) is the better fit.
 
 ## What Kasamba is
 
-Kasamba launched in 1999. That's over two decades in online psychic consulting — about as senior as this field gets. The platform says it has served millions and gathered "more than 4 million satisfied customers" along the way.
+Kasamba launched in 1999. That's 27 years in online psychic consulting — about as senior as this field gets. The platform says it has served millions of users since 1999.
 
 Where Oranum built itself on live video, Kasamba leans the other way: **text chat, phone, and email.** It's built for the deeper, slower spiritual questions — soulmates, past lives, karmic relationships — the ones that need time to unfold. Less a lively broadcast, more a consulting room you can walk into whenever it's open.
 
@@ -142,7 +142,7 @@ This is where Kasamba quietly shines. Long-term readers on the platform often de
 
 The link below is an affiliate link. If you sign up through <a href="https://bargestech.go2cloud.org/aff_c?offer_id=191&aff_id=2559" target="_blank" rel="sponsored nofollow noopener">the Kasamba site</a>, this site may earn a small commission — at no extra cost to you. That doesn't change a word above. The limits stay listed. The strengths stay listed. You decide.
 
-Kasamba's value is twenty-five years of quiet depth, handed to you with three free minutes to find the right voice. Start with a free chat. Bring the question that's actually keeping you up. Then decide how far to go.
+Kasamba's value is 27 years of quiet depth, handed to you with three free minutes to find the right voice. Start with a free chat. Bring the question that's actually keeping you up. Then decide how far to go.
 
 ---
 

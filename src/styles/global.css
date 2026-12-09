@@ -328,3 +328,25 @@ html:not(.dark) .card p { color: #5a5478; }
   font-size: .95rem !important;
   color: var(--ink-soft) !important;
 }
+
+/* ===== In-article affiliate disclosure (FIX-S01) =====
+   Shown immediately after the summary, before the first sponsored link. */
+.article-affiliate-disclosure {
+  margin: 1.5rem 0 0;
+  padding: .9rem 1.1rem;
+  border-radius: 10px;
+  background: rgba(200, 182, 255, 0.10);
+  border: 1px solid rgba(200, 182, 255, 0.28);
+  font-size: .95em;
+  line-height: 1.55;
+  color: var(--ink-soft, #d6cfeb);
+}
+.article-affiliate-disclosure a {
+  color: inherit;
+  text-decoration: underline;
+}
+html:not(.dark) .article-affiliate-disclosure {
+  background: rgba(124, 58, 237, 0.06);
+  border-color: rgba(124, 58, 237, 0.22);
+  color: #3b2f63;
+}

@@ -26,7 +26,7 @@ pin_b: "You don't need the most beautiful deck. You need the most readable one."
 
 ---
 
-Jenna's first deck was a gift from a friend who meant well: a lavish, hand-painted deck with gilded edges, no guidebook, and imagery so dense and personal that nothing in it matched any online meaning she found. She shuffled it once, tried to read it, felt completely lost, and put it back in the box. It took her two years to try again — this time with a deck designed for learning.
+Illustrative example: Jenna's first deck was a gift from a friend who meant well: a lavish, hand-painted deck with gilded edges, no guidebook, and imagery so dense and personal that nothing in it matched any online meaning she found. She shuffled it once, tried to read it, felt completely lost, and put it back in the box. It took her two years to try again — this time with a deck designed for learning.
 
 "I thought I was bad at tarot," she said. "I wasn't. I just had the wrong deck."
 
@@ -38,7 +38,7 @@ I tested the six most recommended beginner decks on the market — for card stoc
 
 Four things, in order of importance:
 
-1. **RWS-standard imagery.** The Rider-Waite-Smith system is the language of tarot — 90% of books, apps, and guides assume its imagery. A deck that departs from it looks gorgeous and reads as noise.
+1. **RWS-standard imagery.** Most beginner books and apps use Rider-Waite-Smith imagery — check any guide you buy to confirm it matches your deck. A deck that departs from it looks gorgeous but can be harder to learn from.
 2. **A real guidebook.** Not a card list — a guidebook that explains the symbolism, the story, and how to combine cards.
 3. **Readable scenes, not abstract art.** Beginners read pictures before they learn meanings. The cards need to *show* something.
 4. **Card quality you'll want to touch.** A deck that feels cheap gets replaced; a deck that feels good gets used.
@@ -184,7 +184,7 @@ If you want to see the cards read live before you commit to a deck, <a href="htt
 
 **Which tarot deck is best for an absolute beginner?**
 
-The Rider-Waite-Smith. It's the system 90% of books, apps, and guides assume, so every resource you reach for will line up with the imagery in your hands. It's also the cheapest serious option, which matters when you're still not sure the practice will stick.
+The Rider-Waite-Smith. Most beginner books and apps use this imagery, so the resources you reach for will usually line up with the cards in your hands. It's also the cheapest serious option, which matters when you're still not sure the practice will stick.
 
 **Is the Wild Unknown bad for beginners?**
 

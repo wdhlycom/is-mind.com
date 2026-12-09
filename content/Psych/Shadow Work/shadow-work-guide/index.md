@@ -15,7 +15,7 @@ pin_b: "What have you been hiding from yourself — and what is it costing you?"
 
 ## TL;DR
 
-There's a quiet space here for you. The shadow isn't something you need to fight or fix. It's the part of you that's been waiting to be seen — the anger you were told was too much, the fear you learned to hide, the desires you decided were unacceptable. This guide won't ask you to become someone new. It'll invite you to meet who you've always been, including the parts you've spent years running from. You're not broken. You're just unfinished, like all of us.
+Shadow work is noticing the traits you hide — anger, neediness, ambition — and asking what they are protecting. You need 30 minutes, pen and paper, and the 10 questions below. Stop and seek support if distress or trauma surfaces.
 
 ## What Is the Shadow?
 
@@ -41,7 +41,7 @@ The payoff is significant: less reactivity, deeper self-understanding, more auth
 
 ## Why Is Shadow Work Suddenly Everywhere?
 
-Because **social media split us in half.**
+Social media rewards a polished self, which can make the hidden parts louder.
 
 We curate our best selves online — gratitude, growth, good vibes. Then we close the app and the rest of the emotional spectrum is still there: jealousy, loneliness, resentment. The more polished the public persona, **the deeper the private self gets buried.**
 
@@ -49,20 +49,20 @@ Shadow work is about admitting the split exists and sitting down with the part o
 
 ## How to Start — The Basic Practice
 
-Shadow work doesn't require a therapist, a retreat, or years of study. It requires one thing: **honesty.** The willingness to look at yourself without flinching.
-
 The most accessible entry point is journaling with specific, probing questions. Not "how do I feel today?" — that's surface-level. Shadow work questions are designed to bypass your defenses and access what you normally keep hidden.
 
 ### The Setup
 
 - Find thirty minutes of uninterrupted time. No phone. No distractions.
-- Use pen and paper — not a laptop, not a phone. Handwriting slows you down enough to bypass the censoring mind.
+- Use pen and paper — not a laptop, not a phone. Writing by hand slows most people down, which can make it easier to notice what you would otherwise skip.
 - Answer each question without editing. If you feel resistance, write about the resistance. If you feel nothing, write "I feel nothing" and keep going. The resistance itself is information.
 - **Do not read back through your answers immediately.** Let them sit for at least a day before returning to them. Distance reveals what proximity hides.
 
 ![](shadow-work-guide-03.png)
 
 ## 10 Self-Reflection Questions to Begin
+
+> **Safety first:** if you have trauma, or if a question brings strong distress, stop, ground yourself, and consider talking to a licensed therapist. This guide is education, not therapy.
 
 Work through these one at a time. Don't rush. Some will land immediately. Others will feel like hitting a wall. Both responses are useful.
 
@@ -114,11 +114,7 @@ The first few sessions of shadow work can feel heavy. You're opening doors you'v
 
 Some people experience an emotional release — crying, anger, grief. Others feel nothing at first and wonder if they're doing it wrong. Both responses are valid. The shadow reveals itself on its own timeline, not yours.
 
-After a few weeks of consistent practice, most people notice:
-- Less reactivity in situations that used to trigger them
-- More compassion for others — and themselves
-- A growing sense that they're not fighting themselves anymore
-- Dreams becoming more vivid and meaningful (the unconscious starts communicating more freely)
+Some people report feeling less reactive after a few weeks of regular practice. Results vary — treat this as exploration, not a promised outcome.
 
 ![](shadow-work-guide-05.png)
 

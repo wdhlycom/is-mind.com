@@ -1,4 +1,4 @@
 ---
 title: Sacred Tarot & Oracle
-description: Ancient archetypal wisdom speaks through symbolic imagery, revealing hidden truths and divine guidance.
+description: "Learn tarot from zero: card meanings, spreads, better questions and beginner guides — clear, practical, no mystique required."
 ---

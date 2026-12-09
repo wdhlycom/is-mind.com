@@ -17,6 +17,11 @@ const dateStr = d.date
   ? new Date(typeof d.date === 'string' ? d.date : (d.date as Date)).toISOString().slice(0, 10)
   : null;
 
+// In-article affiliate disclosure (FIX-S01): show only on articles that
+// actually contain a sponsored link, right after the summary / before the
+// first affiliate link in the body.
+const hasAffiliateLinks = /rel="sponsored/i.test(entry.body ?? '');
+
 // Reading time: ~220 words per minute, rounded up, min 1.
 const bodyText = entry.body ?? '';
 const wordCount = bodyText ? bodyText.trim().split(/\s+/).filter(Boolean).length : 0;
@@ -65,6 +70,15 @@ const schema = {
       </div>
       {d.summary && <p class="summary">{d.summary}</p>}
     </div>
+
+    {hasAffiliateLinks && (
+      <p class="article-affiliate-disclosure">
+        Disclosure: This article contains affiliate links. If you buy or book through them,
+        is-mind.com may earn a commission at no extra cost to you. Our ratings are not sold —
+        see our <a href="/disclosure/">Affiliate Disclosure</a>.
+      </p>
+    )}
+
     <div class="prose">
       <Content />
     </div>

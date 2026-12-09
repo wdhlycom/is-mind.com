@@ -22,9 +22,11 @@ pin_b: "Every card in the Major Arcana is a stage of becoming — and you've alr
 
 ---
 
+Illustrative example — a composite story, not a real client reading.
+
 The first time Marcus ever read tarot, he pulled The Tower — the card of sudden collapse, the burning building, the crown blown off the mountain. He laughed nervously and put the deck down. "I'm not ready for that one," he said.
 
-Three years later, he looked back at that reading differently. The Tower was the card he *needed* — it appeared the month his marriage ended, his startup failed, and his father died, all within six weeks. Everything he'd built his identity on came down. And in the rubble, for the first time in his adult life, he could see the sky.
+Ten years later, he looked back at that reading differently. The Tower was the card he *needed* — it appeared the month his marriage ended, his startup failed, and his father died, all within six weeks. Everything he'd built his identity on came down. And in the rubble, for the first time in his adult life, he could see the sky.
 
 "That's the thing nobody tells you about the Major Arcana," he said. "The scary cards are the ones that set you free. You just have to survive them first."
 
