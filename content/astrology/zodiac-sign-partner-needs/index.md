@@ -6,13 +6,7 @@ tags:
   - zodiac compatibility
 directory: /astrology/
 affiliateTopic: "love"
-summary: "She was a Taurus dating a Sagittarius and every compatibility chart told
-  her it wouldn't work. She spent two years trying to prove them wrong — and two
-  years feeling unseen. The problem wasn't that they were incompatible signs. The
-  problem was that she needed stability and he needed freedom, and neither of them
-  knew how to offer the other what they actually required. Compatibility isn't about
-  which signs 'match.' It's about understanding what each sign fundamentally needs
-  — and whether you can give it. Here's what every sign is actually looking for."
+summary: "Compatibility isn't about matching signs — it's about needs. What each of the 12 signs requires from a partner, and the questions to ask your own."
 pin_a: "Compatibility isn't about matching signs. It's about meeting needs."
 pin_b: "What does your sign actually need — not what a compatibility chart told you?"
 ---
@@ -25,7 +19,7 @@ Here's the thing I'd tell a friend: sun-sign compatibility charts describe eleme
 
 ---
 
-My Taurus friend dated a Sagittarius for two years. Every astrology blog told her it was a terrible match. Earth and fire. Stability and wildness. Home and the open road. She spent those two years trying to convince herself the charts were wrong. She loved him. He loved her. Shouldn't that be enough?
+Illustrative example: My Taurus friend dated a Sagittarius for two years. Every astrology blog told her it was a terrible match. Earth and fire. Stability and wildness. Home and the open road. She spent those two years trying to convince herself the charts were wrong. She loved him. He loved her. Shouldn't that be enough?
 
 The problem wasn't that they were incompatible signs. The problem was that she needed *consistency* to feel safe — plans, routines, knowing what was happening next week. He needed *spontaneity* to feel alive — last-minute trips, changing plans, the thrill of not knowing.
 
@@ -42,7 +36,18 @@ What actually determines relationship success isn't whether your signs match. It
 
 The sun sign is one part of a much larger picture. If you're new to the three-sign system, [our sun-moon-rising primer](/astrology/astrology-101-sun-moon-rising/) walks through why two people born days apart can share a sun sign and still diverge completely.
 
-![](day20-zodiac-sign-partner-needs-01.png)
+![Two hands clasped over a cafe table with two cups of coffee and a croissant](day20-zodiac-sign-partner-needs-01.png)
+
+If you want to run this on your current or most recent relationship, a few questions worth sitting with:
+
+* Did my partner meet my sign's core need — or were they offering something I didn't actually require?
+* Have I been blaming "incompatibility" for what was actually a failure of understanding?
+* If I described my core need to my partner tomorrow, would they be capable of meeting it?
+* Am I meeting *theirs* — or offering the kind of love I'd want, not the kind they need?
+
+**Compatibility isn't a chart you look up. It's a conversation you keep having.**
+
+---
 
 ### What Each Sign Actually Needs
 ### Aries
@@ -73,7 +78,7 @@ Gemini doesn't need romance as much as they need *conversation.* Someone who's c
 
 Not about: intellectual laziness, routine without variety, being shut down.
 
-![](day20-zodiac-sign-partner-needs-02.png)
+![A woman in a cafe looking at her phone over coffee and a croissant](day20-zodiac-sign-partner-needs-02.png)
 
 ### Cancer
 
@@ -163,16 +168,8 @@ Pisces needs someone who honors their imagination while helping them stay tether
 
 Not about: cynicism, being dismissed as "unrealistic," partners who can't hold emotion.
 
-![](day20-zodiac-sign-partner-needs-03.png)
+![A hand writing in a journal beside a cup of tea, with zodiac symbols sketched above](day20-zodiac-sign-partner-needs-03.png)
 
-If you want to run this on your current or most recent relationship, a few questions worth sitting with:
-
-* Did my partner meet my sign's core need — or were they offering something I didn't actually require?
-* Have I been blaming "incompatibility" for what was actually a failure of understanding?
-* If I described my core need to my partner tomorrow, would they be capable of meeting it?
-* Am I meeting *theirs* — or offering the kind of love I'd want, not the kind they need?
-
-**Compatibility isn't a chart you look up. It's a conversation you keep having.**
 
 ---
 

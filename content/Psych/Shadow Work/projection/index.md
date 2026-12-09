@@ -1,5 +1,5 @@
 ---
-title: "Why Do Other People's Flaws Make Me So Angry? What Jung Really Meant by 'Projection'"
+title: "Why Other People's Flaws Make You Angry"
 author: "Sage Mercer"
 date: "2026-09-30"
 tags:
@@ -7,7 +7,7 @@ tags:
   - carl jung
 directory: "shadow-work"
 affiliateTopic: "dreams"
-summary: "An explanation of Jung's concept of 'projection' — why the traits we most easily spot in others are often the ones we've rejected in ourselves. For anyone who finds themselves unusually angry at, or put off by, a certain type of person."
+summary: "Jung on projection: why the traits we spot fastest in others are often the ones we've rejected in ourselves — and how to spot it."
 pin_a: "The things we most fiercely reject in others are usually the parts of ourselves we can least bear to admit."
 pin_b: "Is there someone who gets under your skin the moment you meet them? Jung would say that anger isn't really pointing at them — it's pointing at you."
 ---
@@ -30,7 +30,7 @@ The mechanism is older than Jung's vocabulary for it. He gave it a clinical name
 
 Projection is essentially a filtering mechanism. Because our shadow content is too painful to face, the mind "outsources" it to the outside world. That way we get to experience our own darkness as something "out there" — as other people we dislike — without ever having to admit it's ours.
 
-![](2026-07-04-projection-01.png)
+![A man at a café table with a giant shouting face looming behind him](2026-07-04-projection-01.png)
 
 ## What does projection look like in daily life?
 
@@ -40,11 +40,11 @@ Three features tend to give projection away: a disproportionate emotional charge
 
 "A repeating pattern" means we keep getting triggered by the same kind of person. No matter how many jobs we change, there's always that "irresponsible coworker." No matter how many friends we make, there's always that "attention-seeking show-off." When the same script keeps playing out in different settings, odds are we're the ones writing it.
 
-The feature that helps us locate the shadow most precisely is "landing on a specific type of person." Jung pointed out that the traits we notice most easily in others are exactly the parts of ourselves most in need of integration. Someone who has repressed their own ambition will be hyper-sensitive to "show-offs." Someone who won't allow themselves to be vulnerable will have zero patience for "drama queens."
+The feature that helps us locate the shadow most precisely is "landing on a specific type of person." Jung pointed out that the traits we notice most easily in others are often the parts of ourselves most in need of integration. Someone who has repressed their own ambition will be hyper-sensitive to "show-offs." Someone who won't allow themselves to be vulnerable will have zero patience for "drama queens."
 
 Worth noting here that modern psychotherapy has refined the term. The British psychoanalyst Melanie Klein introduced a related but distinct concept called *projective identification* — a more active, interpersonal version of the process, where the projector pulls the other person into a role that confirms the projection. Most everyday instances of what people casually call "projection" sit closer to Jung's original, intrapsychic definition; Klein's version is more clinical and rarer. Knowing the difference matters mostly if the term comes up in a therapeutic context.
 
-![](2026-07-04-projection-02.png)
+![Three panels of the same woman confronting different people, captioned 'you wrote the script'](2026-07-04-projection-02.png)
 
 ## How do I know I'm projecting?
 
@@ -58,7 +58,7 @@ A more clinical framing helps here. The British psychoanalyst W.R.D. Fairbairn, 
 
 For a fuller account of the underlying framework — what Jung meant by the shadow, how it relates to projection, and why he insisted the shadow is morally neutral rather than evil — see [Carl Jung's Shadow, explained](/psych/shadow-work/carl-jung-shadow/).
 
-![](2026-07-04-projection-03.png)
+![A woman standing with a question mark glowing on her chest, captioned 'ask yourself first'](2026-07-04-projection-03.png)
 
 ## Frequently asked questions
 
@@ -99,3 +99,13 @@ This is where shadow work and relationship psychology meet. Often what hurts in 
 *Some links in this article are affiliate links; if you choose to use them we may earn a small commission at no extra cost to you. If you'd like a live space to work through the dream-and-symbol side of this work, <a href="https://wmorajmp.com/?pageName=search&siteId=oranum&prm[psid]=HuMaster&prm[pstool]=606_1&prm[topic]=Dreams&prm[psprogram]=revs&prm[campaign_id]=&subAffId=" target="_blank" rel="sponsored nofollow noopener">Oranum's dream and subconscious readers</a> hold space for that kind of inquiry.*
 
 *More in this cluster: [Carl Jung's Shadow](/psych/shadow-work/carl-jung-shadow/) · [Shadow Work for Beginners](/psych/shadow-work/shadow-work-guide/) · [12 Jungian Archetypes](/psych/shadow-work/12-jungian-archetypes-intro/).*
+
+---
+
+## References
+
+1. Jung, C. G. (1959). *The Archetypes and the Collective Unconscious* (Collected Works, Vol. 9i). Princeton, NJ: Princeton University Press.
+
+2. Klein, M. (1946). Notes on some schizoid mechanisms. *International Journal of Psycho-Analysis, 27*, 99–110.
+
+3. Fairbairn, W. R. D. (1952). *Psychoanalytic Studies of the Personality*. London: Routledge & Kegan Paul.

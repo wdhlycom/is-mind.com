@@ -1,5 +1,5 @@
 ---
-title: "What You're Really Buying at $3.99 a Minute"
+title: "What You're Really Buying by the Minute"
 author: "Seraphina Cole"
 date: "2026-10-05"
 tags:
@@ -7,9 +7,9 @@ tags:
   - relationship patterns
 directory: "the-unautomatable-self"
 affiliateTopic: "love"
-summary: "You think you're paying for a psychic reading. You're actually paying for permission to take yourself seriously for forty-five minutes. The per-minute meter isn't a scam. It's a ritual — and the price tag is doing half the work your self-doubt won't let you do."
+summary: "You think you're paying for a psychic reading. You're paying for permission to take yourself seriously for forty-five minutes."
 pin_a: "You're not paying for the answer. You're paying for permission to believe you already know it."
-pin_b: "The $3.99 a minute isn't buying insight. It's buying forty-five minutes where you stop arguing with yourself."
+pin_b: "The per-minute price isn't buying insight. It's buying forty-five minutes where you stop arguing with yourself."
 ---
 
 > You're not paying for the answer. You're paying for permission to believe you already know it.
@@ -20,7 +20,7 @@ Here's the hard truth. The minute-by-minute pricing on a psychic line isn't a sc
 
 ## You're not buying what you think you're buying
 
-Let's cut to it. Nobody hands over $3.99 a minute for a weather forecast of their love life. If you wanted the future predicted, you'd want accuracy — and accuracy is the one thing nobody ever actually demands from a reading. You don't ask for a refund when the "you'll meet someone in March" doesn't pan out. You go back and book another one.
+Let's cut to it. Nobody hands over a few dollars a minute for a weather forecast of their love life. If you wanted the future predicted, you'd want accuracy — and accuracy is the one thing nobody ever actually demands from a reading. You don't ask for a refund when the "you'll meet someone in March" doesn't pan out. You go back and book another one.
 
 That should tell you something. The prediction was never what you were paying for.
 
@@ -32,7 +32,7 @@ Here's the part people miss, and it's the sharpest piece of the whole machine. T
 
 Think about what the ticking meter does to your attention. When a session costs money and the money is climbing every sixty seconds, you don't waste it. You don't hedge, you don't do the polite "oh I'm fine, how are you." You get to the point, because the point is costing you money. The meter forces the exact behavior your self-doubt normally sabotages: *you finally say the thing.*
 
-And the price itself — $3.99, not $3.50, not "free" — is doing work too. A free answer, you'll dismiss. A cheap answer, you'll distrust. But something you paid real money for, you'll take seriously, because you already paid to take it seriously. The price is the permission slip.
+And the price itself — a few dollars a minute, not "free" — is doing work too. A free answer, you'll dismiss. A cheap answer, you'll distrust. But something you paid real money for, you'll take seriously, because you already paid to take it seriously. The price is the permission slip.
 
 ## The self-deception nobody names
 

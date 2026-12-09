@@ -5,7 +5,7 @@ date: "2026-08-30"
 tags:
   - book insights
 directory: "book-insights"
-summary: "Daniel Kahneman's central insight from Thinking, Fast and Slow: most of the time, we're not thinking. We're pattern-matching. And the part of our brain that's supposed to catch the errors is surprisingly lazy."
+summary: "Kahneman's System 1 and System 2: the six biases that run your decisions before you notice — and the pause that catches them."
 pin_a: "We think reason is driving. Intuition has been at the wheel the whole time."
 pin_b: "You bought something on sale you didn't need, and you're not sure why. Kahneman knows exactly why."
 ---
@@ -15,6 +15,8 @@ pin_b: "You bought something on sale you didn't need, and you're not sure why. K
 ## TL;DR
 
 Here's the hard truth. Reading about cognitive bias doesn't protect you from cognitive bias. Kahneman spent fifty years cataloguing these errors and still caught himself making them. The self-deception isn't "I don't understand this." It's "now that I understand it, I'm exempt." You're not. System 1 doesn't retire just because you learned its name. What this book actually gives you is one thing: a pause. One beat longer before you commit.
+
+**[Buy *Thinking, Fast and Slow* by Daniel Kahneman on Amazon](https://www.amazon.com/s?k=Thinking+Fast+and+Slow+Daniel+Kahneman)**
 
 ## What are System 1 and System 2?
 
@@ -26,7 +28,7 @@ Think of your brain as two people sharing the driver's seat.
 
 Kahneman's discovery wasn't that these two systems exist. People had noticed that before. His insight was more unsettling: **we believe System 2 is in charge of our lives. System 1 has been running the show the entire time.**
 
-![](2026-06-26-thinking-fast-slow-01.png)
+![Two drivers in a car, one labelled 'autopilot' and one 'manual', captioned 'intuition's at the wheel'](2026-06-26-thinking-fast-slow-01.png)
 
 ## Why is this discovery uncomfortable?
 
@@ -36,7 +38,7 @@ That's why a sale feels like winning, even when you didn't need the item. Why yo
 
 System 1 is brilliant for survival — if something looks like a snake, you jump first and figure out it's a rope later. That algorithm kept our ancestors alive. But when the problem is an investment decision or a relationship dynamic, **System 1 is still running the same "jump first" code.**
 
-![](2026-06-26-thinking-fast-slow-02.png)
+![A shopper reaching for a sale item in a supermarket, captioned 'a sale feels like winning'](2026-06-26-thinking-fast-slow-02.png)
 
 ## The six biases worth knowing by name
 
@@ -82,7 +84,7 @@ You can't keep it online all day — it burns too much energy. But you can wake 
 
 **Fourth, change the setup instead of your willpower.** System 2 is expensive, so don't rely on summoning it through effort. Write the decision down. Show it to someone who has no stake in the outcome. Put a delay between the impulse and the action. Correction happens in the setup, not in the moment.
 
-![](2026-06-26-thinking-fast-slow-03.png)
+![A person at a desk with a lightbulb overhead, pausing to think](2026-06-26-thinking-fast-slow-03.png)
 
 ## One thing you can do tonight
 
@@ -133,8 +135,6 @@ It won't make you a better person. It'll make you a worse liar to yourself, whic
 ---
 
 If you've caught yourself defending a decision you can't fully explain, <a href="https://wmorajmp.com/?pageName=intro&siteId=oranum&subSiteId=about&prm[psid]=HuMaster&prm[pstool]=606_1&prm[topic]=Live&prm[psprogram]=revs&prm[campaign_id]=&subAffId=" target="_blank" rel="sponsored nofollow noopener">get a second opinion from someone with no stake in the outcome</a>. Not because a stranger knows better than you — because you already know how unreliable you are at grading your own reasoning.
-
-You can also <a href="https://psychicoz.com/?a_aid=3b186vp94x73d" target="_blank" rel="sponsored nofollow noopener">browse readers on Psychicoz</a> if you want a different angle on a decision you're too close to.
 
 *Core insight from Daniel Kahneman, Thinking, Fast and Slow. The book also unpacks anchoring, loss aversion, regression to the mean, and dozens of other cognitive quirks worth knowing about.*
 

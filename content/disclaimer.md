@@ -4,8 +4,6 @@ date: "2026-08-25"
 description: "Content on is-mind.com is for education and self-reflection, not medical, psychological, legal, or financial advice."
 ---
 
-# Medical & Psychological Disclaimer
-
 The content on is-mind.com is provided for **educational and self-reflection purposes only**.
 
 ## What this site is — and isn't

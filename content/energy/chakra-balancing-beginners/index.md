@@ -6,10 +6,7 @@ tags:
   - energy healing
   - shadow work
 directory: /energy/
-summary: "Seven chakras, four techniques, 5–10 minutes each. This beginner's guide
-  offers a traditional, symbolic framework for reflection — not a medical diagnosis.
-  See a doctor first for any physical symptom, then explore the practices that help
-  you slow down, focus, and notice where you feel stuck."
+summary: "Seven chakras, four techniques, 5–10 minutes each — a traditional framework for reflection, not medical advice. See a doctor first for symptoms."
 pin_a: "Your energy isn't broken. It's just stuck — and stuck energy can move."
 pin_b: "Where in your body have you been holding something you thought you'd already let go of?"
 ---
@@ -20,7 +17,7 @@ pin_b: "Where in your body have you been holding something you thought you'd alr
 
 Feeling tired even after sleep is common — and this guide looks at one traditional framework for it, the seven chakras, without claiming it explains medical symptoms. If you're tired all the time, see a doctor first; a chakra practice is a reflection tool, not a diagnosis.
 
-![](chakra-balancing-beginners-en-01_cleanup.png)
+![A woman sitting on a bed with her hand at her throat, a blue lotus flower at her shoulder](chakra-balancing-beginners-en-01_cleanup.png)
 
 ## TL;DR
 
@@ -100,7 +97,7 @@ The [chakra system](/energy/energy-body-101/) comes from ancient Indian traditio
 
 **When blocked:** Overthinking, inability to trust gut feelings, feeling lost or directionless.
 
-**Quick check:** When was the last time you trusted a [gut feeling](/tarot/7-signs-intuition/) without immediately talking yourself out of it?
+**Quick check:** When was the last time you trusted a [gut feeling](/tarot/12-signs-intuition/) without immediately talking yourself out of it?
 
 ---
 
@@ -132,7 +129,7 @@ The [chakra system](/energy/energy-body-101/) comes from ancient Indian traditio
 
 Practice: sit comfortably. Start at the root. Chant LAM three times, feeling the vibration in the base of your spine. Move upward through each chakra. Five minutes, start to finish.
 
-![](chakra-balancing-beginners-en-02_cleanup.png)
+![A woman lying on a mat with seven glowing colored lights along her body](chakra-balancing-beginners-en-02_cleanup.png)
 
 ### Technique 2: Color Breathing and Visualization
 **The core practice:** Each chakra is associated with a color. Some practitioners use color visualization as a focus aid. Treat it as a relaxation practice, not a treatment.
@@ -169,7 +166,7 @@ Place the crystal on the corresponding area of your body while lying down. Diffu
 - **Heart chakra opening:** Stand with your feet hip-width apart. Interlace your hands behind your back. Gently straighten your arms and lift them slightly as you open your chest. Breathe into the expansion. Hold for thirty seconds. Release.
 - **Throat chakra release:** Lion's breath — inhale deeply, then exhale with your mouth wide open, tongue stretched toward your chin, making a "ha" sound. Do this three times. It's ridiculous. It works.
 
-![](chakra-balancing-beginners-en-03_cleanup.png)
+![A barefoot woman standing on grass with roots growing from her feet into the earth](chakra-balancing-beginners-en-03_cleanup.png)
 
 Before you start any practice, sit with these for a moment:
 
@@ -183,13 +180,13 @@ Before you start any practice, sit with these for a moment:
 ## Tools to Build Your Daily Energy Practice
 Balancing your chakras doesn't require a full altar of tools. But a few well-chosen items make the practice easier to sustain:
 
-**A beginner's crystal set.** Seven tumbled stones — one for each chakra — runs about $15–$25 on Amazon or Etsy. Place them on your body during meditation, carry one that corresponds to your most blocked center, or keep them on your desk as a visual reminder.
+**A beginner's crystal set.** Seven tumbled stones — one for each chakra — are widely sold on Amazon or Etsy. Place them on your body during meditation, carry one that corresponds to your most blocked center, or keep them on your desk as a visual reminder.
 
-**A singing bowl.** A small hand-hammered Tibetan singing bowl produces a resonant tone many people find calming. Look for one in the key of the chakra you're working with most. $20–$40 on Amazon or specialty shops.
+**A singing bowl.** A small hand-hammered Tibetan singing bowl produces a resonant tone many people find calming. Look for one in the key of the chakra you're working with most.
 
 **An essential oil starter kit.** Four or five oils that cover the major chakras — lavender for the crown, peppermint for the throat, rose for the heart — give you enough range to work with any blockage that surfaces.
 
-And when you've done the self-work and still feel stuck — when you know which chakra is blocked but can't seem to clear it on your own — a session with an energy worker or psychic reader can help. Oranum screens every reader through a live demonstration reading. Refund policy: twenty-four hours. First session costs less than lunch.
+And when you've done the self-work and still feel stuck — when you know which chakra is blocked but can't seem to clear it on your own — a session with an energy worker or psychic reader can help.
 
 ---
 

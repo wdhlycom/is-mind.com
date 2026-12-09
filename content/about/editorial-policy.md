@@ -5,8 +5,6 @@ directory: "about"
 description: "How is-mind.com researches, writes, and corrects its content."
 ---
 
-# Editorial Policy
-
 ## Our purpose
 
 is-mind.com exists to help people make sense of their inner life — using tarot, astrology, energy work, dream interpretation, and depth psychology as lenses, not as literal prophecy.
@@ -21,7 +19,7 @@ is-mind.com exists to help people make sense of their inner life — using tarot
 
 ## How content is produced
 
-Articles are drafted with AI assistance and then **reviewed, fact-checked, and edited by a human editor (Master)** before publication. AI is a drafting tool; editorial judgment and accountability are human.
+Articles are drafted with AI assistance and then **reviewed and edited by a human editor (Master)** before publication. We check facts and sources where they are available, but we do not claim every article has been independently fact-checked. AI is a drafting tool; editorial judgment and accountability are human.
 
 ## Affiliate relationships
 

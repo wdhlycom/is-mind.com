@@ -1,5 +1,5 @@
 ---
-title: "5 Shadow Work Prompts for Healing Childhood Trauma"
+title: "5 Shadow Work Prompts for Exploring Childhood Trauma"
 author: "Iris Calder"
 date: "2026-09-10"
 tags:
@@ -7,7 +7,7 @@ tags:
   - carl jung
   - energy healing
 directory: "shadow-work"
-summary: "Childhood wounds don't announce themselves. They show up as overreactions, unexplained dread, and the same relationship patterns on repeat. These five shadow work prompts help you meet those old injuries with curiosity instead of avoidance."
+summary: "Five shadow work prompts for childhood wounds — the forbidden emotion, the rerun pattern, and the mask you built to survive."
 pin_a: "Childhood wounds don't speak—but they run your choice in partners."
 pin_b: "That emotional explosion over something small? It probably wasn't about what just happened. It was about something that happened twenty years ago."
 ---
@@ -16,7 +16,7 @@ pin_b: "That emotional explosion over something small? It probably wasn't about 
 
 ## TL;DR
 
-There's a quiet space here for you. The wounds we carry from childhood rarely announce themselves — they move through us as overreactions, as dread we can't name, as the same hard pattern in every relationship. You don't have to fix any of it today. You don't have to understand it all. These five prompts are simply an invitation to sit with what's been exiled, gently, at your own pace. Nothing here asks you to be healed. Only to be present with yourself, as you are.
+Childhood wounds often surface as overreactions, dread you can't name, and the same relationship pattern on repeat. This article explains how Jung's shadow connects to those patterns, then gives five prompts — the forbidden emotion, the relationship rerun, a letter to your younger self, the mask you built to survive, and the life you'd live if you didn't have to please anyone — to meet them with curiosity instead of avoidance. Stop and seek support if distress or trauma surfaces; this is education, not therapy.
 
 ## How are childhood trauma and the shadow connected?
 
@@ -28,7 +28,7 @@ The psychiatrist Bessel van der Kolk put it plainly in *The Body Keeps the Score
 
 [Shadow work](/psych/shadow-work/shadow-work-guide/) offers a way to meet these old feelings on safer terms. Not to relive the trauma, but to stop letting it drive the car. And the patterns it lays down don't stay locked inside you — they shape who you reach for, who you keep leaving, who feels familiar in a way that's hard to explain. There's a name for that map: [attachment style](/psych/relationship/attachment-styles/), and it's worth knowing yours before you begin.
 
-![](2026-06-30-childhood-trauma-01.png)
+![A woman journaling beside her younger self sitting on the floor, captioned 'meet the younger you'](2026-06-30-childhood-trauma-01.png)
 
 ## What do you need before starting?
 
@@ -38,13 +38,15 @@ This isn't about writing beautifully or solving anything. It's about honesty. If
 
 Below are five prompts. Start with whichever one pulls at you.
 
+> **Safety first:** if you have trauma, or if a question brings strong distress, stop, ground yourself, and consider talking to a licensed therapist. This guide is education, not therapy.
+
 ## Prompt 1: The forbidden emotion
 
 Think back to your childhood home. Which emotion wasn't allowed? Anger? Sadness? Fear? What happened when you expressed it? Now ask yourself: as an adult, what do you do with that same emotion when it rises?
 
 Notice what your body does before your mind answers — the chest tightening, the throat closing, the urge to laugh it off. That physical response is the trail back to the original moment. You don't have to follow it all the way tonight. Just notice where it begins.
 
-![](2026-06-30-childhood-trauma-02.png)
+![A small girl standing on a chair reaching for a high shelf in a kitchen, captioned 'what wasn't allowed'](2026-06-30-childhood-trauma-02.png)
 
 ## Prompt 2: The relationship rerun
 
@@ -70,7 +72,7 @@ Imagine a world where you owe nobody anything. No parents to make proud. No part
 
 This prompt is not a plan to act on. It's an experiment in imagining. The freedom is in the noticing — what rises up when performance falls away. That image is yours, even if you can't live it tomorrow.
 
-![](2026-06-30-childhood-trauma-03.png)
+![A woman sitting cross-legged as a knot in her chest unwinds, captioned 'finally, it unclenches'](2026-06-30-childhood-trauma-03.png)
 
 ## What should you expect after doing these exercises?
 

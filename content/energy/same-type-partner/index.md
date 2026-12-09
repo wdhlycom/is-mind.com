@@ -6,13 +6,7 @@ tags:
   - relationship patterns
   - attachment
 directory: /energy/
-summary: "Her last three relationships had ended the same way — same fights, same
-  disappointments, same feeling of being unseen. She blamed bad luck. She blamed
-  'the dating pool.' She blamed the universe. Then her therapist asked: 'What do
-  all three of these men have in common — besides you?' The question hit her like
-  a truck. We don't attract the same type of partner by accident. We are drawn to
-  the familiar — and sometimes the familiar is a wound wearing a new face. Here's
-  how the pattern works, and the one shift that breaks it."
+summary: "You don't have a type — you have a pattern. Four ways the same relationship keeps recurring, why 'just choose better' fails, and the shift that breaks it."
 pin_a: "You're not attracting the same person. You're responding to the same wound."
 pin_b: "What if the problem isn't who you're choosing — but what feels familiar?"
 ---
@@ -25,7 +19,7 @@ pin_b: "What if the problem isn't who you're choosing — but what feels familia
 
 ---
 
-My friend Elena has a type. Emotionally unavailable. Intense at the beginning, distant by month three. The kind of man who texts "good morning beautiful" for two weeks and then disappears for three days without explanation.
+Illustrative example: My friend Elena has a type. Emotionally unavailable. Intense at the beginning, distant by month three. The kind of man who texts "good morning beautiful" for two weeks and then disappears for three days without explanation.
 
 After the third one, she sat on my couch and said: "I don't understand. I'm not choosing these men. They keep finding me."
 
@@ -61,7 +55,7 @@ Here's why: the "nice guy" who's consistent, emotionally available, and genuinel
 
 I'll say the part most people won't: what you keep calling "fate" is a pattern running on a loop you never got to see clearly. And a loop, once it's seen, can be interrupted.
 
-![](day18-same-type-partner-01.png)
+![A woman sitting curled up on a couch, with three small portraits of the same man on the wall](day18-same-type-partner-01.png)
 
 ### The Four Most Common Patterns
 
@@ -83,7 +77,7 @@ The fixer finds partners who are struggling — career, mental health, addiction
 
 **The question to ask:** if this person were suddenly fine — completely, totally fine — would I still want to be with them? If the answer is no, you're not in love. You're in a project.
 
-![](day18-same-type-partner-02.png)
+![A couple sitting across from each other at a restaurant table, mid-conversation](day18-same-type-partner-02.png)
 
 ### Pattern #3: The Familiar Wound
 
@@ -105,7 +99,7 @@ Look at your last three relationships — the significant ones. What did all thr
 
 The pattern isn't hiding. You're just too close to see it.
 
-![](day18-same-type-partner-03.png)
+![A woman sitting on a park bench in autumn, holding a coffee cup](day18-same-type-partner-03.png)
 
 ### When You Need Help Seeing the Pattern
 

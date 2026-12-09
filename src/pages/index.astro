@@ -53,6 +53,22 @@ const webSiteSchema = {
         0 0 22px rgba(232, 164, 176, 0.10),
         inset 0 1px 0 rgba(255, 255, 255, 0.05);
     }
+    /* Trusted platforms (FIX-H04): solid deep background so body copy and
+       links stay readable. The translucent .glass-morphism card over the
+       page gradient washed the text out, and .mystical-border's animated
+       gradient ::before (2px oversized, z-index -1) painted the pale
+       vertical strip at the card's right edge — so these cards use neither.
+       Same dark fill in light mode: the section sits on a dark gradient
+       in both modes. Body #E5E7EB on #211B43 = 13.0:1, link #F3E5AB = 12.7:1
+       (computed); the old translucent card over the #4A3C9A gradient gave
+       body 5.9:1 and the pink link only 4.3:1. */
+    .trusted-card {
+      background: #211B43;
+      border: 1px solid rgba(232, 164, 176, 0.35);
+      box-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.55);
+    }
+    .trusted-card:hover { border-color: #E8A4B0; }
+    html:not(.dark) .home-page .trusted-card { background: #211B43; border-color: rgba(232, 164, 176, 0.35); }
     .mystical-border { position: relative; }
     .mystical-border::before {
       content: ''; position: absolute; top: -2px; left: -2px; right: -2px; bottom: -2px;
@@ -912,7 +928,7 @@ const webSiteSchema = {
     <section class="py-0 relative">
       <div class="mx-auto px-6 max-w-5xl pt-20 pb-14 text-center">
         <span class="inline-block text-[#E8A4B0] text-sm tracking-[0.25em] uppercase mb-4">Play first · Read later</span>
-        <h2 class="text-4xl md:text-5xl font-bold text-white mb-6" style="text-wrap:balance;">Your inner world, made <span class="text-[#E8A4B0]">playful</span>. Curiosity.</h2>
+        <h2 class="text-4xl md:text-5xl font-bold text-white mb-6" style="text-wrap:balance;">Your inner world, made&nbsp;<span class="text-[#E8A4B0]">playful</span>. Curiosity.</h2>
         <p class="text-lg text-gray-300 max-w-2xl mx-auto mb-8">Pull a card, ask a question, check your sign match — no expertise needed, just curiosity.</p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
           <a href="/daily-oracle/" class="inline-block bg-gradient-to-r from-fuchsia-600 to-purple-600 hover:from-fuchsia-700 hover:to-purple-700 text-white font-bold py-3 px-6 rounded-full text-base transition-all duration-300 transform hover:scale-105">Start with a card draw →</a>
@@ -958,7 +974,7 @@ const webSiteSchema = {
                 <div class="text-3xl mb-2 text-purple-800">ᚱ</div>
                 <h3 class="text-sm font-bold text-purple-800 mb-1">Rune Cast</h3>
                 <p class="text-purple-700 text-xs text-center mb-3 leading-relaxed">Cast three runes and read the pattern they fall into.</p>
-                <a href="/yes-no-tarot/" class="text-purple-900 font-semibold text-xs underline decoration-2 underline-offset-2" onclick="event.stopPropagation();">Open tool →</a>
+                <a href="/rune-cast/" class="text-purple-900 font-semibold text-xs underline decoration-2 underline-offset-2" onclick="event.stopPropagation();">Open tool →</a>
               </div>
             </div>
           </div>
@@ -996,23 +1012,23 @@ const webSiteSchema = {
           <p class="text-lg text-gray-300 max-w-2xl mx-auto">Hand-picked tools and services we actually like — affiliate spots.</p>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <a href="/reviews/oranum/" class="glass-morphism mystical-border p-6 rounded-2xl text-center block hover:border-[#E8A4B0] hover:-translate-y-1 transition-all duration-300 relative">
+          <a href="/reviews/oranum/" class="trusted-card p-6 rounded-2xl text-center block hover:-translate-y-1 transition-all duration-300 relative">
             <div class="text-3xl mb-3">🔮</div>
             <h3 class="text-xl font-bold text-white mb-3">Psychic & tarot readings</h3>
-            <p class="text-gray-300 text-sm mb-5 leading-relaxed">Compare the top vetted platforms (Oranum, Kasamba, PsychicOz) before you book a session.</p>
-            <span class="inline-block text-[#E8A4B0] hover:text-[#e6c040] font-medium text-sm">Compare platforms →</span>
+            <p class="text-gray-200 text-sm mb-5 leading-relaxed">Compare the top vetted platforms (Oranum, Kasamba, PsychicOz) before you book a session.</p>
+            <span class="inline-block text-[#F3E5AB] hover:text-white font-medium text-sm">Compare platforms →</span>
           </a>
-          <a href="/reviews/best-tarot-decks-beginners/" class="glass-morphism mystical-border p-6 rounded-2xl text-center block hover:border-[#E8A4B0] hover:-translate-y-1 transition-all duration-300 relative">
+          <a href="/reviews/best-tarot-decks-beginners/" class="trusted-card p-6 rounded-2xl text-center block hover:-translate-y-1 transition-all duration-300 relative">
             <div class="text-3xl mb-3">🎴</div>
             <h3 class="text-xl font-bold text-white mb-3">Beginner tarot decks</h3>
-            <p class="text-gray-300 text-sm mb-5 leading-relaxed">Six beginner decks reviewed — what's worth your money, what to skip.</p>
-            <span class="inline-block text-[#E8A4B0] hover:text-[#e6c040] font-medium text-sm">Read the guide →</span>
+            <p class="text-gray-200 text-sm mb-5 leading-relaxed">Six beginner decks reviewed — what's worth your money, what to skip.</p>
+            <span class="inline-block text-[#F3E5AB] hover:text-white font-medium text-sm">Read the guide →</span>
           </a>
-          <a href="/reviews/" class="glass-morphism mystical-border p-6 rounded-2xl text-center block hover:border-[#E8A4B0] hover:-translate-y-1 transition-all duration-300 relative">
+          <a href="/reviews/" class="trusted-card p-6 rounded-2xl text-center block hover:-translate-y-1 transition-all duration-300 relative">
             <div class="text-3xl mb-3">🌿</div>
             <h3 class="text-xl font-bold text-white mb-3">Spiritual media</h3>
-            <p class="text-gray-300 text-sm mb-5 leading-relaxed">Conscious documentaries and yoga apps worth your screen time (Gaia and friends).</p>
-            <span class="inline-block text-[#E8A4B0] hover:text-[#e6c040] font-medium text-sm">Browse the toolkit →</span>
+            <p class="text-gray-200 text-sm mb-5 leading-relaxed">Conscious documentaries and yoga apps worth your screen time (Gaia and friends).</p>
+            <span class="inline-block text-[#F3E5AB] hover:text-white font-medium text-sm">Browse the toolkit →</span>
           </a>
         </div>
       </div>

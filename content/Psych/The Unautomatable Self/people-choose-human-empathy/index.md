@@ -7,7 +7,7 @@ tags:
   - intuition
 directory: "the-unautomatable-self"
 affiliateTopic: "healers"
-summary: "A 2026 study found something odd: people rate AI empathy as higher quality, then still ask for a human when they're hurting. The reason isn't about accuracy. It's about what we're actually looking for when we reach out."
+summary: "People rate AI empathy higher — then still ask for a human when they're hurting. The 2026 study, and what we're actually reaching for."
 pin_a: "We don't reach out for the best answer. We reach out to be held by someone who chose to show up."
 pin_b: "An AI can say exactly the right thing. Only a person can mean it."
 ---
@@ -16,7 +16,7 @@ pin_b: "An AI can say exactly the right thing. Only a person can mean it."
 
 ## TL;DR
 
-What we actually know is this: in 2026, researchers in *Communications Psychology* measured what happens when people choose between empathy from a human and empathy from an AI. The AI's responses scored higher on quality — significantly higher, on both feeling heard and overall empathy. And yet 57 to 62 percent of people still asked for the human. The study points to the reason: empathy is not just the words. It's the perceived motive behind them. We trust a human's care because it seems chosen; we suspect an AI's care because it seems generated. That distinction is not a flaw in human judgment. It's the thing itself. When we hurt, we aren't shopping for the most skilled response. We're looking for someone who is actually there.
+The finding in one paragraph: in 2026, researchers in *Communications Psychology* measured what happens when people choose between empathy from a human and empathy from an AI. The AI's responses scored higher on quality — significantly higher, on both feeling heard and overall empathy. And yet 57 to 62 percent of people still asked for the human. The study points to the reason: empathy is not just the words. It's the perceived motive behind them. We trust a human's care because it seems chosen; we suspect an AI's care because it seems generated. That distinction is not a flaw in human judgment. It's the thing itself. When we hurt, we aren't shopping for the most skilled response. We're looking for someone who is actually there.
 
 ## The paradox, stated plainly
 
@@ -89,3 +89,9 @@ The thing being measured — another person choosing to be present with you — 
 ---
 
 *More in this cluster: [AI Tarot vs Human Readers](/psych/the-unautomatable-self/ai-tarot-vs-human-readers/) · [What an Algorithm Knows About You](/psych/the-unautomatable-self/algorithm-knows-your-pattern/) · [The Energy Body](/energy/energy-body-101/) · [The Science of Intuition](/tarot/science-of-intuition/) — same territory, different door.*
+
+---
+
+## References
+
+1. Wenger, J. D., Cameron, C. D., & Inzlicht, M. (2026). People choose to receive human empathy despite rating AI empathy higher. *Communications Psychology, 4*, 19. https://doi.org/10.1038/s44271-025-00387-3

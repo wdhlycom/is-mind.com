@@ -7,7 +7,7 @@ tags:
   - narcissism
 directory: "the-unautomatable-self"
 affiliateTopic: "love"
-summary: "The dark triad — Machiavellianism, narcissism, psychopathy — used to require a face and a charm offensive. Now the same manipulation runs through feeds, chatbots, and generated flattery at a scale no human manipulator could reach. Understanding the mechanism is how you stop mistaking it for connection."
+summary: "The dark triad — Machiavellianism, narcissism, psychopathy — used to need a face. Now the same manipulation runs at machine scale."
 pin_a: "Manipulation never disappeared. It just learned to scale."
 pin_b: "The charm that used to need a face now arrives in your inbox, written by no one."
 ---
@@ -16,7 +16,7 @@ pin_b: "The charm that used to need a face now arrives in your inbox, written by
 
 ## TL;DR
 
-What we actually know is this: psychologists have a name for the cluster of traits that let one person use another — the *dark triad*, made up of Machiavellianism, narcissism, and psychopathy. Research on these traits, including a 2025 systematic review of over sixteen thousand participants, shows they reliably corrode trust and well-being over time. What's new isn't the traits. It's the delivery. The same manipulation that once needed a face-to-face charm offensive can now be automated, laundered through a feed, and aimed at thousands of people at once — often written by no one at all. The practical skill is not moral outrage. It's recognition: learning to see the *mechanism* under the flattery, so you stop mistaking it for the real thing.
+Here's the mechanism in one paragraph: psychologists have a name for the cluster of traits that let one person use another — the *dark triad*, made up of Machiavellianism, narcissism, and psychopathy. Research on these traits, including a 2025 systematic review of fifteen studies by Bueno de la Fuente and colleagues (see References), shows they reliably corrode trust and well-being over time. What's new isn't the traits. It's the delivery. The same manipulation that once needed a face-to-face charm offensive can now be automated, laundered through a feed, and aimed at thousands of people at once — often written by no one at all. The practical skill is not moral outrage. It's recognition: learning to see the *mechanism* under the flattery, so you stop mistaking it for the real thing.
 
 ## The three traits, in plain language
 
@@ -28,7 +28,7 @@ The dark triad isn't a diagnosis. It's a shorthand for three overlapping tendenc
 
 **Psychopathy** is the trait of missing the debt. It's not cruelty for its own sake so much as the absence of the inner voice that normally says *you'll regret hurting them*. Remorse doesn't register, so neither does restraint.
 
-These three show up together often enough that researchers study them as a cluster — the *Short Dark Triad*, or SD3, is the standard questionnaire. The 2025 systematic review by Bueno de la Fuente and colleagues, synthesizing fifteen studies and over sixteen thousand people, found the pattern that matters: these traits trade short-term wins for long-term collapse. The manipulator advances for a while. Then the trust runs out.
+These three show up together often enough that researchers study them as a cluster — the *Short Dark Triad*, or SD3, is the standard questionnaire. The 2025 systematic review by Bueno de la Fuente and colleagues, synthesizing fifteen studies, found the pattern that matters: these traits trade short-term wins for long-term collapse. The manipulator advances for a while. Then the trust runs out.
 
 ![A man charming a woman at a hotel bar while his reflection in the mirror is an empty suit](dark-traits-at-scale-01.png)
 
@@ -37,7 +37,7 @@ These three show up together often enough that researchers study them as a clust
 
 The engine under all three traits is a broken version of what researchers call *social exchange*.
 
-Social exchange theory, formalized in a 2022 review by Russell Cropanzano and colleagues, describes how relationships actually run: we give, the other gives back, and over time a balance of reciprocity builds into trust. It's not cold — it's just the name for the fact that healthy connection is a long, quiet loop of mutual return.
+Social exchange theory describes how relationships actually run: we give, the other gives back, and over time a balance of reciprocity builds into trust. It's not cold — it's just the name for the fact that healthy connection is a long, quiet loop of mutual return.
 
 A manipulator breaks the loop on purpose. They take the *giving* side of the exchange for themselves and skip the *returning*. In the short term, it works — they extract value, they get the admiration, they win the deal. The catch is that the loop is what trust is made of, and once it's broken, it doesn't rebuild easily. The manipulator can keep moving to fresh targets, but they can never stop moving. The collapse the research documents is the bill arriving: the burnout, the isolation, the erosion of every relationship that might have held them.
 
@@ -93,3 +93,9 @@ In the oldest sense, yes. Shadow work and self-knowledge are exactly what the co
 ---
 
 *More in this cluster: [AI Tarot vs Human Readers](/psych/the-unautomatable-self/ai-tarot-vs-human-readers/) · [Why People Choose Human Empathy](/psych/the-unautomatable-self/people-choose-human-empathy/) · [Narcissist Signs](/psych/relationship/narcissist-signs/) · [Carl Jung's Shadow](/psych/shadow-work/carl-jung-shadow/) — same territory, different door.*
+
+---
+
+## References
+
+1. Bueno-de la Fuente, C., Núñez-Rodríguez, S., de la Fuente-Anuncibay, R., & González-Bernal, J. J. (2025). Relationship between leadership, personality, and the Dark Triad in workplace: A systematic review. *Behavioral Sciences, 15*(3), 297. https://doi.org/10.3390/bs15030297

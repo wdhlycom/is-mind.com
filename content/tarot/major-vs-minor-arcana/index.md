@@ -8,12 +8,7 @@ tags:
   - tarot for beginners
 directory: /tarot/
 affiliateTopic: "tarot"
-summary: "Twenty-two cards represent your soul's curriculum. Fifty-six cards represent
-  your daily homework. Once you understand that single distinction, seventy-eight cards
-  collapse into a structure so simple you'll wonder why it ever felt complicated. Here's
-  how the Major and Minor Arcana actually work — what each group means, when one dominates
-  a reading, and the quick trick that tells you whether a situation is fate or just
-  something you need to handle this week."
+summary: "22 Major Arcana cards for life's big chapters, 56 Minor Arcana cards for daily life. Count the Majors to tell whether a reading is fate or a decision."
 pin_a: "The Major Arcana is your soul's curriculum. The Minor Arcana is your daily homework."
 pin_b: "Is this a life-changing moment — or just something you need to get through by Friday?"
 ---
@@ -28,7 +23,7 @@ Here's the distinction that makes the whole deck manageable: a standard 78-card 
 
 ---
 
-A client once pulled ten cards for a career question and every single one was from the Minor Arcana. Not a single Major. She looked disappointed — she'd been hoping for something dramatic, some sign from the universe that her burnout meant something significant.
+Illustrative example: A client once pulled ten cards for a career question and every single one was from the Minor Arcana. Not a single Major. She looked disappointed — she'd been hoping for something dramatic, some sign from the universe that her burnout meant something significant.
 
 I asked her: "Do you want this to be a spiritual crisis — or just a job you need to leave?"
 
@@ -49,7 +44,7 @@ The Major Arcana in order tells a story: The Fool sets out. Meets the Magician a
 
 Once you see that story, you never need to memorize the Major Arcana again. You know where each card lives in the arc.
 
-![](day11-major-vs-minor-arcana-01.png)
+![A woman sitting cross-legged on the floor with tarot cards spread out before her](day11-major-vs-minor-arcana-01.png)
 
 ### The Minor Arcana: Daily Life in Four Suits
 The fifty-six Minor Arcana cards aren't less important — they're just more specific. They describe the texture of daily existence: emotions, thoughts, actions, material circumstances. The stuff you actually deal with on a Tuesday.
@@ -63,7 +58,7 @@ The fifty-six Minor Arcana cards aren't less important — they're just more spe
 
 Each suit runs Ace through Ten, then Page, Knight, Queen, King. That's a story too — from the spark of an idea (Ace) to its full expression (Ten), with the court cards representing stages of mastery or people in your life.
 
-![](day11-major-vs-minor-arcana-03.png)
+![Four tarot cards on a table labeled feel, think, act and build, one for each suit](day11-major-vs-minor-arcana-03.png)
 
 ### When Majors Dominate vs. When Minors Dominate
 Here's the simplest diagnostic I know:
@@ -90,17 +85,18 @@ When a reading feels murky, sort it with three questions rather than reaching fo
 ---
 
 ### The Court Cards: People, Parts of Yourself, or Stages
-The sixteen court cards — Page, Knight, Queen, King in each suit — are the most confusing part of the Minor Arcana. Every book has a different interpretation. Here's what's actually useful:
+The sixteen court cards — Page, Knight, Queen, King in each suit — are the most confusing part of the Minor Arcana. They can represent three things, and the context tells you which:
 
-**They can represent three things, and the context tells you which:**
-
-1. **A person in your life.** The Queen of Cups might be your empathetic friend. The Knight of Swords might be the colleague who charges into every conversation with an opinion.
-2. **An aspect of yourself.** The Page of Wands isn't someone else — it's your own creative spark, your beginner's enthusiasm, the part of you that wants to start something new.
-3. **A stage of development.** Pages are beginners. Knights are in motion. Queens have internal mastery. Kings have external mastery.
+| Court card | As a person | As part of you | As a stage |
+|---|---|---|---|
+| Page | A beginner or messenger | Your own creative spark, beginner's enthusiasm | Beginning |
+| Knight | Someone in motion, charging in | Your drive to act | In motion |
+| Queen | Someone with inner mastery | Your internalized skill | Internal mastery |
+| King | Someone with outer authority | Your ability to lead outwardly | External mastery |
 
 **The simplest approach:** when a court card appears, ask yourself: *is this someone I know, a part of me I'm not owning, or a stage of this situation?* The first answer that comes is usually right.
 
-![](day11-major-vs-minor-arcana-02.png)
+![The Fool tarot card beside an open notebook with a circular journey diagram](day11-major-vs-minor-arcana-02.png)
 
 Next time you do a reading, before you interpret anything, count the Majors:
 

@@ -1,4 +1,5 @@
 ---
 title: Mind & Psychology
-description: Where depth psychology meets symbolic wisdom. Explore the unconscious, decode your shadow, and master your inner world.
+description: "Attachment, shadow work, Jungian archetypes and the psychology of belief — depth psychology made readable and practical."
+summary: "Attachment, shadow work, Jungian archetypes and the psychology of belief — depth psychology made readable and practical."
 ---

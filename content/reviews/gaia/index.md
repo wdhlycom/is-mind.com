@@ -1,12 +1,12 @@
 ---
-title: "Gaia Review: A Netflix for the Soul — If Your Soul Likes Conspiracy Docs Too"
+title: "Gaia Review: A Netflix for the Soul?"
 author: "Seraphina Cole"
 date: "2026-08-06"
 tags:
   - psychic site reviews
 directory: /reviews/
 affiliateTopic: "review"
-summary: "Gaia is a subscription streaming service for yoga, meditation, and consciousness — 8,000+ ad-free films, no algorithm feeding you ads. The catch is the range: it runs from quiet morning yoga to Atlantis and UFO disclosure."
+summary: "Gaia review: 8,000+ ad-free titles of yoga, meditation and consciousness — plus Atlantis and UFOs on the same shelf. Prices checked Dec 2026."
 pin_a: "Most platforms want your attention to sell it. Gaia wants your subscription, then leaves you alone."
 pin_b: "The same app that teaches you to breathe also asks you to question everything you were told. Keep the two in separate hands."
 ---
@@ -33,7 +33,7 @@ Same line as everything here: entertainment, education, self-exploration. Not a 
 
 ## What you're paying for
 
-Gaia is subscription, not pay-per-reading. New users get a 7-day free trial on either plan, cancel anytime.
+Gaia is subscription, not pay-per-reading. New users get a 7-day free trial on either plan, cancel anytime. Prices checked Dec 2026 — verify the current rate on gaia.com before subscribing.
 
 | Plan | Price | Note |
 |------|-------|------|
@@ -87,7 +87,7 @@ On how to do that without turning into a cynic: Carl Sagan's standard is still t
 
 Sagan's other useful idea is the invisible dragon in his garage — a claim engineered so that no possible test could disprove it. When a Gaia series presents a thesis that no observation could ever refute, that's not mystery. That's a claim built to be unfalsifiable, and it deserves a different level of trust than a yoga class does.
 
-**Prices float by page.** Monthly and annual show different numbers across sections. Check the current rate and whether the trial is attached before subscribing.
+**Check the current rate before subscribing.** Prices and trial terms change; confirm the rate and whether the trial is attached before you pay.
 
 **Gaia+ doesn't refund.** Once charged, unused time usually stays charged. Confirm you actually want the live and workshop perks before upgrading.
 

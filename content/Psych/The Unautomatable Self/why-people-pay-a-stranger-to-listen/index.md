@@ -7,7 +7,7 @@ tags:
   - relationship patterns
 directory: "the-unautomatable-self"
 affiliateTopic: "healers"
-summary: "Every year people hand money to strangers to hear them out — for a tarot spread, a mediumship session, a phone reading. The obvious question is why, when the answer is almost never a prediction that came true. The less obvious answer is the real one: what's being bought isn't foresight. It's the rarest thing a modern adult can get — a full, unbroken hour of another person's attention."
+summary: "People pay strangers to listen — tarot readers, mediums, therapists. What's being bought isn't foresight. It's an hour of attention."
 pin_a: "You're not paying for the future. You're paying for one hour where a stranger is fully, finally listening."
 pin_b: "The reading is almost never what changes your life. The being heard is."
 ---
@@ -16,7 +16,7 @@ pin_b: "The reading is almost never what changes your life. The being heard is."
 
 ## TL;DR
 
-What we actually know is this: people pay strangers to listen to them, in every culture, at every level of technology. They pay tarot readers, mediums, astrologers, therapists, coaches, bartenders they'll never see again. And the transaction survives because what's being bought isn't what most people assume. The client thinks they're paying for an answer — a prediction, a sign, a permission. But study after study of why people actually return, and why the session actually helped, points somewhere else. They're paying for attention. An hour of it, unbroken, undivided, from someone who is not going to interrupt, not going to compete, not going to reach for their phone. In a world where that kind of attention has become the scarcest thing anyone owns, people will pay for it the way they pay for anything else they can't get for free.
+The short version: people pay strangers to listen to them, in every culture, at every level of technology. They pay tarot readers, mediums, astrologers, therapists, coaches, bartenders they'll never see again. And the transaction survives because what's being bought isn't what most people assume. The client thinks they're paying for an answer — a prediction, a sign, a permission. But research on self-disclosure — Sidney Jourard's "stranger-on-the-train" work (see References) — points somewhere else. They're paying for attention. An hour of it, unbroken, undivided, from someone who is not going to interrupt, not going to compete, not going to reach for their phone. In a world where that kind of attention has become the scarcest thing anyone owns, people will pay for it the way they pay for anything else they can't get for free.
 
 ## The question everyone asks first
 
@@ -75,4 +75,10 @@ Because AI can simulate attention but can't be present. The research on empathy 
 
 ---
 
-*More in this cluster: [The Confession Economy](/psych/the-unautomatable-self/the-confession-economy/) · [What You're Really Buying at $3.99 a Minute](/psych/the-unautomatable-self/what-youre-buying-per-minute/) · [People Choose Human Empathy](/psych/the-unautomatable-self/people-choose-human-empathy/) — same territory, different door.*
+*More in this cluster: [The Confession Economy](/psych/the-unautomatable-self/the-confession-economy/) · [What You're Really Buying by the Minute](/psych/the-unautomatable-self/what-youre-buying-per-minute/) · [People Choose Human Empathy](/psych/the-unautomatable-self/people-choose-human-empathy/) — same territory, different door.*
+
+---
+
+## References
+
+1. Jourard, S. M. (1971). *The Transparent Self* (2nd ed.). New York: Van Nostrand Reinhold.

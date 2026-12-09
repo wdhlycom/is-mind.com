@@ -8,16 +8,14 @@ tags:
   - book insights
 directory: "relationship-dynamics"
 affiliateTopic: "love"
-summary: "Narcissism isn't just self-absorption. At its core, it's a fragile self that requires constant external validation to stay intact. This article breaks down the signs that go deeper than the stereotype."
+summary: "Narcissism isn't just arrogance — it's a fragile self that needs constant validation. The 7 signs that go deeper than the stereotype."
 pin_a: "It's not arrogance. It's a self so fragile it can't survive without constant outside validation."
 pin_b: "The most charming person you've ever met might also be the most dangerous. Here's what the charm is hiding."
 ---
 
 ## TL;DR
 
-> Here's the hard truth. You are not actually trying to figure out whether he's a narcissist. You're trying to figure out whether you're allowed to leave. The diagnostic label is just the version of that question you can ask without having to hear the answer. Naming the pattern feels like progress. It isn't. It's the most respectable form of waiting.
-
-> It's not arrogance. It's a self so fragile it can't survive without constant outside validation.
+> Here's the hard truth. Narcissism isn't arrogance — it's a fragile self that needs constant outside validation to hold together. This article lists the 7 signs that go deeper than the stereotype: early-stage magnetism, every conversation orbiting back to them, criticism registering as attack, apologies that change nothing, a constant need for superiority, boundaries eroded a little at a time, and the cognitive fog that makes you wonder if you were the problem. The label is also a trap: collecting evidence feels like progress and requires no decision. The useful question isn't "is this person a narcissist?" It's "can I live with this exactly as it is today?"
 
 ## What is narcissistic personality disorder, really?
 
@@ -27,7 +25,7 @@ The core of narcissistic personality isn't loving yourself too much. It's **need
 
 **This isn't selfishness. Selfishness means you know what someone needs and choose not to give it. Narcissism means you never registered the need in the first place.**
 
-![](2026-06-27-narcissist-signs-01.png)
+![A smiling man mirrored across a coffee table from a woman, captioned 'mirror, not real'](2026-06-27-narcissist-signs-01.png)
 
 ## What are the signs worth paying attention to?
 
@@ -77,7 +75,7 @@ If you keep feeling "I'm becoming less and less myself," **trust that feeling be
 
 **Step three, and this is the one people skip: keep a record of facts, not feelings.** After a fight, write down what was actually said, in order, while it's still fresh. Not "he made me feel crazy." Write "he said the conversation never happened. I have the text thread from Tuesday." Feelings can be argued with. Timestamps can't. This isn't building a case against him. It's rebuilding the reference point you've been trained to distrust — the same mechanism that makes [Gaslighting: 12 Phrases That Reveal Someone Is Rewriting Your Reality](/psych/relationship/gaslighting/) worth reading next.
 
-![](2026-06-27-narcissist-signs-03.png)
+![A woman looking into a bathroom mirror that shows a confused reflection, captioned 'I can't trust myself'](2026-06-27-narcissist-signs-03.png)
 
 ## The clinical picture (and why "narcissist" is overused)
 
@@ -123,7 +121,7 @@ When you start believing things like "this is just how relationships are," "all 
 
 If you're looking for a second read on a pattern you're too close to see, <a href="https://psychicoz.com/psychics/love-relationship-psychic-readers?a_aid=3b186vp94x73d&a_bid=5dd1df23" target="_blank" rel="sponsored nofollow noopener">love and relationship readers on PsychicOz</a> will give you an outside perspective. Treat it as exactly that. A stranger's read on your situation is not a diagnosis and not a substitute for a licensed therapist, and anyone who tells you otherwise is selling something.
 
-If the fog has gotten thick enough that you're doubting your own memory, that's the line where a <a href="https://wmorajmp.com/?pageName=home&siteId=oranum&subSiteId=love&prm[psid]=HuMaster&prm[pstool]=606_1&prm[topic]=Live&prm[psprogram]=revs&prm[campaign_id]=&subAffId=" target="_blank" rel="sponsored nofollow noopener">straight-talking advisor on Oranum</a> is the wrong tool. Find a therapist in your jurisdiction. This article is not a treatment plan.
+If the fog has gotten thick enough that you're doubting your own memory, that's the line where a psychic reading is the wrong tool. Find a therapist in your jurisdiction. This article is not a treatment plan.
 
 ---
 

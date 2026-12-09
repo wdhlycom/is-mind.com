@@ -6,19 +6,14 @@ tags:
   - relationship patterns
   - energy healing
 directory: /reviews/
-summary: "She did everything the internet told her to do after the breakup. Cut her
-  hair. Joined a gym. Downloaded a dating app she wasn't ready for. Posted a photo
-  of herself smiling at brunch with the caption 'thriving.' She was not thriving.
-  Most breakup advice is performance — things you do to prove you're fine rather
-  than things that actually help you become fine. Here are five rituals that work
-  from the inside out, starting with one so simple it almost feels like cheating."
+summary: "Five breakup rituals that work from the inside out — the unsaid letter, the body reset bath, and three more. No performance required."
 pin_a: "Healing isn't about proving you're fine. It's about letting yourself not be."
 pin_b: "Are you actually healing — or just performing recovery for an audience?"
 ---
 
 ## TL;DR
 
-> There's a quiet space here for you. Grief after a breakup doesn't follow a timeline. It arrives when you're washing dishes, mid-sentence to a friend, in the shower at 2 a.m. — and it asks for nothing. You don't have to be over it by some deadline. You don't have to be "fine" by next month. These five rituals aren't a recovery plan. They're a way to be with what you feel, slowly, at the pace your body can actually hold. Nothing here is a prescription. Just an invitation to stop performing healing and start letting it happen.
+> Grief after a breakup doesn't follow a timeline. These five rituals — the unsaid letter, the body reset bath, the one-hour grief appointment, identity reclamation, and a future letter to yourself — aren't a recovery plan. They're a way to be with what you feel, slowly, at the pace your body can actually hold. Nothing here is a prescription. Just an invitation to stop performing healing and start letting it happen.
 
 ---
 
@@ -26,7 +21,7 @@ pin_b: "Are you actually healing — or just performing recovery for an audience
 
 ---
 
-After her breakup, Claire did everything right. Posted the "thriving" brunch photo. Cut six inches off her hair. Bought new sheets. Downloaded a dating app she immediately deleted because every profile made her stomach turn. She told her friends she was doing great. She told herself she was doing great.
+Illustrative example: after her breakup, Claire did everything right. Posted the "thriving" brunch photo. Cut six inches off her hair. Bought new sheets. Downloaded a dating app she immediately deleted because every profile made her stomach turn. She told her friends she was doing great. She told herself she was doing great.
 
 A month in, she called me at midnight, crying. "I did everything I was supposed to do and I still feel terrible. What's wrong with me?"
 
@@ -48,7 +43,7 @@ The psychologist Judith Herman, who spent decades studying how people recover fr
 ---
 
 ### Five Rituals That Actually Work
-![](day19-self-love-rituals-01.png)
+![A tearful woman sitting on her bed at night, on the phone](day19-self-love-rituals-01.png)
 
 ### Ritual #1: The Unsaid Letter
 Write everything you never said — not to send, not to be read, not to be judged. Write until the pen runs dry. Then burn it, bury it, or seal it in an envelope and put it somewhere you won't look for a year.
@@ -68,7 +63,7 @@ The body holds what the mind avoids. After a breakup, your nervous system may st
 
 **The ritual:** Run a bath as hot as you can stand. Add two cups of Epsom salt. Light one candle — just one. Get in. Close your eyes. Place one hand on your chest and one on your stomach. Breathe. Stay there for at least twenty minutes. Before you get out, ask yourself: *what is my body holding that my mind keeps avoiding?* Don't force an answer. Just ask. Let the water carry whatever surfaces.
 
-![](day19-self-love-rituals-02.png)
+![Hands writing an unsaid letter beside a bowl of burning paper and a sealed envelope](day19-self-love-rituals-02.png)
 
 ### Ritual #3: The One-Hour Grief Appointment
 Grief leaks into everything when it's not given its own space. Schedule one hour a day — no more — to feel everything. Cry. Rage. Journal. Stare at the wall. When the hour ends, close the door until tomorrow.
@@ -86,7 +81,7 @@ This ritual is practical and ongoing. Make a list of things you stopped doing du
 
 **The practice:** This week, do one thing from the list. Eat at a restaurant they didn't like. Watch a movie they would have mocked. Go to a place that was "yours" before it was "ours." Buy something for your space that reflects you, not a compromise. Each small reclamation is a message to yourself: *I still exist.* And if you notice yourself quietly thinking *"next time I'll choose differently,"* you're already seeing something most people take years to name — the [pattern that drew you to them in the first place](/energy/same-type-partner/) was never random. It was an old blueprint finally asking to be rewritten.
 
-![](day19-self-love-rituals-03.png)
+![A woman resting with eyes closed in a candlelit bath, captioned 'the emergency is over'](day19-self-love-rituals-03.png)
 
 ### Ritual #5: The Future Letter to Yourself
 Write a letter to yourself one year in the future — not predicting what will happen, but describing what you hope will be true. Seal it. Open it on the anniversary of the breakup.
@@ -108,7 +103,7 @@ Healing doesn't have an audience. The only person who needs to know you're okay 
 ## When You Need Help Processing What You're Carrying
 Sometimes the weight is too heavy to carry alone. Sometimes you've journaled, bathed, cried, screamed into pillows — and the grief is still sitting on your chest.
 
-A skilled psychic or tarot reader can help you see what's still holding you — not by predicting the future, but by reflecting back the emotional patterns you haven't been able to name. <a href="https://wmorajmp.com/?pageName=home&siteId=oranum&subSiteId=love&prm[psid]=HuMaster&prm[pstool]=606_1&prm[topic]=Live&prm[psprogram]=revs&prm[campaign_id]=&subAffId=" target="_blank" rel="sponsored nofollow noopener">Oranum</a> screens every reader through a **live demonstration reading** before they accept clients. Refund policy: twenty-four hours, no questions. First session costs less than lunch. No subscription.
+A skilled psychic or tarot reader can help you see what's still holding you — not by predicting the future, but by reflecting back the emotional patterns you haven't been able to name. <a href="https://wmorajmp.com/?pageName=home&siteId=oranum&subSiteId=love&prm[psid]=HuMaster&prm[pstool]=606_1&prm[topic]=Live&prm[psprogram]=revs&prm[campaign_id]=&subAffId=" target="_blank" rel="sponsored nofollow noopener">Oranum</a> lets you watch readers work live before you pay anything, and refunds are handled case by case rather than automatically — check the current policy before booking. No subscription.
 
 **Try it once.** Don't ask about your ex. Ask about you. "What's still holding me that I haven't been able to release on my own?"
 
@@ -117,8 +112,6 @@ A skilled psychic or tarot reader can help you see what's still holding you — 
 Claire did the letter. Three pages. She burned it in her backyard at sunset, watching the edges curl and blacken, and she told me later that something shifted — not dramatically, not overnight, but noticeably. A weight she'd been carrying in her chest for weeks felt lighter.
 
 She didn't post about it. Didn't tell anyone. Didn't need to.
-
-Six months later, she was dating someone new — not to prove anything, but because she was genuinely ready. She told me the difference was simple: "Last time, I was trying to fill a hole. This time, there isn't one."
 
 ---
 

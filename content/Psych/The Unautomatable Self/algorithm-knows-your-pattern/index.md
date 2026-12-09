@@ -6,7 +6,7 @@ tags:
   - ai
 directory: "the-unautomatable-self"
 affiliateTopic: "career"
-summary: "A recommendation engine knows your patterns better than most people you love. It also knows nothing about your meaning. The difference between pattern and meaning is the difference between being predicted and being known — and it's the most useful distinction in the age of AI."
+summary: "A recommendation engine knows your patterns better than most people you love. It knows nothing about your meaning — and that's the gap."
 pin_a: "An algorithm knows what you'll do next. It doesn't know what any of it is for."
 pin_b: "The part of you a machine can predict is real. It just isn't the part of you that matters most."
 ---
@@ -15,7 +15,7 @@ pin_b: "The part of you a machine can predict is real. It just isn't the part of
 
 ## TL;DR
 
-What we actually know is this: a recommendation system holds a model of you that is, in a narrow sense, startlingly accurate. It knows what you'll click, what you'll buy, what you'll stay up too late watching. It knows these things because it has watched your behavior at a scale no person ever could. What it cannot know is why any of it matters to you — the meaning, the longing, the reason a particular song or question or image reaches you. Pattern and meaning are different categories, and confusing them is the quiet error at the center of modern life. The machine can predict you. Only you — and the people who actually know you — can know you. That gap is worth getting precise about.
+The short version: a recommendation system holds a model of you that is, in a narrow sense, startlingly accurate. It knows what you'll click, what you'll buy, what you'll stay up too late watching. It knows these things because it has watched your behavior at a scale no person ever could. What it cannot know is why any of it matters to you — the meaning, the longing, the reason a particular song or question or image reaches you. Pattern and meaning are different categories, and confusing them is the quiet error at the center of modern life. The machine can predict you. Only you — and the people who actually know you — can know you. That gap is worth getting precise about.
 
 ## What the machine actually knows
 
@@ -51,7 +51,7 @@ Because the machine predicts us so well, we've started to *believe* its model of
 
 That's the error. A model built on your System 1 behavior is a model of your habits, not your person. It knows what you're likely to do. It has no idea what you'd do if you actually chose. The second thing — the choosing — is precisely what the machine can't see, because it only ever watches you on autopilot.
 
-The most useful skill of the next decade, if the research on self-awareness is right, is learning to tell those two apart in yourself: *this is what I reflexively do* versus *this is what I actually mean*. One is visible to any algorithm. The other is visible only to you, and only if you slow down enough to look. Our [signs of intuition](/tarot/7-signs-intuition/) piece is, in one sense, a field guide to the second layer — the signal that doesn't show up in the clickstream.
+The most useful skill of the next decade is learning to tell those two apart in yourself: *this is what I reflexively do* versus *this is what I actually mean*. One is visible to any algorithm. The other is visible only to you, and only if you slow down enough to look. Our [signs of intuition](/tarot/12-signs-intuition/) piece is, in one sense, a field guide to the second layer — the signal that doesn't show up in the clickstream.
 
 ## The bridge: what it means to be known
 
@@ -80,11 +80,11 @@ A pattern is a regularity in behavior. Meaning is what the behavior points at �
 Because its predictions are accurate and flattering to believe. When a system seems to know us, it's easy to accept its model as the truth. But it's a model of our habits, not our person. The confusion is the quiet error this article is about.
 
 **Is self-awareness actually trainable?**
-Yes. The research on it is consistent: slowing down, reflecting, and distinguishing automatic reactions from deliberate choices is a skill that improves with practice. It's not mystical. It's attention, aimed inward, on purpose.
+Psychologists who study self-awareness generally treat it as a trainable skill: slowing down, reflecting, and distinguishing automatic reactions from deliberate choices is a skill that improves with practice. It's not mystical. It's attention, aimed inward, on purpose.
 
 **How does this connect to intuition?**
 Intuition is often the name for the second layer — the felt sense that runs beneath the obvious pattern. It's the signal an algorithm can't log. The machine predicts; intuition orients. They're complementary, not the same.
 
 ---
 
-*More in this cluster: [AI Tarot vs Human Readers](/psych/the-unautomatable-self/ai-tarot-vs-human-readers/) · [Why People Choose Human Empathy](/psych/the-unautomatable-self/people-choose-human-empathy/) · [Thinking, Fast and Slow](/psych/book-insights/thinking-fast-slow/) · [7 Signs Your Intuition Is Speaking](/tarot/7-signs-intuition/) — same territory, different door.*
+*More in this cluster: [AI Tarot vs Human Readers](/psych/the-unautomatable-self/ai-tarot-vs-human-readers/) · [Why People Choose Human Empathy](/psych/the-unautomatable-self/people-choose-human-empathy/) · [Thinking, Fast and Slow](/psych/book-insights/thinking-fast-slow/) · [12 Signs Your Intuition Is Speaking](/tarot/12-signs-intuition/) — same territory, different door.*
