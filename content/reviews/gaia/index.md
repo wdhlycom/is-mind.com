@@ -37,8 +37,8 @@ Gaia is subscription, not pay-per-reading. New users get a 7-day free trial on e
 
 | Plan | Price | Note |
 |------|-------|------|
-| Monthly | ~$13.99–15.99/mo | flexible, no contract |
-| Annual | ~$119–139.99/yr | about $9.92–11.67/mo, ~27% off |
+| Monthly | $15.99/mo | flexible, no contract |
+| Annual | $139.99/yr | about $11.67/mo, ~27% off |
 | Gaia+ | $299/yr | GaiaSphere live + replays, workshops, courses, event discounts |
 
 Per-member basics: 8,000+ ad-free titles, any device, up to three profiles, unlimited views, a 10% Marketplace discount, and an AI guide trained on Gaia's own library. Cancel and you keep access through the paid period.
@@ -77,7 +77,7 @@ Gaia is unusually good at this. The library is enormous, the teachers are compel
 
 The tell is simple. If opening the app has started to feel like progress, it isn't. Watching someone meditate is not meditating. Gaia will happily sell you the subscription; only you can decide whether it turns into anything.
 
-None of this is an argument against Gaia. It's an argument against confusing the purchase with the practice, which is a much more expensive mistake than $13.99.
+None of this is an argument against Gaia. It's an argument against confusing the purchase with the practice, which is a much more expensive mistake than $15.99.
 
 ## The honest edges
 

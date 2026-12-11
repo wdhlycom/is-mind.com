@@ -35,8 +35,8 @@ I compared the six most recommended beginner decks on the market — for card st
 |------|--------------------------|--------------|-----------|---------|
 | Rider-Waite-Smith (US Games) | ~$20–25 | The original system | Real guidebook included | The default recommendation — learn on this first |
 | The Modern Witch Tarot | ~$25–30 | Close, with modern scenes | Excellent, beginner-friendly | Best if you want RWS structure with contemporary art |
-| The Light Seer's Tarot | ~$35–40 | Departs from RWS in places | Growth-focused companion guidebook | A beautiful second deck, or a journaler's first |
-| The Wild Unknown | ~$25 | Low — minimalist, no scenes to read | Poetic, not instructional | Buy as a second deck, not your first |
+| The Light Seer's Tarot | ~$25–30 | Departs from RWS in places | Growth-focused companion guidebook | A beautiful second deck, or a journaler's first |
+| The Wild Unknown | ~$28–40 | Low — minimalist, no scenes to read | Poetic, not instructional | Buy as a second deck, not your first |
 | Golden Thread Tarot | ~$30–35 | Keeps RWS meanings | Free companion app | A smart modern choice that stays learnable |
 | Everyday Witch Tarot | ~$20 | Stays close to RWS | Plain-language guidebook | Best budget pick besides the original |
 

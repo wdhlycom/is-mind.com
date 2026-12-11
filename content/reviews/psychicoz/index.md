@@ -89,7 +89,7 @@ Two facts up front: **no mandatory membership, no recurring charge.** You pay fo
 | Standard per-minute | from $2.99/min | phone, chat, video — one flat floor for all readers |
 | New-user intro | 10 min $9.99 / 15 min $14.99 | about $1/min to start small |
 | Email reading | $9.99 (new from $4.99) | written, usually one question per email |
-| First 3 minutes | free | new customers only, stacks on top |
+| First 3 minutes | free | with a qualifying first purchase, stacks on top |
 
 Prices checked Dec 2026 — verify the current rates on PsychicOz before booking. Note the two different per-minute figures on this page: $2.99/min is the standard per-minute floor; the ~$1/min figure is the new-user intro package rate (10 min for $9.99), not the ongoing rate.
 

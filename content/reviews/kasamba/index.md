@@ -93,10 +93,10 @@ Pay by the minute, priced by each advisor — so the range is wide. Prices check
 
 | Method | Typical range |
 |--------|---------------|
-| Chat | ~$1.99–4.99/min |
-| Phone | ~$1.99–4.99/min |
+| Chat | ~$1.99–4.99/min (median $4.99) |
+| Phone | often higher than chat — median ~$9.99/min |
 | New/entry advisors | often $0.99–1.99/min to build rep |
-| Top/specialty readers | up to ~$34.99/min |
+| Top/specialty readers | up to ~$39.99/min |
 
 New-user offers stack on top: three free minutes with each new advisor, a first-order discount, and occasional "deposit $10 to access free minutes with up to three advisors." New-user offers change often — check the current offer on Kasamba before your first session. All low-threshold ways to test the water.
 
