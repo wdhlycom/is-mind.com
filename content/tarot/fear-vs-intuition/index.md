@@ -7,7 +7,7 @@ tags:
   - fear
   - decision-making
 directory: /tarot/
-summary: "The difference between fear and intuition isn't vague or mystical. Fear feels like a wall. Intuition feels like a door you're scared to open. Here's a framework for telling them apart in real time, grounded in neuroscience and Jungian psychology, plus one question that cuts through the confusion faster than any checklist."
+summary: "Fear feels like a wall; intuition feels like a door. Four signals — volume, time, body, tone — plus one question to tell them apart."
 pin_a: "Fear feels like a wall. Intuition feels like a door you're scared to open."
 pin_b: "Is that your gut talking — or just your anxiety in a clever costume?"
 ---
@@ -20,13 +20,13 @@ Here's the thing I keep coming back to: fear and intuition are easy to confuse b
 
 ---
 
-A colleague of mine almost didn't take the job. The offer was on the table — better title, better money, a team she actually wanted to work with. Every logical signal said yes. But something in her chest tightened every time she imagined herself sitting at that new desk. She called it intuition.
+Illustrative example: A colleague of mine almost didn't take the job. The offer was on the table — better title, better money, a team she actually wanted to work with. Every logical signal said yes. But something in her chest tightened every time she imagined herself sitting at that new desk. She called it intuition.
 
 Six months later, she told me she'd been wrong. It wasn't intuition. It was fear of being inadequate in a bigger role. She'd dressed anxiety up as inner wisdom and let it make the decision for her.
 
 She's not alone in that. I'd bet most people who say "my gut told me no" are actually describing fear — and most people who ignore their intuition are actually describing a voice so quiet it gets buried under the noise of their own second-guessing.
 
-![](day03-fear-vs-intuition-01_cleanup.png)
+![A woman at a desk with tangled scribbled lines around her neck, writing amid 'what if' thoughts](day03-fear-vs-intuition-01_cleanup.png)
 
 **The question isn't whether you can trust yourself. The question is whether you can tell which voice is talking.**
 
@@ -50,7 +50,7 @@ The **amygdala** is your fear center. It fires fast — faster than your conscio
 
 The **insula** and **anterior cingulate cortex** process interoception — your body's internal signals. When you get a "gut feeling," these regions are integrating subtle physical cues, pattern memories, and emotional data into a single, quiet verdict.
 
-> The amygdala screams. The insula whispers. Both feel like "something is wrong." Learning to tell them apart isn't mysticism — it's interoceptive literacy. You're learning to read your own nervous system.
+> The threat system fires first. The insula whispers. Both feel like "something is wrong." Learning to tell them apart isn't mysticism — it's interoceptive literacy. You're learning to read your own nervous system.
 
 For the longer version of the science, our [science of intuition piece](/tarot/science-of-intuition/) goes deeper into the interoceptive system and what the research actually shows.
 
@@ -117,11 +117,11 @@ The last difference is emotional tone. Fear carries charge — guilt, shame, pan
 
 This is the hardest one to detect in real time, because fear and intuition both arrive as *feelings.* The distinction is in the texture of the feeling.
 
-A friend of mine was deciding whether to leave a twelve-year relationship. When she thought about staying, she felt guilt and shame — *fear about being alone,* not intuition about whether the relationship was right. When she got quiet enough to separate the signals, what remained wasn't panic. It was a quiet, neutral knowing: *this chapter is over.* Not sad. Not angry. Just: over.
+Illustrative example: A friend of mine was deciding whether to leave a twelve-year relationship. When she thought about staying, she felt guilt and shame — *fear about being alone,* not intuition about whether the relationship was right. When she got quiet enough to separate the signals, what remained wasn't panic. It was a quiet, neutral knowing: *this chapter is over.* Not sad. Not angry. Just: over.
 
 **Intuition doesn't try to convince you of anything.** That's how you know it's real. Fear sells. Intuition just shows up.
 
-![](day03-fear-vs-intuition-03_cleanup.png)
+![A woman walking down an office hallway carrying coffee and a folder](day03-fear-vs-intuition-03_cleanup.png)
 
 A note on the emotional-charge test: it's the easiest to fake on yourself, especially if you're tired, sleep-deprived, or in the middle of a stressful week. If you can't get a clean read using this signal alone, give it a day and re-check.
 
@@ -136,7 +136,7 @@ So you've got a decision, and a feeling, and you're staring at both of them tryi
 
 Nine times out of ten, fear looks smaller from a day away. Intuition looks exactly the same.
 
-![](day03-fear-vs-intuition-02_cleanup.png)
+![A woman sitting at a kitchen table at night, writing in a journal by lamplight](day03-fear-vs-intuition-02_cleanup.png)
 
 A small variation for hard decisions: write the *opposite* of what you're feeling and read it aloud. If reading the opposite lands as relief, you knew the answer already and the writing just delayed it. If reading the opposite makes you feel wrong, you may be rationalizing. The test is the feeling in the body when you read it, not the content of what you read.
 

@@ -7,7 +7,7 @@ tags:
   - relationship patterns
   - book insights
 directory: "book-insights"
-summary: "Amir Levine's 'Attached' argues that the panic, the pursuit, and the pulling away in adult relationships aren't personality flaws—they're survival strategies we learned before we had words for them. A practical map of the four styles, where they come from, and what 'earned secure' actually takes."
+summary: "Amir Levine's Attached maps the four attachment styles — secure, anxious, avoidant, fearful-avoidant — and what earned security actually takes."
 pin_a: "You're not too sensitive. You just fell for someone who can't give you what you need."
 pin_b: "Why is one person always running and the other always chasing? The answer was probably set in motion before either of you could talk."
 ---
@@ -17,6 +17,8 @@ pin_b: "Why is one person always running and the other always chasing? The answe
 ## TL;DR
 
 Here's the idea in one breath: the four attachment styles—**secure, anxious, avoidant, and fearful-avoidant**—describe how a person handles closeness and distance under stress. The interesting part is where they come from. John Bowlby, the British psychiatrist who founded the field, showed in the 1950s and 60s that what we learn in our first relationships becomes a kind of working model for every later one. It's not destiny, and it isn't a label for the rest of your life. But it does set the rhythm that most of us keep dancing to until we name it. Levine and Heller's *Attached* is mostly a translation of that science into plain English, plus some practical patterns for the most common pairings.
+
+**[Buy *Attached* by Amir Levine and Rachel Heller on Amazon](https://www.amazon.com/s?k=Attached+Amir+Levine+Rachel+Heller)**
 
 ## What are the attachment styles in Attached?
 
@@ -36,7 +38,7 @@ Anxious types are looking for someone who can keep confirming "I care about you.
 
 Then the relationship deepens, and the script flips. The anxious person leans in. The avoidant person leans out. The anxious person panics and leans in harder. **Both people are using their most practiced survival moves to protect the relationship—and those moves are each other's poison.** Recognizing the loop is step one.
 
-![](2026-07-02-attached-01.png)
+![One person reaching toward another who leans away against a wall](2026-07-02-attached-01.png)
 
 A note on the chemistry you sometimes feel right away: it's not a sign of fit, it's a sign of a familiar wound. Anxious attachers tend to be drawn to the emotional highs and lows of the chase. Avoidant attachers tend to be drawn to partners who are emotionally intense enough to feel real. The intensity itself feels like proof of love. It's not. It's proof of activation. The more polarized the styles in a pairing, the more dramatic the early phase, and the more brutal the middle.
 
@@ -48,7 +50,7 @@ No complex test required. Watch what you do under relationship stress.
 
 When conflict rises, the anxious style reaches—more texts, demands for conversation, even a breakup threat to test commitment. The avoidant style retreats—silence, withdrawal, logic used to wall off feeling. The secure style states the need directly while leaving room for the other person. Fearful-avoidant flips between the two, sometimes within the same conversation.
 
-![](2026-07-02-attached-02.png)
+![Three-panel comic of a woman sitting with the word 'stress' overhead, captioned 'watch the stress'](2026-07-02-attached-02.png)
 
 **The point of knowing your style isn't to label yourself. It's to understand what fear is driving the behavior.** A person who goes silent isn't always being cold—their system may be sounding an alarm. A person who keeps asking isn't always controlling—their fear may have just been activated.
 
@@ -67,7 +69,7 @@ Yes, but it takes time and deliberate practice. Levine calls the goal **earned s
 
 The shorthand: a person who didn't start out secure, but who has thought about their patterns, done some work, and now operates from security most of the time, is operating in earned security. Research by Mary Main and Erik Hesse in the 1990s showed that adults who had adverse childhoods but who could talk coherently about what happened—what Main called *autonomous state of mind*—had relationships that looked much like the relationships of people who'd had secure childhoods. They weren't pretending. The change was real, and it showed up in their kids, too.
 
-![](2026-07-02-attached-03.png)
+![A woman soothing herself while a ghostly figure leaves through a door, captioned 'earned secure'](2026-07-02-attached-03.png)
 
 For anxious attachers, the core practice is self-soothing. When panic rises, resist the reflex to reach for the phone. Give yourself ten minutes. Bring attention back to your body and breath. Over time, the panic moves from a five-alarm fire to a low chime, and you can answer it on your schedule.
 

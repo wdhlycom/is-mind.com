@@ -105,7 +105,7 @@ const isEnergy = sec === 'energy';
 const isAstrology = sec === 'astrology';
 const isReviews = sec === 'reviews';
 const isDailyOracle = sec === 'daily-oracle';
-const isYesNo = sec === 'yes-no-tarot';
+const isRuneCast = sec === 'rune-cast';
 const isSignCompat = sec === 'sign-compatibility';
 
 // ---- About parent page: render prose + sub-page cards ----
@@ -123,25 +123,31 @@ const aboutSubs = all
 const isZhHome = id.toLowerCase() === 'zh/_index';
 const isEsHome = id.toLowerCase() === 'es/_index';
 const langAboutUrl = isZhHome ? '/zh/about/' : isEsHome ? '/es/about/' : '';
+
+// FIX-S05 (least-risk): the /es/ + /zh/ locale shells stay published but must
+// not be indexed. `noindex` is threaded through LanguageHome / BasicPage into
+// BaseLayout, which renders the robots meta. BaseLayout + BasicPage still need
+// the matching prop (see worker-D report) before this takes effect.
+const isLangStub = /^(es|zh)\//i.test(id);
 ---
-{entry && kind === 'section' && isZhHome && <LanguageHome title={entry.data.title ?? '中文'} description={entry.data.description} aboutUrl="/zh/about/" lang="zh" />}
-{entry && kind === 'section' && isEsHome && <LanguageHome title={entry.data.title ?? 'Español'} description={entry.data.description} aboutUrl="/es/about/" lang="es" />}
+{entry && kind === 'section' && isZhHome && <LanguageHome title={entry.data.title ?? '中文'} description={entry.data.description} aboutUrl="/zh/about/" lang="zh" noindex={isLangStub} />}
+{entry && kind === 'section' && isEsHome && <LanguageHome title={entry.data.title ?? 'Español'} description={entry.data.description} aboutUrl="/es/about/" lang="es" noindex={isLangStub} />}
 {entry && kind === 'section' && isAboutParent && <AboutSection entry={entry} subPages={aboutSubs} />}
-{entry && kind === 'section' && isDailyOracle && <DailyOracle title={entry.data.title ?? 'Daily Oracle'} summary={entry.data.description} />}
-{entry && kind === 'section' && isYesNo && <YesNoTarot title={entry.data.title ?? 'Rune Cast'} summary={entry.data.description} />}
+{entry && kind === 'section' && isDailyOracle && <DailyOracle title={entry.data.title ?? 'Daily Oracle'} summary={entry.data.description} entry={entry} />}
+{entry && kind === 'section' && isRuneCast && <YesNoTarot title={entry.data.title ?? 'Rune Cast'} summary={entry.data.description} />}
 {entry && kind === 'section' && isSignCompat && <SignCompatibility title={entry.data.title ?? 'Sign Compatibility'} summary={entry.data.description} />}
-{entry && kind === 'section' && isTarot && <TarotSection title={entry.data.title ?? ''} summary={entry.data.summary} items={items} />}
-{entry && kind === 'section' && isEnergy && <EnergySection title={entry.data.title ?? ''} summary={entry.data.summary} items={items} />}
-{entry && kind === 'section' && isAstrology && <AstrologySection title={entry.data.title ?? ''} summary={entry.data.summary} items={items} />}
-{entry && kind === 'section' && isReviews && <ReviewsSection title={entry.data.title ?? ''} summary={entry.data.summary} items={items} />}
+{entry && kind === 'section' && isTarot && <TarotSection title={entry.data.title ?? ''} summary={entry.data.summary ?? entry.data.description} items={items} />}
+{entry && kind === 'section' && isEnergy && <EnergySection title={entry.data.title ?? ''} summary={entry.data.summary ?? entry.data.description} items={items} />}
+{entry && kind === 'section' && isAstrology && <AstrologySection title={entry.data.title ?? ''} summary={entry.data.summary ?? entry.data.description} items={items} />}
+{entry && kind === 'section' && isReviews && <ReviewsSection title={entry.data.title ?? ''} summary={entry.data.summary ?? entry.data.description} items={items} />}
 {entry && kind === 'section' && isPsych && isPsychParent && (
-  <PsychSection title={entry.data.title ?? ''} summary={entry.data.summary} isParent={true} subs={psychSubs} />
+  <PsychSection title={entry.data.title ?? ''} summary={entry.data.summary ?? entry.data.description} isParent={true} subs={psychSubs} />
 )}
 {entry && kind === 'section' && isPsych && isPsychSub && (
-  <PsychSection title={entry.data.title ?? ''} summary={entry.data.summary} isParent={false} theme={psychTheme} items={items} />
+  <PsychSection title={entry.data.title ?? ''} summary={entry.data.summary ?? entry.data.description} isParent={false} theme={psychTheme} items={items} />
 )}
-{entry && kind === 'section' && !isZhHome && !isEsHome && !isAboutParent && !isDailyOracle && !isYesNo && !isSignCompat && !isTarot && !isPsych && !isEnergy && !isAstrology && !isReviews && <SectionList title={entry.data.title ?? ''} summary={entry.data.summary} items={items} />}
+{entry && kind === 'section' && !isZhHome && !isEsHome && !isAboutParent && !isDailyOracle && !isRuneCast && !isSignCompat && !isTarot && !isPsych && !isEnergy && !isAstrology && !isReviews && <SectionList title={entry.data.title ?? ''} summary={entry.data.summary ?? entry.data.description} items={items} />}
 {entry && kind === 'basic' && isEditorialTeam && <EditorialTeam entry={entry} />}
-{entry && kind === 'basic' && !isEditorialTeam && <BasicPage entry={entry} lang={id.toLowerCase().startsWith('zh/') ? 'zh' : id.toLowerCase().startsWith('es/') ? 'es' : 'en'} />}
+{entry && kind === 'basic' && !isEditorialTeam && <BasicPage entry={entry} lang={id.toLowerCase().startsWith('zh/') ? 'zh' : id.toLowerCase().startsWith('es/') ? 'es' : 'en'} noindex={isLangStub} />}
 {entry && kind === 'article' && <Article entry={entry} />}
 {!entry && <p>404 — not found</p>}

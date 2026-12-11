@@ -1,6 +1,7 @@
 ---
 title: "Sobre Nosotros"
 date: "2026-07-11"
+noindex: true
 ---
 
 Nunca hemos tenido tantas cosas. Los algoritmos saben lo que queremos antes que nosotros mismos. Las luces de la ciudad han borrado las estrellas.

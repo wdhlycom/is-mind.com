@@ -10,6 +10,12 @@ export default defineConfig({
   site: 'https://is-mind.com/',
   // We keep trailing slash to match Hugo's directory-style URLs exactly.
   trailingSlash: 'always',
+  redirects: {
+    // FIX-9 (rename): the old Yes/No Tarot URL now serves the Rune Cast tool.
+    '/yes-no-tarot/': '/rune-cast/',
+    // Slug/title mismatch: the article is "12 Signs Your Intuition Is Speaking".
+    '/tarot/7-signs-intuition/': '/tarot/12-signs-intuition/',
+  },
   build: {
     format: 'directory',
   },
@@ -27,6 +33,9 @@ export default defineConfig({
       // bookmark tags that are marked noindex in /tags/[tag].astro.
       filter(page) {
         if (page.startsWith('https://is-mind.com/search')) return false;
+        // /es/ and /zh/ locale shells are being noindexed (FIX-S05): keep the
+        // whole locale prefixes out of the sitemap (/es/, /es/about/, /zh/, /zh/about/).
+        if (page.startsWith('https://is-mind.com/es/') || page.startsWith('https://is-mind.com/zh/')) return false;
         if (page.startsWith('https://is-mind.com/tags/')) {
           const slug = page.replace('https://is-mind.com/tags/', '').replace(/\/$/, '');
           const noindexTags = [

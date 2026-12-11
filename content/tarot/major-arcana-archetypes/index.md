@@ -1,5 +1,5 @@
 ---
-title: "Tarot Archetypes: The Jungian Psychology Behind the Major Arcana"
+title: "Tarot Archetypes: The Jung Behind the Cards"
 author: "Sage Mercer"
 date: "2026-07-14"
 tags:
@@ -9,12 +9,7 @@ tags:
   - shadow work
 directory: /tarot/
 affiliateTopic: "tarot"
-summary: "The Major Arcana isn't a deck of fortune-telling props — it's a map of the
-  human psyche, drawn centuries before Carl Jung gave us the language to describe it.
-  Each card is an archetype: a universal pattern of experience living in every human
-  unconscious. Here's the Jungian psychology behind the archetypes — what individuation
-  actually means, and how to use the cards as a daily tool for self-exploration.
-  For a card-by-card breakdown, see our complete Fool's Journey guide."
+summary: "The 22 Major Arcana cards as Jungian archetypes: what individuation means, how each card maps a pattern in the psyche, and a five-minute daily practice."
 pin_a: "The Major Arcana isn't about predicting your future. It's about revealing who you already are."
 pin_b: "What if twenty-two cards could map your entire psychological journey?"
 ---
@@ -25,11 +20,11 @@ pin_b: "What if twenty-two cards could map your entire psychological journey?"
 
 ## TL;DR
 
-Here's the part I find most useful: Carl Jung, who studied the tarot's Major Arcana in the 1930s, read the twenty-two cards as a catalog of archetypes — recurring figures (the Innocent, the Sage, the Creator) that appear across cultures and eras because they map to common structures in the human mind. He borrowed the word "archetype" from ancient Greek and gave it to modern psychology; the Major Arcana, in his framing, is a visual index of those patterns. Jung's term for the lifelong work of integrating them was **individuation**. What the evidence does *not* support is the cards predicting anything. They work as a vocabulary — a way to name the pattern you're already living so you can see it clearly. That's the whole tool, and it doesn't need a supernatural mechanism to be useful.
+Here's the part I find most useful: Jung encountered tarot in the 1930s and saw archetypal patterns in it — the twenty-two cards read as a catalog of archetypes, recurring figures (the Innocent, the Sage, the Creator) that appear across cultures and eras because they map to common structures in the human mind. He borrowed the word "archetype" from ancient Greek and gave it to modern psychology; the Major Arcana, in his framing, is a visual index of those patterns. Jung's term for the lifelong work of integrating them was **individuation**. What the evidence does *not* support is the cards predicting anything. They work as a vocabulary — a way to name the pattern you're already living so you can see it clearly. That's the whole tool, and it doesn't need a supernatural mechanism to be useful.
 
 ---
 
-She pulled The Hermit three days in a row and started panicking. "Does this mean I'm going to end up alone?"
+Illustrative example: She pulled The Hermit three days in a row and started panicking. "Does this mean I'm going to end up alone?"
 
 She'd been reading tarot for about six months — long enough to know the cards, not long enough to trust them. The Hermit, in her mind, meant isolation. Withdrawal. A lonely old man on a mountain with a lantern and no company. She was terrified the cards were predicting her future: single, solitary, cut off from everyone she loved.
 
@@ -39,7 +34,7 @@ I asked her what The Hermit was actually doing in the image. She looked closer. 
 
 She stopped panicking. Two weeks later, she started therapy — not because the cards told her to, but because The Hermit kept appearing until she recognized what it was really asking: *what truth are you avoiding by staying busy?*
 
-![](major-arcana-archetypes-en-01_cleanup.png)
+![A red-haired woman at a table by candlelight, studying the Hermit tarot card](major-arcana-archetypes-en-01_cleanup.png)
 
 > **This article is the *psychology* — the "why" behind the archetypes.** If you want a card-by-card breakdown of all 22 Major Arcana, jump to our [complete guide to the Fool's Journey](/tarot/fools-journey-complete-guide/).
 
@@ -64,7 +59,7 @@ The traditional image: a figure at the edge of a cliff, small bag over shoulder,
 
 When The Fool appears in your reading, ask: *what am I being called to begin, even though I don't feel ready?*
 
-![](major-arcana-archetypes-en-02_cleanup.png)
+![A woman standing behind a table with a cup, sword, wand and pentacle laid out before her](major-arcana-archetypes-en-02_cleanup.png)
 
 ### The Magician: The Alchemist of Consciousness
 **Archetype:** The Creator, The Alchemist, The One Who Channels Will Into Form.
@@ -86,7 +81,7 @@ When The Magician appears, the question isn't *can I do this?* It's *will I?*
 
 When The High Priestess appears, the world is too loud. Stop asking. Stop researching. Sit in silence. The answer is already there. You just can't hear it over the noise.
 
-![](major-arcana-archetypes-en-03_cleanup.png)
+![A red-haired woman writing in a journal at a table, with a tarot card and a cup of coffee](major-arcana-archetypes-en-03_cleanup.png)
 
 ### The Hermit: The Seeker Who Withdraws to Find
 **Archetype:** The Sage, The Seeker, The Inner Guide.
@@ -100,13 +95,7 @@ When The Hermit appears, the question isn't *what should I do?* It's *what do I 
 ---
 
 ### The Fool's Journey: Individuation in 22 Cards
-The 22 Major Arcana cards aren't a list. They're a story — the single most complete map of psychological development ever encoded in images.
-
-**Phase One — Innocence (Cards 0–7):** The Fool sets out. Meets the Magician and High Priestess (skill and intuition). Encounters the Empress and Emperor (nurture and structure). Learns from the Hierophant (tradition). Falls in love (The Lovers). Rides out in the Chariot (willpower and victory). This is the phase of building an ego — discovering who you are in the world.
-
-**Phase Two — Descent (Cards 8–14):** Strength teaches endurance. The Hermit demands withdrawal. The Wheel of Fortune turns — and the Fool learns that control is an illusion. Justice arrives with consequences. The Hanged Man inverts everything. Death ends what must end. Temperance finds balance. **This is the phase of crisis and transformation** — what Jung called confronting the shadow.
-
-**Phase Three — Integration (Cards 15–21):** The Devil exposes attachment. The Tower collapses what was false. The Star offers hope after devastation. The Moon reveals the unconscious. The Sun brings clarity. Judgment calls for awakening. And The World — the final card — is not an ending. It's wholeness. Integration. The Fool has met every archetype, faced every shadow, and emerged not perfect, but *complete.*
+The 22 Major Arcana cards tell one story in three phases — Innocence (Cards 0–7), Descent (Cards 8–14), Integration (Cards 15–21) — the arc Jung called individuation. The full card-by-card walkthrough lives in our [complete guide to the Fool's Journey](/tarot/fools-journey-complete-guide/).
 
 ---
 
@@ -139,7 +128,7 @@ If you want to try this on your own week, a few questions to sit with:
 ## Tools to Deepen Your Practice
 The archetypes come alive when you spend time with them. A few tools that make that easier:
 
-**A quality deck.** The Rider-Waite-Smith remains the gold standard for Major Arcana study — every symbol is intentional, every color carries meaning. For a modern take, the Modern Witch Tarot or the Light Seer's Tarot offer vivid, relatable imagery without losing the traditional structure. Find them on Amazon, often under $25.
+**A quality deck.** The Rider-Waite-Smith remains the gold standard for Major Arcana study — many symbols in the Rider-Waite-Smith deck are deliberate, and interpretations vary by reader. For a modern take, the Modern Witch Tarot or the Light Seer's Tarot offer vivid, relatable imagery without losing the traditional structure. Find them on Amazon.
 
 **A dedicated journal.** Not a notebook you also use for grocery lists. Something beautiful enough that you want to reach for it. A blank journal invites the cards to speak. Date each entry. Record the card, your first impression, and the one-word answer to "what archetype was active today." After a month, read back through. You'll see your own individuation unfolding in ink.
 

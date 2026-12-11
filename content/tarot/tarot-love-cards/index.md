@@ -6,19 +6,14 @@ tags:
   - love tarot
   - tarot card meanings
 directory: /tarot/
-summary: "She kept pulling The Lovers and panicking — convinced every reading was
-  a cosmic billboard telling her to chase someone she wasn't even sure about. The
-  cards weren't wrong. Her interpretation was. Most of the classic 'love cards' in
-  tarot aren't actually about romance at all — and the cards that do signal new
-  love rarely look the way you expect. Here are five cards that actually point
-  toward a new relationship, and why The Lovers is the least reliable one on the list."
+summary: "Five cards that signal new love — Two of Cups, Ace of Cups, the Star, Knight of Cups, the Sun — and why the Lovers is the least reliable."
 pin_a: "The cards that signal new love rarely look the way you expect."
 pin_b: "Have you been pulling love cards — or just cards you want to be about love?"
 ---
 
 ## TL;DR
 
-> There's a quiet space here for you. If you've been pulling card after card hoping for news about love, you're not doing anything wrong — you're just longing, and longing has a way of blurring what's actually in front of us. This guide won't promise you a timeline or a person. It'll help you see the difference between a card that speaks about love and a card you've decided must be about love. The truth is usually gentler than the story we're afraid to put down.
+Five cards that actually point toward a new relationship — Two of Cups (connection, not destiny), Ace of Cups (emotional readiness, not arrival), the Star (healing before love), Knight of Cups (romance in motion) and the Sun (joy without conditions). The catch: the Lovers, the most-cited "love card," is the least reliable — it's about choice, not destiny. A love card describes the energy you're carrying, not a prediction.
 
 ---
 
@@ -26,7 +21,7 @@ pin_b: "Have you been pulling love cards — or just cards you want to be about 
 
 ---
 
-A client pulled the Two of Cups and practically squealed. "New relationship," she declared. "Definitely. Love is coming."
+Illustrative example: A client pulled the Two of Cups and practically squealed. "New relationship," she declared. "Definitely. Love is coming."
 
 A week later, she pulled the Three of Swords — heartbreak, betrayal, sorrow — and her face fell. Two of Cups was supposed to mean love. Why was the deck now showing her pain?
 
@@ -59,7 +54,7 @@ A hand emerges from a cloud, holding a cup overflowing with water. A dove descen
 
 If you pull this card while single, it's genuinely good news — not because a relationship is imminent, but because you've done the internal work to become open to one. That's the prerequisite most people skip. The card is telling you: the door is open. Walk through it.
 
-![](day17-tarot-love-cards-01.png)
+![A woman in a cafe with the Ace of Cups card standing on the table before her](day17-tarot-love-cards-01.png)
 
 ### The Star: Healing Before Love
 The Star is the most underrated "love card" in tarot. It appears when you've survived something painful and are finally ready to trust again. It doesn't promise a new partner. It promises that you're whole enough to meet one.
@@ -70,7 +65,7 @@ After The Tower — the card of collapse, destruction, everything falling apart 
 
 There's a quiet psychological truth under this card. The psychiatrist Judith Herman, who mapped how people recover from rupture, noticed that healing doesn't erase what happened — it changes what you carry it as. That's the difference between a wound that keeps reopening and one that's finally become a scar. The Star doesn't promise a clean slate. It promises [a self you can trust to love again](/psych/shadow-work/shadow-work-guide/).
 
-![](day17-tarot-love-cards-02.png)
+![The Tower and the Star tarot cards side by side on a wooden table](day17-tarot-love-cards-02.png)
 
 ---
 
@@ -81,7 +76,7 @@ The Knight rides a white horse, holding a cup. He's not charging like the Knight
 
 When this card appears, ask: is this someone approaching me — or the part of myself that's finally willing to approach someone else? Either answer is valuable.
 
-![](day17-tarot-love-cards-03.png)
+![Two hands resting on either side of the Knight of Cups tarot card](day17-tarot-love-cards-03.png)
 
 ---
 
@@ -101,7 +96,7 @@ The cards don't need you to twist their meaning. They need you to be honest abou
 ## When You Want Someone to Read the Cards For You
 Reading love cards for yourself is notoriously difficult — because you're emotionally invested in the outcome. A skilled reader can interpret the same spread without the filter of your hopes and fears.
 
-<a href="https://wmorajmp.com/?pageName=home&siteId=oranum&subSiteId=tarot&prm[psid]=HuMaster&prm[pstool]=606_1&prm[topic]=Live&prm[psprogram]=revs&prm[campaign_id]=&subAffId=" target="_blank" rel="sponsored nofollow noopener">Oranum</a> screens every reader through a **live demonstration reading** before they accept clients. Refund policy: twenty-four hours, no questions. First session costs less than lunch. No subscription.
+<a href="https://wmorajmp.com/?pageName=home&siteId=oranum&subSiteId=tarot&prm[psid]=HuMaster&prm[pstool]=606_1&prm[topic]=Live&prm[psprogram]=revs&prm[campaign_id]=&subAffId=" target="_blank" rel="sponsored nofollow noopener">Oranum</a> screens every reader through a **live demonstration reading** before they accept clients.
 
 **Try it once.** Pull three cards yourself — then have someone else read the same spread. The gap between your interpretation and theirs will tell you more than the cards alone ever could.
 

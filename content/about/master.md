@@ -5,8 +5,6 @@ directory: "about"
 description: "Master is the founder and editor of is-mind.com."
 ---
 
-# Master — Founder & Editor
-
 Master founded is-mind.com to explore where modern psychology and ancient symbolic systems — tarot, astrology, energy work, dream interpretation — meet.
 
 His approach is deliberately rational: he uses established psychological frameworks (Jungian analysis, attachment theory, cognitive science) to unpack what these traditions have been pointing at for centuries, in language ordinary people can follow.

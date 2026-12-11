@@ -13,8 +13,10 @@ interface Props {
   bodyClass?: string;
   /** Current page language: en (default) | zh | es. */
   lang?: 'en' | 'zh' | 'es';
+  /** Set true to keep this page out of search results (FIX-S05 locale shells). */
+  noindex?: boolean;
 }
-const { title, description, schema = null, isHome = false, bodyClass = '', lang = 'en' } = Astro.props;
+const { title, description, schema = null, isHome = false, bodyClass = '', lang = 'en', noindex = false } = Astro.props;
 const siteTitle = 'is-mind.com: The engine for your mind';
 const fullTitle = title ? `${title} | is-mind.com` : siteTitle;
 const desc = description ?? 'Decode the Language of Your Soul — ancient wisdom meets modern insight.';
@@ -50,6 +52,7 @@ const organizationSchema = {
     <title>{fullTitle}</title>
     <meta name="description" content={desc} />
     <link rel="canonical" href={canonicalURL} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
     <!-- Pinterest site claim verification -->
     <meta name="p:domain_verify" content="53eaf5de7f4734d15449b8dc2e5dbd86" />
     <link rel="icon" type="image/png" href="/img/logo.png" />
@@ -87,18 +90,13 @@ const organizationSchema = {
             </div>
           </div>
 
-          <!-- Right: About us, language switch, search, theme toggle -->
+          <!-- Right: About us, search, theme toggle -->
           <div class="flex items-center gap-1 lg:gap-2">
             <a href="/about/" class="hidden md:inline-block text-white/85 hover:text-[#E8A4B0] font-bold text-sm whitespace-nowrap transition-colors duration-300 px-2">About us</a>
             <span class="hidden md:inline-block text-white/20 px-1">|</span>
 
-            <!-- Language toggle: shows current locale, click switches to the other (like the theme toggle) -->
-            <button id="lang-toggle" class="p-2 text-white/80 hover:text-[#E8A4B0] transition-colors flex items-center gap-1.5" aria-label="Switch language">
-              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                <circle cx="12" cy="12" r="10" /><path stroke-linecap="round" d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-              </svg>
-              <span id="lang-label" class="text-xs font-bold">{lang === 'en' ? 'EN' : lang === 'es' ? 'ES' : 'ES'}</span>
-            </button>
+            <!-- Language toggle removed (FIX-S05): /es/ and /zh/ are being
+                 noindexed, so there is no locale left to switch to. -->
 
             <!-- Search: icon expands into input -->
             <div class="relative flex items-center" id="nav-search-wrap">
@@ -297,19 +295,6 @@ const organizationSchema = {
         });
       }
 
-      function initLangToggle(){
-        var btn = document.getElementById('lang-toggle');
-        var label = document.getElementById('lang-label');
-        if(!btn) return;
-        var cur = (document.documentElement.lang || 'en').toLowerCase();
-        var isEs = cur === 'es';
-        if(label) label.textContent = isEs ? 'ES' : 'EN';
-        btn.addEventListener('click', function(){
-          // One-tap switch: on the ES page go back to EN home; everywhere else go to ES home.
-          window.location.href = isEs ? '/' : '/es/';
-        });
-      }
-
       // ── AI chat floating widget ──
       function initMysticChat(){
         var fab = document.getElementById('mystic-fab');
@@ -405,7 +390,6 @@ const organizationSchema = {
         initSearch();
         initMobileMenu();
         initLogoPlayer();
-        initLangToggle();
         initMysticChat();
       }
 

@@ -6,7 +6,7 @@ tags:
   - psychic site reviews
 directory: /reviews/
 affiliateTopic: "tarot"
-summary: "You can walk into any reader's live room on Oranum and watch them work for free, before spending a cent. That single rule changes everything about how you pick someone to trust with your questions."
+summary: "Oranum review: watch any reader work live for free before you pay. Entry rates, the credit system, and where it falls short."
 pin_a: "Trust isn't given. It's earned in the five minutes you spend watching someone handle a stranger's problem."
 pin_b: "A reading won't fix your life. But a good one can hand you the question you didn't know you were avoiding."
 ---
@@ -17,7 +17,7 @@ That question — *who do you trust when you're looking for answers about your o
 
 ## TL;DR
 
-Here's my honest read: Oranum has run live psychic video rooms since 2010, and its defining feature is that you can watch any reader work for free before paying a cent. Entry rates start near 0.98 credits per minute and cap at 9.99; new users get roughly $9.99 in credit after verifying a card. The catches are concrete, not hidden — the credit system takes a few minutes to read, refunds are case-by-case rather than automatic, and results depend entirely on which reader you pick. It is positioned as entertainment for adults, explicitly not therapy or medical, legal, or financial advice. If you'd rather see someone handle a stranger's question than trust a headshot, it's worth a look; if you need guaranteed answers or unconditional refunds, it's not your fit.
+Here's my honest read: Oranum has run live psychic video rooms since 2010, and its defining feature is that you can watch any reader work for free before paying a cent. Entry rates start near 0.98 coins per minute and the top band runs 9.99+; new users get roughly $9.99 in credit after verifying a card. The catches are concrete, not hidden — the credit system takes a few minutes to read, refunds are case-by-case rather than automatic, and results depend entirely on which reader you pick. It is positioned as entertainment for adults, explicitly not therapy or medical, legal, or financial advice. If you'd rather see someone handle a stranger's question than trust a headshot, it's worth a look; if you need guaranteed answers or unconditional refunds, it's not your fit.
 
 Here's what it is, what it costs, and where it actually falls short.
 
@@ -60,7 +60,7 @@ And here's the part I like: instead of making you learn the jargon, Oranum organ
 
 ## What it costs
 
-The entry price is low. Rates start around 0.98 credits per minute and float up with experience — mid-tier readers land near 2.99 to 4.99, and Oranum caps the top at 9.99 to keep anyone from running wild. A typical mid-length session costs about what you'd leave in a coffee shop for an in-person consult.
+The entry price is low. Rates start around 0.98 coins per minute and float up with experience — mid-tier readers land near 2.99 to 4.99, and the top band runs 9.99+ coins per minute. A typical mid-length session costs about what you'd leave in a coffee shop for an in-person consult. Prices checked Dec 2026 — verify the current rates on Oranum before booking.
 
 Third-party review sites put Oranum around 3.8 to 4.3 stars. Most of the complaints aren't about reading quality. They're about the credit system being a little hard to read at first.
 

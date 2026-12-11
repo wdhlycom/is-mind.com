@@ -1,5 +1,5 @@
 ---
-title: "Anxious Attachment: Why You Overthink Every Text and How to Feel More Secure"
+title: "Anxious Attachment: Stop Overthinking Texts"
 author: "Sage Mercer"
 date: "2026-09-16"
 tags:
@@ -7,7 +7,7 @@ tags:
   - relationship patterns
   - anxious
 directory: "relationship-dynamics"
-summary: "Anxious attachment isn't being 'too needy.' It's a nervous system trained to scan for abandonment. This article explains the mechanism, where it comes from, what actually helps, and a small practice to start with this week."
+summary: "Anxious attachment is a nervous system trained to scan for abandonment. The mechanism, where it comes from, and what actually helps."
 pin_a: "The anxiety isn't really about whether they love you. It's about whether you believe you're worth loving."
 pin_b: "Three hours without a reply, and your brain has already written, directed, and screened a feature-length film about being abandoned."
 ---
@@ -16,7 +16,7 @@ pin_b: "Three hours without a reply, and your brain has already written, directe
 
 ## TL;DR
 
-Here's the part worth sitting with: anxious attachment is a nervous system trained to scan for signs of abandonment, not a personality flaw and not a moral failure. The pattern shows up in childhood when caregiving is inconsistent—sometimes warm, sometimes cold, never predictable. The child learns the rule that love is unreliable and that staying on high alert is the only safety. In adulthood, that alert system runs on the same template, aimed at the partner. The fix isn't "be less needy." It's slowly teaching the nervous system, through repeated experience, that closeness doesn't have to mean threat. Most people make meaningful progress within a year or two. The work is real, but it's not endless.
+Here's the part worth sitting with: anxious attachment is a nervous system trained to scan for signs of abandonment, not a personality flaw and not a moral failure. The pattern shows up in childhood when caregiving is inconsistent—sometimes warm, sometimes cold, never predictable. The child learns the rule that love is unreliable and that staying on high alert is the only safety. In adulthood, that alert system runs on the same template, aimed at the partner. The fix isn't "be less needy." It's slowly teaching the nervous system, through repeated experience, that closeness doesn't have to mean threat. Progress is usually gradual — months of steady practice, not a single insight. The work is real, but it's not endless.
 
 ## What does anxious attachment actually look like?
 
@@ -28,9 +28,9 @@ To quiet the alarm, anxious attachers develop what psychologists call **protest 
 
 The most painful part of this pattern, and the part that makes it stick, is that the protest behaviors usually work once or twice. The partner chases, the closeness returns, the alarm quiets for a while. That intermittent reinforcement is exactly what keeps the system running. The pattern is not a choice; it's an old game whose rules feel like reality.
 
-![](2026-07-01-anxious-attachment-01.png)
+![A woman on a sofa at night staring at her phone, captioned 'a movie about leaving'](2026-07-01-anxious-attachment-01.png)
 
-![](2026-07-01-anxious-attachment-02.png)
+![A woman clutching her head over a phone as paper planes fly around her](2026-07-01-anxious-attachment-02.png)
 
 A quick self-check that often helps: when you scan a partner's face, are you looking for confirmation, or for evidence? Confirmation sees the smile and registers it. Evidence looks at the same smile and asks *what are they hiding?* If the second is your default, the anxious pattern is probably running. For the wider attachment map, our [attachment-styles primer](/psych/relationship/attachment-styles/) covers all four styles and how they pair.
 
@@ -54,7 +54,7 @@ A useful comparison: the avoidant pattern is the opposite move, and they often e
 
 **Fourth, expect the system to push back.** When you start doing any of the above, the inner critic will often try to recruit you back. *You're being unreasonable. You're being too much. They really are pulling away.* That voice isn't data, it's the system trying to keep its old job. Naming the voice is half the win. The other half is acting anyway.
 
-![](2026-07-01-anxious-attachment-03.png)
+![A woman calm at a table with a journal and coffee, captioned 'many anchors hold me'](2026-07-01-anxious-attachment-03.png)
 
 A useful frame: the goal isn't to stop feeling the alarm. The goal is to feel it, name it, and choose the next move. The first time you do that, it's awkward. The tenth time, it's a skill. The hundredth time, it starts to feel like a different nervous system.
 
@@ -83,7 +83,7 @@ A few therapy modalities have a particularly good evidence base for this work: *
 
 ## Where this comes from (the science)
 
-Attachment theory began with **John Bowlby**, who argued in the 1950s that our earliest bonds with caregivers shape how we relate for the rest of our lives. **Mary Ainsworth's** "Strange Situation" experiments then showed it empirically: infants whose caregivers were *inconsistently* responsive developed exactly the hypervigilance that anxious adults still carry.
+Attachment theory began with **John Bowlby**, who argued in the 1950s that our earliest bonds with caregivers shape how we relate for the rest of our lives. **Mary Ainsworth's** "Strange Situation" experiments then showed it empirically: infants whose caregivers were *inconsistently* responsive showed heightened vigilance when the caregiver returned — a pattern researchers later linked to anxious attachment in adults.
 
 In 1987, **Hazan and Shaver** extended the framework to romantic love — and found the same three patterns (secure, anxious, avoidant) showing up in adults. The anxious style isn't a modern pathology invented by dating apps; it's a well-documented, cross-cultural pattern of bonding. That matters because it reframes the whole thing: **you aren't broken. You're running an adaptive strategy that made sense in an unreliable environment — and no longer serves you.**
 

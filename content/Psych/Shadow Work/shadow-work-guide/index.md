@@ -1,14 +1,12 @@
 ---
-title: "Shadow Work for Beginners: A Complete Guide with 10 Self-Reflection Questions"
+title: "Shadow Work for Beginners: 10 Questions"
 author: "Iris Calder"
 date: "2026-07-19"
 tags:
   - shadow work
   - carl jung
 directory: "shadow-work"
-summary: "A practical, no-nonsense introduction to shadow work — Carl Jung's method
-  for facing the parts of yourself you've hidden, rejected, or denied. Includes
-  10 guided self-reflection questions to start your own shadow work practice tonight."
+summary: "Shadow work for beginners: what the shadow is, a 30-minute practice, and 10 questions to start tonight — with safety notes first."
 pin_a: "The shadow doesn't disappear when you ignore it. It leaks out."
 pin_b: "What have you been hiding from yourself — and what is it costing you?"
 ---
@@ -27,7 +25,7 @@ The shadow isn't evil. It's just everything you decided, at some point, was unac
 
 Shadow work is the practice of turning around and facing it — not to eliminate it, but to integrate it. To become whole.
 
-![](shadow-work-guide-01.png)
+![A woman standing with her shadow cast on the wall behind her, captioned 'the shadow doesn't disappear'](shadow-work-guide-01.png)
 
 ## Why Shadow Work Matters
 
@@ -37,7 +35,7 @@ Jung believed that **what we refuse to see in ourselves, we [project onto others
 
 The payoff is significant: less reactivity, deeper self-understanding, more authentic relationships, and a sense of inner peace that comes not from being "good" but from being *whole.*
 
-![](shadow-work-guide-02.png)
+![Two women facing each other across a small café table, captioned 'what if it's about me'](shadow-work-guide-02.png)
 
 ## Why Is Shadow Work Suddenly Everywhere?
 
@@ -58,7 +56,7 @@ The most accessible entry point is journaling with specific, probing questions. 
 - Answer each question without editing. If you feel resistance, write about the resistance. If you feel nothing, write "I feel nothing" and keep going. The resistance itself is information.
 - **Do not read back through your answers immediately.** Let them sit for at least a day before returning to them. Distance reveals what proximity hides.
 
-![](shadow-work-guide-03.png)
+![A woman journaling by lamplight with her phone set aside, captioned 'pen and paper, not phone'](shadow-work-guide-03.png)
 
 ## 10 Self-Reflection Questions to Begin
 
@@ -106,7 +104,7 @@ The partners who are always emotionally unavailable. The friends who always let 
 
 Close your eyes. Ask this question silently. The answer will arrive as an image, a memory, a sensation in your body, or a word. Don't analyze it. Just notice it. That's the shadow. And the fact that you're willing to look at it — even for five minutes — means you've already started the work.
 
-![](shadow-work-guide-04.png)
+![A woman journaling in bed by lamplight, captioned 'drag it into the light'](shadow-work-guide-04.png)
 
 ## What to Expect After You Start
 
@@ -116,7 +114,7 @@ Some people experience an emotional release — crying, anger, grief. Others fee
 
 Some people report feeling less reactive after a few weeks of regular practice. Results vary — treat this as exploration, not a promised outcome.
 
-![](shadow-work-guide-05.png)
+![A woman meditating cross-legged beside a pale featureless figure, captioned 'sit with it five minutes'](shadow-work-guide-05.png)
 
 ## A Note on Safety
 

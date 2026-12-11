@@ -6,7 +6,7 @@ tags:
   - psychic site reviews
 directory: /reviews/
 affiliateTopic: "love"
-summary: "PsychicOz tells you the price before you're emotionally invested. First three minutes free, no subscription, no auto-renew. For a category full of surprise charges, that honesty is the whole pitch."
+summary: "PsychicOz review: posted per-minute rates, no auto-renew, first 3 minutes free. Standard $2.99/min vs intro offers — what it costs."
 pin_a: "The scariest part of most psychic sites isn't the reading. It's the bill you didn't see coming."
 pin_b: "Three free minutes isn't a reading. It's an audition — and you're the one holding the script."
 ---
@@ -89,7 +89,9 @@ Two facts up front: **no mandatory membership, no recurring charge.** You pay fo
 | Standard per-minute | from $2.99/min | phone, chat, video — one flat floor for all readers |
 | New-user intro | 10 min $9.99 / 15 min $14.99 | about $1/min to start small |
 | Email reading | $9.99 (new from $4.99) | written, usually one question per email |
-| First 3 minutes | free | new customers only, stacks on top |
+| First 3 minutes | free | with a qualifying first purchase, stacks on top |
+
+Prices checked Dec 2026 — verify the current rates on PsychicOz before booking. Note the two different per-minute figures on this page: $2.99/min is the standard per-minute floor; the ~$1/min figure is the new-user intro package rate (10 min for $9.99), not the ongoing rate.
 
 Pay by card, debit, or PayPal. No loyalty or points program — worth knowing if you plan to be a heavy, repeat user.
 

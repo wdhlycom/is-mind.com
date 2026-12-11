@@ -398,6 +398,17 @@ const AI_ENDPOINT = (import.meta.env.ORACLE_AI_ENDPOINT as string) || '';
       self: "the quiet thing you have not named"
     };
 
+    // Each rune's `mirror` text holds both readings in one string:
+    // "<upright meaning>. Reversed, <reversed meaning>." Split it so an
+    // upright rune shows only its upright meaning and a reversed rune only
+    // its reversed meaning. Previously both branches rendered the whole
+    // string, so every rune showed a "Reversed, …" clause.
+    function mirrorFor(r, rev) {
+      var parts = r.mirror.split(' Reversed, ');
+      if (parts.length < 2) return r.mirror;
+      return rev ? 'Reversed, ' + parts[1] : parts[0];
+    }
+
     function initRuneCast() {
       var steps = Array.prototype.slice.call(document.querySelectorAll('.dc-step'));
       var dots = Array.prototype.slice.call(document.querySelectorAll('.dc-dot'));
@@ -420,7 +431,7 @@ const AI_ENDPOINT = (import.meta.env.ORACLE_AI_ENDPOINT as string) || '';
       var shuffleMsg = document.getElementById('dcShuffleMsg');
 
       if (!focusOptions) return;
-      var state = { focus: null, cast: null, word: '' };
+      var state = { focus: null, focusText: null, cast: null, word: '' };
       var busy = false;
 
       var MA = window.MysticAudio || null;
@@ -463,6 +474,10 @@ const AI_ENDPOINT = (import.meta.env.ORACLE_AI_ENDPOINT as string) || '';
         var btn = e.target.closest('.dc-opt');
         if (!btn) return;
         state.focus = btn.getAttribute('data-focus');
+        // Capture the resolved topic text now, at selection time, so the
+        // reading intro can never render "undefined" if state is reset
+        // before the reveal renders (e.g. Cast again / re-init).
+        state.focusText = FOCUS_LINES[state.focus] || FOCUS_LINES.self;
         goTo(1);
       });
 
@@ -558,7 +573,7 @@ const AI_ENDPOINT = (import.meta.env.ORACLE_AI_ENDPOINT as string) || '';
           // render three rune chips
           runesRow.innerHTML = runes.map(function (r, i) {
             var rev = orientations[i];
-            return '<div class="dc-rune-chip"><span class="g">' + r.g + '</span><span class="nm">' + r.name + '</span><span class="st">' + (rev ? 'reversed' : 'upright') + '</span></div>';
+            return '<div class="dc-rune-chip"><span class="g">' + r.g + '</span><span class="nm">' + r.name + '</span> <span class="st">' + (rev ? 'reversed' : 'upright') + '</span></div>';
           }).join('');
 
           // headline
@@ -577,10 +592,10 @@ const AI_ENDPOINT = (import.meta.env.ORACLE_AI_ENDPOINT as string) || '';
             var rev = orientations[i];
             var d = rev ? r.rev : r.up;
             var pos = ['What is now', 'What you resist', 'What may come'][i];
-            return '<div class="dc-sec"><span class="dc-sec-label">' + pos + ' · ' + r.name + ' (' + (rev ? 'reversed' : 'upright') + ')</span><p>' + (rev ? r.mirror : r.mirror) + '</p></div>';
+            return '<div class="dc-sec"><span class="dc-sec-label">' + pos + ' · ' + r.name + ' (' + (rev ? 'reversed' : 'upright') + ')</span><p>' + mirrorFor(r, rev) + '</p></div>';
           }).join('');
           oracle.innerHTML =
-            '<div class="dc-sec"><span class="dc-sec-label">The Reading</span><p>Three runes cast on ' + FOCUS_LINES[state.focus] + '. ' +
+            '<div class="dc-sec"><span class="dc-sec-label">The Reading</span><p>Three runes cast on ' + (state.focusText || FOCUS_LINES[state.focus] || FOCUS_LINES.self) + '. ' +
             runes[0].name + ' shows what is, ' + runes[1].name + ' what you resist, ' + runes[2].name + ' what may come.</p></div>' +
             secs +
             '<div class="dc-sec"><span class="dc-sec-label">A Question to Sit With</span><p>' + runes[0].reflect + '</p></div>';
@@ -645,7 +660,7 @@ const AI_ENDPOINT = (import.meta.env.ORACLE_AI_ENDPOINT as string) || '';
       wordInput.addEventListener('keydown', function (e) { if (e.key === 'Enter') reveal(); });
 
       againBtn.addEventListener('click', function () {
-        state = { focus: null, cast: null, word: '' };
+        state = { focus: null, focusText: null, cast: null, word: '' };
         wordInput.value = '';
         shareCard.style.display = 'none';
         downloadBtn.style.display = 'none';
@@ -702,6 +717,12 @@ const AI_ENDPOINT = (import.meta.env.ORACLE_AI_ENDPOINT as string) || '';
         ctx.font = '600 34px "Playfair Display", Georgia, serif';
         runes.forEach(function (r, i) { ctx.fillText(r.name, xs[i], 430); });
 
+        // Orientation on its own line under each name, so name and
+        // orientation can never run together ("Thurisazupright").
+        ctx.fillStyle = 'rgba(232,164,176,0.85)';
+        ctx.font = 'italic 500 26px "Cormorant Garamond", Georgia, serif';
+        runes.forEach(function (r, i) { ctx.fillText(orientations[i] ? 'reversed' : 'upright', xs[i], 468); });
+
         var upCount = (state.orientations || []).filter(function (o) { return !o; }).length;
         var headline = upCount === 3 ? 'A clear yes' : upCount === 0 ? 'A clear no' : upCount === 2 ? 'A soft yes' : 'A soft no';
         ctx.fillStyle = upCount >= 2 ? '#7fe8b0' : '#f0a5c0';
@@ -729,7 +750,7 @@ const AI_ENDPOINT = (import.meta.env.ORACLE_AI_ENDPOINT as string) || '';
 
         ctx.fillStyle = 'rgba(232,164,176,0.85)';
         ctx.font = '600 28px "Playfair Display", Georgia, serif';
-        ctx.fillText('is-mind.com/yes-no-tarot/', 360, 990);
+        ctx.fillText('is-mind.com/rune-cast/', 360, 990);
 
         shareCard.src = c.toDataURL('image/png');
         shareCard.dataset.name = 'rune-cast-' + runes.map(function (r) { return r.name; }).join('-').toLowerCase() + '.png';

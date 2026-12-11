@@ -6,11 +6,7 @@ tags:
   - angel numbers
   - carl jung
 directory: /astrology/
-summary: "He started seeing 11:11 everywhere — on the microwave, on receipts, on his phone
-  at exactly the wrong moment. It wasn't magic. It wasn't coincidence. From Carl Jung's
-  synchronicity to your brain's pattern-matching machinery, here's what's really happening
-  when numbers keep showing up — and what to do when you can't stop seeing them. Which
-  number has been following you?"
+summary: "Why you keep seeing 11:11: your brain's pattern filter and Jung's synchronicity, the five most-reported numbers, and what to do when one keeps showing up."
 pin_a: "The numbers you keep seeing aren't random — they're breadcrumbs your unconscious is leaving."
 pin_b: "Which number has been showing up in your life over and over?"
 ---
@@ -19,7 +15,7 @@ pin_b: "Which number has been showing up in your life over and over?"
 
 ---
 
-My brother-in-law started seeing 11:11 everywhere. On the microwave. On his phone. On a receipt from a gas station in a town he was passing through.
+Illustrative example: My brother-in-law started seeing 11:11 everywhere. On the microwave. On his phone. On a receipt from a gas station in a town he was passing through.
 
 At first he laughed it off. By the third week, he wasn't laughing anymore. He started closing his eyes at exactly 11:11, making a wish like he was nine years old again. He felt stupid doing it. He kept doing it anyway.
 
@@ -27,32 +23,11 @@ Something was shifting. He couldn't name it, but he could feel it — a quiet pu
 
 He finally made the decision. The numbers stopped.
 
-![](day02-repeating-numbers-01_cleanup.png)
+![A man driving at dusk, glancing at his phone showing 11:11, with receipts on the dashboard](day02-repeating-numbers-01_cleanup.png)
 
 ## TL;DR
 
-11:11 on the microwave.
-11:11 on a gas station receipt
-from a town he was only passing through.
-
-He closed his eyes and made a wish.
-Felt stupid. Kept doing it.
-
-The brain is a filter, not a lens.
-Buy a blue car and the roads fill with blue.
-The number was always there. Now it's flagged.
-
-Jung called the other half synchronicity —
-meaning as a thread instead of a cause.
-Both lenses ask the same question:
-what was happening when it started?
-
-He made the decision he'd postponed two years.
-The numbers stopped.
-Breadcrumbs stop when you reach the door.
-
-The numbers you keep seeing aren't random —
-they're breadcrumbs your unconscious is leaving.
+Two lenses explain repeating numbers, and both are useful. Your brain's reticular activating system flags what matters — buy a blue car and the roads fill with blue cars — so a number tied to an unprocessed question starts standing out. Jung's synchronicity reads the same pattern as meaningful coincidence: a thread, not a cause. The five numbers people report most are 111, 222, 333, 444 and 555 — and the practical response is the same either way: notice what was happening when it started, write it down, and ask what it's pointing at.
 
 ---
 
@@ -71,7 +46,7 @@ The **reticular activating system** — a bundle of neurons in your brainstem �
 
 > Think of it like buying a blue car and suddenly noticing blue cars everywhere. The cars were always there. Your brain just flagged "blue car" as meaningful, so now you see them. The same mechanism kicks in with numbers — especially numbers associated with emotional states, transitions, or unprocessed questions.
 
-**What this means:** when you start seeing 11:11 repeatedly, your [brain](/tarot/science-of-intuition/) isn't hallucinating. It's tuning its filter. The number was always appearing. Now you're *noticing* it. The question isn't whether the number is real. The question is what your brain thinks that number is connected to. (If you want the longer list of what those signals actually feel like in the body, the [twelve intuition signals](/tarot/7-signs-intuition/) is where I wrote them down.)
+**What this means:** when you start seeing 11:11 repeatedly, your [brain](/tarot/science-of-intuition/) isn't hallucinating. It's tuning its filter. The number was always appearing. Now you're *noticing* it. The question isn't whether the number is real. The question is what your brain thinks that number is connected to. (If you want the longer list of what those signals actually feel like in the body, the [twelve intuition signals](/tarot/12-signs-intuition/) is where I wrote them down.)
 
 ---
 
@@ -89,7 +64,7 @@ Here's the thing about angel numbers — there's no official dictionary. Differe
 
 **The core principle:** the meaning that lands for *you* is the one that counts. The list below is a starting point, not an answer key.
 
-![](day02-repeating-numbers-02_cleanup.png)
+![A woman walking alone on a city sidewalk at night as receipts drift past her](day02-repeating-numbers-02_cleanup.png)
 ---
 
 ### 111 — The Number of Alignment
@@ -131,10 +106,10 @@ If you're seeing 444, something in you is asking for ground beneath your feet. T
 
 The conventional meaning is "major change is coming." In practice, what I've seen is that 555 doesn't predict change — **it reflects change that's already in motion.** The number is the universe's way of saying *buckle up.*
 
-A friend of mine started seeing 555 three weeks before her company restructured and her role disappeared. The sleepless nights, the dread — those were already there. The numbers just confirmed what her body knew: the ground was shifting. She landed on her feet. Better job, better pay, better life.
+Illustrative example: A friend of mine started seeing 555 three weeks before her company restructured and her role disappeared. The sleepless nights, the dread — those were already there. The numbers just confirmed what her body knew: the ground was shifting.
 
 ---
-![](day02-repeating-numbers-03_cleanup.png)
+![A woman looking into a bathroom mirror, where her reflection shows the number 555](day02-repeating-numbers-03_cleanup.png)
 
 Before we go on, pause with me for a second: which number has been showing up for *you* — and what was happening in your life when it started?
 
@@ -164,15 +139,13 @@ You've been seeing a number. You've read the descriptions. Something resonated. 
 ## When You Want a Second Pair of Eyes
 Sometimes the pattern is too close to see. That's not weakness — it's proximity. You can't read the label from inside the jar.
 
-A skilled reader can help connect the dots between what you're seeing externally and what's shifting internally. Oranum screens every psychic through a **live demonstration reading** before they ever accept a paid session — you're not dealing with someone who filled out a web form. Their refund policy is simple: if it doesn't feel right, you can ask for your money back within twenty-four hours. First session for newcomers costs less than a sandwich. No commitment beyond curiosity.
+A skilled reader can help connect the dots between what you're seeing externally and what's shifting internally. Sometimes the pattern is too close to see — that's not weakness, it's proximity.
 
 **Try it once.** Even a single session can surface connections you've been walking past for months.
 
 ---
 
-My brother-in-law? The decision he was avoiding was medical — a procedure he'd been putting off for two years because he was scared. The 11:11 didn't change the facts of his situation. It just kept tapping him on the shoulder until he stopped pretending he could ignore it.
-
-He had the procedure. It went fine. The recovery sucked for about six weeks and then it didn't.
+My brother-in-law? He finally made the decision he'd been putting off for two years. The 11:11 didn't change the facts of his situation. It just kept tapping him on the shoulder until he stopped pretending he could ignore it.
 
 He doesn't see 11:11 anymore. Or maybe he does, and it just doesn't stand out — because there's nothing urgent it needs to tell him.
 

@@ -1,5 +1,5 @@
 ---
-title: "The Confession Economy: Why We Tell Strangers What We Hide From Everyone"
+title: "The Confession Economy: Why We Tell Strangers"
 author: "Sage Mercer"
 date: "2026-10-05"
 tags:
@@ -7,7 +7,7 @@ tags:
   - relationship patterns
 directory: "the-unautomatable-self"
 affiliateTopic: "tarot"
-summary: "There's a strange, well-documented fact at the heart of every reading and therapy session: people reveal more to a stranger they'll never see again than to the people who love them most. Psychologists have a name for it, and once you see the mechanism, the entire psychic economy makes a different kind of sense."
+summary: "People reveal more to a stranger they'll never see again than to the people who love them most. The mechanism is consequence."
 pin_a: "We confess to strangers because a stranger's judgment has no claws."
 pin_b: "The secret you can't tell the person who loves you, you can tell someone who doesn't know you at all."
 ---
@@ -16,7 +16,7 @@ pin_b: "The secret you can't tell the person who loves you, you can tell someone
 
 ## TL;DR
 
-What we actually know is this: the phenomenon where people open up more to strangers than to intimates is real, documented, and has been studied for decades. The psychologist Sidney Jourard named it the "stranger-on-the-train" effect — the tendency to disclose the deep, shameful, or frightening thing to someone you'll never see again, precisely because they'll never see you again. The mechanism is consequence. What you tell a friend reshapes the friendship. What you tell a stranger disappears into the transaction. This single fact explains an enormous amount of why the reading and therapy industries exist at all. It's not that strangers are better listeners. It's that a stranger's judgment has no claws — and that freedom is worth paying for.
+The short version: the phenomenon where people open up more to strangers than to intimates is real, documented, and has been studied for decades. The psychologist Sidney Jourard named it the "stranger-on-the-train" effect — the tendency to disclose the deep, shameful, or frightening thing to someone you'll never see again, precisely because they'll never see you again. The mechanism is consequence. What you tell a friend reshapes the friendship. What you tell a stranger disappears into the transaction. This single fact explains an enormous amount of why the reading and therapy industries exist at all. It's not that strangers are better listeners. It's that a stranger's judgment has no claws — and that freedom is worth paying for.
 
 ## The strange fact, stated plainly
 
@@ -75,4 +75,10 @@ An AI has no judgment, but also no presence — its listening doesn't mean anyth
 
 ---
 
-*More in this cluster: [Why People Pay a Stranger to Listen](/psych/the-unautomatable-self/why-people-pay-a-stranger-to-listen/) · [What You're Really Buying at $3.99 a Minute](/psych/the-unautomatable-self/what-youre-buying-per-minute/) · [The Permission to Believe](/psych/the-unautomatable-self/permission-to-believe/) — same territory, different door.*
+*More in this cluster: [Why People Pay a Stranger to Listen](/psych/the-unautomatable-self/why-people-pay-a-stranger-to-listen/) · [What You're Really Buying by the Minute](/psych/the-unautomatable-self/what-youre-buying-per-minute/) · [The Permission to Believe](/psych/the-unautomatable-self/permission-to-believe/) — same territory, different door.*
+
+---
+
+## References
+
+1. Jourard, S. M. (1971). *The Transparent Self* (2nd ed.). New York: Van Nostrand Reinhold.

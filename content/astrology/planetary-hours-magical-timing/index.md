@@ -8,14 +8,7 @@ tags:
   - astrology basics
   - shadow work
 directory: /astrology/
-summary: "He scheduled his job interview for a Venus hour and got the offer. His
-  friend laughed at him — until he tried booking his own meetings during Mercury
-  hours and noticed his emails suddenly got replies. The ancient system of planetary
-  hours isn't superstition. It's a framework for aligning your actions with the
-  energetic rhythm of each day — seven planets, each governing different activities,
-  cycling from sunrise to sunset. Here's how the system works, what each hour is
-  best for, and how to start using it without becoming the person who checks an
-  astrology app before every decision."
+summary: "Planetary hours explained: seven planets cycling from sunrise, what each hour suits best, and a minimalist way to try it."
 pin_a: "Time isn't just linear. Each hour carries a different energy — and you can learn to work with it."
 pin_b: "What if you scheduled your biggest decisions for the hours when the universe is actually cooperating?"
 ---
@@ -24,7 +17,7 @@ pin_b: "What if you scheduled your biggest decisions for the hours when the univ
 
 ---
 
-David scheduled his job interview for 10 AM on a Tuesday, which happened to fall during a Venus hour. He got the offer. When he told a friend about the timing, she rolled her eyes. "So now you're scheduling your life around planets?"
+Illustrative example: David scheduled his job interview for 10 AM on a Tuesday, which happened to fall during a Venus hour. He got the offer. When he told a friend about the timing, she rolled her eyes. "So now you're scheduling your life around planets?"
 
 He kept doing it anyway. Mercury hours for writing and emails. Jupiter hours for big-picture planning. Mars hours for workouts and difficult conversations. A month in, he had enough anecdotal evidence that he stopped telling people — not because it wasn't working, but because the results spoke for themselves.
 
@@ -34,29 +27,7 @@ He wasn't practicing magic. He was practicing **alignment.** And the ancient sys
 
 ## TL;DR
 
-Ten on a Tuesday. A Venus hour.
-He got the offer.
-His friend rolled her eyes.
-
-The sun comes up and the count starts over.
-Seven planets, twelve uneven slices of daylight,
-an order kept longer than any calendar we trust.
-
-Summer hours stretch. Winter hours shrink.
-The system measures daylight, not the clock.
-
-Mercury for the email that needs to land.
-Mars for the conversation you keep postponing.
-The Moon for listening instead of deciding.
-Venus for the words that have to stay kind.
-
-Not magic. Alignment.
-The current runs your way for an hour —
-you still have to paddle.
-
-Time isn't just linear.
-Each hour carries a different energy —
-and you can learn to work with it.
+Planetary hours divide each day from sunrise into twelve unequal slices, each ruled by one of the seven classical planets in Chaldean order — Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon. Each planet's hour suits different work: Mercury for writing, Mars for hard conversations, the Moon for listening, Venus for words that have to stay kind. The system measures daylight, not the clock, and it works as a framework for alignment, not magic — you still have to paddle.
 
 ---
 
@@ -67,7 +38,7 @@ The Hermetic principle — "as above, so below" — isn't poetry. It's a functio
 
 The system doesn't require belief in astrology. It requires willingness to experiment — to treat time not as a blank container into which any activity can be poured, but as a medium with its own texture and momentum.
 
-![](planetary-hours-magical-timing-en-01_cleanup.png)
+![A man at a desk with a laptop, checking the planetary hour on his phone](planetary-hours-magical-timing-en-01_cleanup.png)
 
 ### How Planetary Hours Actually Work
 A planetary "hour" isn't sixty minutes. It's one-twelfth of the time between sunrise and sunset (for day hours) or sunset and sunrise (for night hours). In summer, day hours are longer. In winter, they're shorter. **The system adjusts to the actual rhythm of daylight where you are.**
@@ -75,6 +46,29 @@ A planetary "hour" isn't sixty minutes. It's one-twelfth of the time between sun
 Each day begins at sunrise with the hour of the planet that rules that day. The sequence then follows the [Chaldean order](/astrology/astrology-101-sun-moon-rising/) — Saturn → Jupiter → Mars → Sun → Venus → Mercury → Moon — cycling continuously through day and night.
 
 You don't need to calculate this by hand. Apps like Hours, Planetary Times, and Time Nomad calculate your local planetary hours automatically. Enter your location, check the app, and you'll know which planet rules the current hour.
+
+---
+
+### How to Apply This Without Obsessing
+You don't need to schedule your entire life around planetary hours. Most people who use this system pick **one or two key activities** and time them deliberately. The rest of the day unfolds on its own.
+
+**The minimalist approach — three applications:**
+
+1. **Schedule your most important weekly task during its ideal hour.** Writing? Mercury. Presentation? Sun. Hard conversation? Mars. Strategy session? Jupiter. Pick one thing and experiment for two weeks.
+2. **Check the hour before big decisions.** Before you hit send on that email, before you walk into that meeting, before you have that conversation — glance at the current planetary hour. If it's aligned, proceed with confidence. If it's not, you can still proceed — but you'll do it with awareness.
+3. **Use the daily rhythm as a diagnostic.** If you consistently feel resistance during certain hours, check what planet is active. Are you trying to do Mercury work during a Moon hour? Mars work during a Venus hour? The friction may not be about the task. It may be about the timing.
+
+---
+
+For the next week, try this:
+
+* Download a planetary hours app (Hours, Planetary Times, or Time Nomad).
+* Check the current planetary hour three times a day — morning, midday, evening.
+* Note whether the energy of the hour matches what you're actually doing.
+* Experiment with scheduling one task during its aligned hour. Notice the difference.
+* If the same hour keeps catching your attention, note it — patterns that repeat carry the same signal as [repeating numbers](/astrology/repeating-numbers/).
+
+**The system doesn't require belief. It rewards experimentation.**
 
 ---
 
@@ -98,11 +92,11 @@ The Sun hour is when you are most radiant — when your presence carries weight 
 
 The Moon hour is when the rational mind softens and the felt sense sharpens. This is the hour for **listening inward:** meditation, journaling, dream recall, tarot pulls, anything that requires you to receive rather than project.
 
-**Best for:** [Intuition work](/tarot/7-signs-intuition/), emotional processing, connecting with family, rest, dream journaling, ritual.
+**Best for:** [Intuition work](/tarot/12-signs-intuition/), emotional processing, connecting with family, rest, dream journaling, ritual.
 
 **Avoid:** Major decisions that require sharp logic. The Moon hour favors feeling over analysis — save the spreadsheets for Mercury.
 
-![](planetary-hours-magical-timing-en-02_cleanup.png)
+![A man checking his phone at sunrise beneath an arc of planetary symbols](planetary-hours-magical-timing-en-02_cleanup.png)
 
 ### Hour of Mercury
 **Planetary energy:** Communication, intellect, learning, commerce, travel, technology.
@@ -157,28 +151,8 @@ The Saturn hour is when focus sharpens and distractions fade. This is the hour f
 
 **Avoid:** Launching new projects, creative brainstorming. Saturn wants you to finish, not begin.
 
-![](planetary-hours-magical-timing-en-03_cleanup.png)
+![A man working late at a desk under a lamp, with a ringed planet in the window](planetary-hours-magical-timing-en-03_cleanup.png)
 
-### How to Apply This Without Obsessing
-You don't need to schedule your entire life around planetary hours. Most people who use this system pick **one or two key activities** and time them deliberately. The rest of the day unfolds on its own.
-
-**The minimalist approach — three applications:**
-
-1. **Schedule your most important weekly task during its ideal hour.** Writing? Mercury. Presentation? Sun. Hard conversation? Mars. Strategy session? Jupiter. Pick one thing and experiment for two weeks.
-2. **Check the hour before big decisions.** Before you hit send on that email, before you walk into that meeting, before you have that conversation — glance at the current planetary hour. If it's aligned, proceed with confidence. If it's not, you can still proceed — but you'll do it with awareness.
-3. **Use the daily rhythm as a diagnostic.** If you consistently feel resistance during certain hours, check what planet is active. Are you trying to do Mercury work during a Moon hour? Mars work during a Venus hour? The friction may not be about the task. It may be about the timing.
-
----
-
-For the next week, try this:
-
-* Download a planetary hours app (Hours, Planetary Times, or Time Nomad).
-* Check the current planetary hour three times a day — morning, midday, evening.
-* Note whether the energy of the hour matches what you're actually doing.
-* Experiment with scheduling one task during its aligned hour. Notice the difference.
-* If the same hour keeps catching your attention, note it — patterns that repeat carry the same signal as [repeating numbers](/astrology/repeating-numbers/).
-
-**The system doesn't require belief. It rewards experimentation.**
 
 ---
 
@@ -187,19 +161,15 @@ You don't need much to work with planetary hours. One app and maybe one physical
 
 **A planetary hours app.** Hours (iOS) and Time Nomad (iOS/Android) are the two best options — clean interfaces, automatic local calculation, no esoteric clutter. Both are free with optional paid upgrades.
 
-**An astrology planner.** A physical weekly planner that shows moon phases, planetary ingresses, and void-of-course periods alongside your daily schedule. The Magic of I and Honeycomb planners are beautifully designed and built for this exact purpose. $30–$50, released annually.
+**An astrology planner.** A physical weekly planner that shows moon phases, planetary ingresses, and void-of-course periods alongside your daily schedule. The Magic of I and Honeycomb planners are beautifully designed and built for this exact purpose, released annually.
 
 **Planetary ritual candles.** If you want to deepen the practice, candles dressed with oils and herbs corresponding to each planet can anchor the ritual dimension of the hours. Available on Etsy from independent makers. A set of seven covers the full week.
 
-And when you're working with timing but still feeling stuck — when you know which action to take but can't seem to align the energy — a session with an astrologer or intuitive reader can help identify what's blocking the flow. Oranum screens every reader through a live demonstration reading. Refund policy: twenty-four hours. First session costs less than lunch.
+And when you're working with timing but still feeling stuck — when you know which action to take but can't seem to align the energy — a session with an astrologer or intuitive reader can help identify what's blocking the flow.
 
 ---
 
-David still schedules his interviews during Venus or Sun hours. He doesn't tell people anymore — not because he's embarrassed, but because the results are consistent enough that he doesn't need to convince anyone. His last performance review mentioned his "uncanny timing" in closing deals.
-
-He smiled. Didn't explain.
-
-"The planets aren't doing the work for me," he said. "They're just pointing to when the current is flowing in my direction. You still have to paddle. But paddling downstream is a lot easier than paddling up."
+The planets aren't doing the work for you. They're just pointing to when the current is flowing in your direction. You still have to paddle. But paddling downstream is a lot easier than paddling up.
 
 ---
 

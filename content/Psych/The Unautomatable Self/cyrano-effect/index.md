@@ -7,7 +7,7 @@ tags:
   - relationship patterns
 directory: "the-unautomatable-self"
 affiliateTopic: "love"
-summary: "More people are handing their conversations — their dates, their arguments, their love letters — to an AI to write for them. Psychologists have a name for what happens next, borrowed from a 19th-century play about a man who wooed a woman with someone else's words. The words land. The connection doesn't."
+summary: "More people hand their dating messages to AI. The Cyrano effect: the words land, the connection doesn't — and why trust collapses."
 pin_a: "You can outsource the words. You cannot outsource the person the words are supposed to reveal."
 pin_b: "The moment someone falls for a version of you that a machine wrote, they haven't fallen for you. They've fallen for a ghost you hired."
 ---
@@ -16,7 +16,7 @@ pin_b: "The moment someone falls for a version of you that a machine wrote, they
 
 ## TL;DR
 
-What we actually know is this: a growing number of people are using AI to write their dating messages, their difficult conversations, even their love letters. Researchers studying dating-app users have given this a name — the Cyrano effect, after the play about a man who won a woman's heart with words written by someone else. The short-term result is often good: the messages are better, more charming, less awkward. The long-term result is a problem the play already understood four centuries ago. The woman didn't fall for the words. She fell for the soul she believed produced them. When the authorship is revealed, what collapses isn't the text — it's the trust that there was ever a person behind it. Outsourcing your words doesn't make you a better partner. It makes you a smoother one, and those are not the same thing.
+The short version: a growing number of people are using AI to write their dating messages, their difficult conversations, even their love letters. Researchers studying dating-app users have given this a name — the Cyrano effect, after the play about a man who won a woman's heart with words written by someone else (Ante, 2026 — see References). The short-term result is often good: the messages are better, more charming, less awkward. The long-term result is a problem the play already understood over a century ago. The woman didn't fall for the words. She fell for the soul she believed produced them. When the authorship is revealed, what collapses isn't the text — it's the trust that there was ever a person behind it. Outsourcing your words doesn't make you a better partner. It makes you a smoother one, and those are not the same thing.
 
 ## A very old play, doing very new work
 
@@ -78,3 +78,9 @@ Send the awkward, specific, imperfect message. Let your actual voice, timing, an
 ---
 
 *More in this cluster: [Why Your AI Companion Feels Realer Than Your Ex](/psych/the-unautomatable-self/ai-companion-pseudo-intimacy/) · [The Shadow Self](/psych/shadow-work/carl-jung-shadow/) · [What an Algorithm Knows About You](/psych/the-unautomatable-self/algorithm-knows-your-pattern/) — same territory, different door.*
+
+---
+
+## References
+
+1. Ante, L. (2026). The Cyrano effect: LLM-assisted impression management and authenticity in online dating. *Telematics and Informatics, 108*, 102422. https://doi.org/10.1016/j.tele.2026.102422

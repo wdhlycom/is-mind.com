@@ -8,10 +8,13 @@ interface Props {
   aboutUrl: string;
   /** Current locale: 'zh' | 'es'. */
   lang: 'zh' | 'es';
+  /** FIX-S05: locale shells are noindexed; forwarded to BaseLayout, which
+      renders the robots meta (BaseLayout must accept this prop). */
+  noindex?: boolean;
 }
-const { title, description, aboutUrl, lang } = Astro.props;
+const { title, description, aboutUrl, lang, noindex = false } = Astro.props;
 ---
-<BaseLayout title={title} description={description} bodyClass="dc-page" lang={lang}>
+<BaseLayout title={title} description={description} bodyClass="dc-page" lang={lang} noindex={noindex}>
   <style is:global>
     @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap');
 
@@ -71,7 +74,6 @@ const { title, description, aboutUrl, lang } = Astro.props;
 
       <div class="dc-lang-row">
         <a class="dc-lang" href="/">English</a>
-        <a class="dc-lang" href="/es/">Español</a>
       </div>
     </div>
   </div>

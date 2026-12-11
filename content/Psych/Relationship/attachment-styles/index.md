@@ -1,5 +1,5 @@
 ---
-title: "Attachment Styles: The 4 Ways We Love (and Why They Explain Everything)"
+title: "Attachment Styles: The 4 Ways We Love"
 author: "Sage Mercer"
 date: "2026-08-25"
 tags:
@@ -7,7 +7,7 @@ tags:
   - relationship patterns
   - attachment styles
 directory: "relationship-dynamics"
-summary: "Why do you chase, flee, or stay calm in love? Attachment theory — one of the most studied ideas in relationship psychology — says the answer was written in your earliest relationships. Here are the four attachment styles, how to spot your own, the situational shifts, and the surprising good news: your style isn't a life sentence. It's a starting point you can change."
+summary: "Secure, anxious, avoidant, disorganized — the four attachment styles, how to spot yours, and how earned security actually works."
 pin_a: "You're not 'too sensitive.' You just learned to love a certain way — and you can learn another."
 pin_b: "The way you love isn't random. It's a map drawn in childhood. Here's how to read it."
 ---

@@ -5,12 +5,18 @@ date: "2026-08-05"
 tags:
   - astrology basics
 directory: /astrology/
-summary: "Your sun sign is what you show. Your moon sign is what you feel. Your rising sign is what people see before you say a word — and it's the difference between reading your horoscope and actually understanding your chart. Astrology can feel like a maze of planets, houses, and aspects, but the whole system hangs on a few simple ideas. This is the map that makes sense of it all: the zodiac, the three signs that matter most, and how to start reading your own birth chart tonight."
+summary: "Sun, Moon and Rising signs explained: what each means, how to find yours, and how to read your own chart tonight — with an honest note on the Forer effect."
 pin_a: "Your sun sign is a headline. Your whole chart is the article."
 pin_b: "Two people can share a sun sign and be completely different people — here's why."
 ---
 
 > Your sun sign is a headline. Your whole chart is the article.
+
+## TL;DR
+
+Three signs do most of the work in a birth chart: your Sun (core identity), your Moon (inner needs) and your Rising (first impression). This guide covers the twelve signs, what each of the three personal signs means, the rest of the chart in brief — planets and houses — and an honest note on the Forer effect, so you can use astrology as a language for noticing yourself rather than a way to predict the future.
+
+---
 
 ## What you actually need to know
 
@@ -125,11 +131,11 @@ Astrology — like the chakra system or the enneagram — is a **diagnostic fram
 
 **A birth chart calculator.** The free ones (Astro.com, Cafe Astrology) give you your full chart instantly. Start there — no paid apps needed yet.
 
-**An astrology planner.** A physical weekly planner showing moon phases and planetary ingresses makes the sky visible in daily life. The Magic of I and Honeycomb planners are the gold standard — beautifully made, $30–$50, released yearly. If you want the timing side without buying anything, our [planetary hours and magical timing](/astrology/planetary-hours-magical-timing/) guide explains it in plain terms.
+**An astrology planner.** A physical weekly planner showing moon phases and planetary ingresses makes the sky visible in daily life. The Magic of I and Honeycomb planners are the gold standard — beautifully made and released yearly. If you want the timing side without buying anything, our [planetary hours and magical timing](/astrology/planetary-hours-magical-timing/) guide explains it in plain terms.
 
 **A trusted reference.** *The Only Astrology Book You'll Ever Need* (Joanna Martine Woolfolk) covers signs, planets, houses, and aspects in plain English.
 
-And when you want to understand how the transits are touching *your* chart right now — not a generic horoscope, but your own sky — a session with a professional astrologer is worth it. <a href="https://wmorajmp.com/?pageName=home&siteId=oranum&subSiteId=astrology&prm[topic]=Live&prm[psid]=HuMaster&prm[pstool]=606_1&prm[psprogram]=revs&prm[campaign_id]=&subAffId=" target="_blank" rel="sponsored nofollow noopener">Oranum</a> screens every reader through a live demonstration reading before they take clients, and refunds within twenty-four hours if a session doesn't land. Treat a reader's input as one interpretation of your chart, alongside your own — data, not direction.
+And when you want to understand how the transits are touching *your* chart right now — not a generic horoscope, but your own sky — a session with a professional astrologer is worth it. <a href="https://wmorajmp.com/?pageName=home&siteId=oranum&subSiteId=astrology&prm[topic]=Live&prm[psid]=HuMaster&prm[pstool]=606_1&prm[psprogram]=revs&prm[campaign_id]=&subAffId=" target="_blank" rel="sponsored nofollow noopener">Oranum</a> screens every reader through a live demonstration reading before they take clients. Treat a reader's input as one interpretation of your chart, alongside your own — data, not direction.
 
 ---
 

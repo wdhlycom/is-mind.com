@@ -6,11 +6,7 @@ tags:
   - relationship patterns
 directory: /reviews/
 affiliateTopic: "love"
-summary: "She met someone and felt nothing dramatic — no lightning bolt, no love-at-first-sight
-  movie moment. Just a quiet sense of rightness she almost talked herself out of because it
-  didn't match the script in her head. The soulmate mythology has done more damage than good —
-  convincing us that the real thing should feel like a storm. It doesn't. It feels like coming
-  home. Here are eight signs that are actually reliable."
+summary: "8 signs you've met your soulmate — calm over chaos, no performance, conflict that stays about the conflict. The quiet kind of love."
 pin_a: "A soulmate doesn't feel like lightning. It feels like coming home."
 pin_b: "What if you've already met them — and just didn't recognize what you were looking at?"
 ---
@@ -23,7 +19,7 @@ pin_b: "What if you've already met them — and just didn't recognize what you w
 
 ---
 
-She called me three weeks into a new relationship, panicked. "I don't think this is it," she said. "There's no spark. No drama. No can't-eat-can't-sleep obsession. I think maybe we're just... friends."
+Illustrative example: she called me three weeks into a new relationship, panicked. "I don't think this is it," she said. "There's no spark. No drama. No can't-eat-can't-sleep obsession. I think maybe we're just... friends."
 
 I asked her how she felt when she was with him.
 
@@ -35,7 +31,7 @@ She paused.
 
 She'd been in relationships that felt like storms — the highs so high, the lows so low, the constant adrenaline of never knowing where she stood. She'd mistaken chaos for chemistry for so long that peace felt like a lack of feeling. It took her another month to accept that what she was experiencing wasn't the absence of passion. It was the presence of safety. And safety, it turns out, is what love actually feels like when it's real.
 
-![](day15-soulmate-signs-01.png)
+![A woman on a sofa at night, on the phone, captioned 'calm, safe, like I don't have to perform'](day15-soulmate-signs-01.png)
 
 ## The soulmate myth is hurting people
 
@@ -61,7 +57,7 @@ Anxiety in relationships is often mistaken for chemistry. Your heart races. You 
 
 If being with someone makes your nervous system settle instead of spike, pay attention. **Your body knows the difference between excitement and safety, even if your brain has confused the two.**
 
-![](day15-soulmate-signs-02.png)
+![Two hands reaching for each other across a kitchen table, captioned 'it feels like coming home'](day15-soulmate-signs-02.png)
 
 ### Sign #2: You don't have to perform
 
@@ -89,15 +85,11 @@ The right person doesn't try to fix you. But their presence makes you want to be
 
 Most people blur these two. There's a difference between someone who accepts you completely and someone who makes you complacent. The right person does both: they make you feel completely accepted *and* they make you want to grow. Not because you're not enough. Because you're inspired.
 
-![](day15-soulmate-signs-03.png)
+![A woman sitting on a bathroom floor while a man stands in the doorway behind her](day15-soulmate-signs-03.png)
 
 ### Sign #5: Your intuition is quiet around them
 
-If you're constantly scanning for red flags, analyzing their texts, decoding their silences — your intuition isn't warning you. It's exhausted. Real connection doesn't require constant vigilance.
-
-Your intuition speaks clearest when it's *not* shouting. If you find yourself having to override gut feelings repeatedly with someone, the gut feelings aren't the problem. **The relationship is.**
-
-Conversely, if your intuition goes quiet around someone — not because you're ignoring it, but because there's nothing to flag — that's significant. Your nervous system has decided it's safe. If you want the longer version of how that signal works, read [The Science of Intuition: Why Your Gut Knows Before You Do](/tarot/science-of-intuition/).
+If you're constantly scanning for red flags, analyzing their texts, decoding their silences — your intuition isn't warning you. It's exhausted. Real connection doesn't require constant vigilance. If you want the longer version of how that signal works, read [The Science of Intuition: Why Your Gut Knows Before You Do](/tarot/science-of-intuition/).
 
 ---
 
@@ -135,13 +127,13 @@ The answers are usually more honest than the story you've been telling yourself.
 
 Sometimes you're too close to your own relationship to see it clearly. You need someone outside the dynamic — someone who can look at the patterns without being tangled in the emotions.
 
-A skilled reader can help you identify what's really happening between you and someone else — what's connection, what's projection, what's fear. If you want that outside read, <a href="https://wmorajmp.com/?pageName=home&siteId=oranum&subSiteId=love&prm[psid]=HuMaster&prm[pstool]=606_1&prm[topic]=Live&prm[psprogram]=revs&prm[campaign_id]=&subAffId=" target="_blank" rel="sponsored nofollow noopener">Oranum</a> screens every reader through a live demonstration before they take clients, with a 24-hour no-questions refund and no subscription. Or <a href="https://psychicoz.com/psychics/love-relationship-psychic-readers?a_aid=3b186vp94x73d&a_bid=5dd1df23" target="_blank" rel="sponsored nofollow noopener">browse love and relationship readers on PsychicOz</a> for another angle.
+A skilled reader can help you identify what's really happening between you and someone else — what's connection, what's projection, what's fear. If you want that outside read, <a href="https://wmorajmp.com/?pageName=home&siteId=oranum&subSiteId=love&prm[psid]=HuMaster&prm[pstool]=606_1&prm[topic]=Live&prm[psprogram]=revs&prm[campaign_id]=&subAffId=" target="_blank" rel="sponsored nofollow noopener">Oranum</a> lets you watch readers work live before you pay anything, and refunds are handled case by case rather than automatically — check the current policy before booking. Or <a href="https://psychicoz.com/psychics/love-relationship-psychic-readers?a_aid=3b186vp94x73d&a_bid=5dd1df23" target="_blank" rel="sponsored nofollow noopener">browse love and relationship readers on PsychicOz</a> for another angle.
 
 **Ask about the dynamic** — not "are they the one," but "what energy are we actually creating together?" A reader is not a therapist; if you're untangling attachment wounds or the aftermath of a manipulative relationship, that's a job for a licensed professional.
 
 ---
 
-She stayed with him. Married him three years later. Told me once, at the wedding, that the moment she knew was the night she got food poisoning and threw up in his bathroom while he held her hair back, and she didn't feel even slightly embarrassed.
+In that same illustrative example, she stayed with him. Married him three years later. Told me once, at the wedding, that the moment she knew was the night she got food poisoning and threw up in his bathroom while he held her hair back, and she didn't feel even slightly embarrassed.
 
 "That's not romantic," I said.
 

@@ -2,9 +2,8 @@
 title: "Privacy Policy & Affiliate Disclosure"
 date: 2026-06-20T09:19:05+08:00
 draft: false
+description: "What data is-mind.com collects, how cookies and affiliate links work, and how to contact us about privacy."
 ---
-
-# Privacy Policy & Affiliate Disclosure
 
 ## Privacy Policy
 

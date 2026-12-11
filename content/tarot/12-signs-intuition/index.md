@@ -6,18 +6,18 @@ tags:
   - intuition
   - carl jung
 directory: /tarot/
-summary: "What if those random gut feelings and sudden certainties aren't random at all? Your body knows things before your mind catches up — and modern neuroscience is finally catching on. From Carl Jung's 'perception via the unconscious' to the hundred million neurons in your gut, here are twelve unmistakable signals your intuition is trying to send you — seven in your mind and behavior, five in your body. How many have you been ignoring?"
+summary: "Twelve signals your intuition is speaking — seven in mind and behavior, five in the body — what each one feels like, and how to tell it from anxiety."
 pin_a: "Your intuition isn't a whisper — it's a language you learned before words."
 pin_b: "Ever ignored a gut feeling and later wished you hadn't?"
 ---
 
 > Your intuition isn't a whisper — it's a language you learned before words, and forgot how to speak.
 
-![](illustration-01-three-intelligences.png)
+![A diagram titled 'Three intelligences, one body,' comparing the mind, the gut and the heart](illustration-01-three-intelligences.png)
 
 ---
 
-A friend of mine is thirty-four, a project manager, great at her job. She could not make a single decision without calling three people first.
+Illustrative example: A friend of mine is thirty-four, a project manager, great at her job. She could not make a single decision without calling three people first.
 
 Not because she was weak. Because every time she trusted her own read — on a person, a job offer, a relationship — something inside her said *no* so quietly she talked herself out of listening. Weeks later, the thing she'd sensed would go wrong, went wrong. She started wondering if she was losing her mind.
 
@@ -29,22 +29,7 @@ Most of us were raised to override this stuff. Logic wins, feelings are flimsy, 
 
 ## TL;DR
 
-A stomach drops before the phone rings.
-A throat closes around a half-truth.
-A fox on the road — third time this month.
-A dream of water and a locked basement door.
-
-The body already ran the numbers.
-It hands you the answer as weather —
-a tightness, a warmth, a breath gone shallow.
-Shoulders rise around one decision, release around another.
-
-The mind arrives later, calls it coincidence.
-The heart was early by six seconds.
-The gut held the verdict the whole time.
-
-Twelve signals. One message underneath:
-you knew before you knew.
+Twelve signals your intuition is speaking — seven in your mind and behavior, five in your body. The mental ones: answers arriving when you stop looking, a stranger feeling familiar, a symbol that keeps appearing, a dream that lingers, a decision that feels light, a thought that won't leave. The bodily ones: a tightening throat, tense shoulders, a dropping stomach, a shifting heart rate, shallow breath. The key distinction: intuition arrives once and settles; anxiety loops and escalates.
 
 ---
 
@@ -99,7 +84,7 @@ When a choice lines up with your values, the brain doesn't resist it. The lightn
 
 A recurring impulse — an idea, a person, a direction — returns no matter how many times you dismiss it, because the message hasn't been received yet. What we refuse to see in ourselves, we tend to meet as fate. And honestly? Most people don't fail to notice this signal. **They notice it and choose not to act.** That's the harder habit to break — not the noticing, but the trusting.
 
-![](illustration-03-fox-pattern.png)
+![A fox under a crescent moon at night, illustrating a repeating pattern](illustration-03-fox-pattern.png)
 
 ### 8. Your throat tightens when something isn't right
 
@@ -159,23 +144,19 @@ Twelve signals, each with its own signature: a reaction before the thought, an a
 
 ## When you notice the signal but can't read the message
 
-Recognizing the signals is step one. **Interpreting them is where it gets harder** — because you're standing too close to your own patterns to see them clearly. Sometimes a second pair of eyes is all it takes. <a href="https://wmorajmp.com/?pageName=home&siteId=oranum&subSiteId=tarot&prm[psid]=HuMaster&prm[pstool]=606_1&prm[topic]=Live&prm[psprogram]=revs&prm[campaign_id]=&subAffId=" target="_blank" rel="sponsored nofollow noopener">Oranum</a> screens every psychic through a live demonstration reading before they take paid sessions. If the reading doesn't feel right, you can ask for your money back within twenty-four hours. A first session costs less than lunch, and there's no subscription or commitment.
+Recognizing the signals is step one. **Interpreting them is where it gets harder** — because you're standing too close to your own patterns to see them clearly. Sometimes a second pair of eyes is all it takes. <a href="https://wmorajmp.com/?pageName=home&siteId=oranum&subSiteId=tarot&prm[psid]=HuMaster&prm[pstool]=606_1&prm[topic]=Live&prm[psprogram]=revs&prm[campaign_id]=&subAffId=" target="_blank" rel="sponsored nofollow noopener">Oranum</a> screens every psychic through a live demonstration reading before they take paid sessions.
 
-**Try it once.** At worst, you'll learn something about how your own signals work — and that alone is worth the price of a sandwich.
+**Try it once.** At worst, you'll learn something about how your own signals work — and that alone is worth the experiment.
 
 ---
 
-![](A_dimly_lit_bedroom_at_dawn.png)
+![A woman writing in a notebook on her bed at dawn, with a fox leaping across the wall](A_dimly_lit_bedroom_at_dawn.png)
 
 Back to my friend, the project manager.
 
 She started keeping a notebook on her nightstand. Not a journal — just scraps. *Dream: water, basement, locked door. Saw a fox on the way to work — third time this month.* Two weeks in, patterns she'd been too busy to notice surfaced on their own.
 
 She didn't turn psychic. **She turned into someone who listens before her body has to yell.**
-
-The relationship she was in when this started? She left it six months later — not because a tarot card told her to, but because she finally heard what her own body had been saying for years.
-
-She's fine now. Better than fine. She trusts herself.
 
 ---
 

@@ -9,7 +9,7 @@ tags:
   - self-determination
 directory: "book-insights"
 affiliateTopic: "career"
-summary: "Alfred Adler's separation of tasks is the most underrated concept in popular psychology. It doesn't give you a new technique—it gives you a way to tell whose problem is whose, which is most of the work."
+summary: "Alfred Adler's separation of tasks: whose problem is whose — and why carrying other people's feelings is most of your stress."
 pin_a: "Other people's opinions are their business. How you live is yours."
 pin_b: "Most of your stress isn't yours. It belongs to someone else—you're just carrying it for them."
 ---
@@ -20,6 +20,8 @@ pin_b: "Most of your stress isn't yours. It belongs to someone else—you're jus
 
 Here's the idea that keeps paying rent in my head: a large slice of everyday stress isn't a reaction to a real problem, it's a reaction to someone else's problem that we've quietly taken on as ours. Alfred Adler called this the **separation of tasks**—the simple test that whoever lives with the consequences of a decision owns the emotional bill. The reason it lands hard is that most of us were taught the opposite: that being a good person means carrying the feelings of everyone around us. It doesn't. Caring about someone and being responsible for their feelings are two different things, and Adler's framework is mostly a request to notice the difference.
 
+**[Buy *The Courage to Be Disliked* by Ichiro Kishimi and Fumitake Koga on Amazon](https://www.amazon.com/s?k=The+Courage+to+Be+Disliked+Ichiro+Kishimi+Fumitake+Koga)**
+
 ## What exactly is separation of tasks?
 
 Adler believed that a surprising amount of our misery comes from a simple confusion: we can't tell whose problem is whose.
@@ -28,7 +30,7 @@ The test is straightforward: **whoever lives with the consequences owns the task
 
 This blurring happens everywhere. A friend borrows money and never brings up repayment. A partner is in a bad mood, and we immediately feel responsible for fixing it. A colleague gives one-word replies to your email and you spend two hours rewriting yourself into a knot. These situations look different, but underneath they're the same pattern: **we're paying for someone else's bill.**
 
-![](2026-06-23-courage-to-be-disliked-01.png)
+![A woman walking away from a heavy suitcase labelled with other people's expectations, captioned 'not your luggage'](2026-06-23-courage-to-be-disliked-01.png)
 
 One way to make this concrete: write down the situation that's bothering you. Next to it, write the name of the person whose life will be most directly changed by what happens next. If it isn't you, the situation is informational for you at most. You can choose to care about it, you just can't be *responsible* for it.
 
@@ -51,7 +53,7 @@ If someone is angry at us, that's how they've chosen to respond. We can be polit
 
 The discomfort usually comes from one of three places. The first is a fear that drawing lines will make us cold, selfish, "like our difficult parent." But Adler's frame is the opposite of cold: a person who constantly manages other people's feelings isn't being warmer, they're being more afraid. The second is a worry that we won't be loved if we stop over-functioning. Sometimes that's true—and Adler would say that's information, not a reason to keep going. The third is the worry that we're abandoning people. Which is a fair concern, and worth taking seriously. The next section is for that.
 
-![](2026-06-23-courage-to-be-disliked-02.png)
+![A woman raising a hand to set a boundary with two older people at a table, captioned 'this decision is mine'](2026-06-23-courage-to-be-disliked-02.png)
 
 There's also a useful counter-question worth asking: *is the person whose feelings I'm managing actually asking me to manage them?* Most of the time, the answer is no. We're modeling their inner state and adjusting ourselves in advance. That modeling can be generous, but it isn't required—and if you're interested in the long, slow process of why some of us become wired to do it, [the same machinery shows up in attachment patterns too](/psych/book-insights/attached/).
 
@@ -74,9 +76,9 @@ Someone hasn't replied to your message. Don't immediately run the script: "What 
 
 Take something bigger. Parents pushing you to get married. You can hear them out, say "I know you worry, but this decision is mine," and leave it there. No arguing. No proving. **All you're doing is refusing to carry their anxiety on your own shoulders.** That's not coldness. That's accountability—for the one line you can actually draw.
 
-![](2026-06-23-courage-to-be-disliked-03.png)
+![A woman in an armchair letting go of her phone, captioned 'let it go'](2026-06-23-courage-to-be-disliked-03.png)
 
-A real decision most people face at least once: career. If you picked a field your family disapproves of, you'll get the same script from somewhere—*when are you going to do something real?*—forever. The cheap move is to absorb that script and let it steer. The honest move is to notice that you live with the 8 a.m. and the 10 p.m. and the slow Tuesday; the people asking don't. If you want a sounding board for the actual decision, outside opinions can help, but the choice itself remains yours. For readers who want a structured reflection on a career path or a crossroad, the <a href="https://bargestech.go2cloud.org/aff_c?offer_id=191&aff_id=2559&url_id=90" target="_blank" rel="sponsored nofollow noopener">Kasamba career and life-path category</a> collects live advisors who work in this exact territory. Use them as a mirror, not a verdict.
+A real decision most people face at least once: career. If you picked a field your family disapproves of, you'll get the same script from somewhere—*when are you going to do something real?*—forever. The cheap move is to absorb that script and let it steer. The honest move is to notice that you live with the 8 a.m. and the 10 p.m. and the slow Tuesday; the people asking don't. If you want a structured reflection on the patterns behind the choice — why you keep carrying other people's expectations — our [shadow work guide](/psych/shadow-work/shadow-work-guide/) walks through ten questions for exactly that.
 
 A useful daily check-in: at the end of the day, write down one moment you felt responsible for something that wasn't really yours. You don't have to fix it. Just label it. Over a few weeks, the same patterns usually show up—and that's the start of being able to choose differently.
 

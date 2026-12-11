@@ -9,7 +9,7 @@ tags:
   - book insights
 directory: "relationship-dynamics"
 affiliateTopic: "love"
-summary: "Gaslighting doesn't start with obvious lies. It starts with small denials that make you doubt your own memory. This article breaks down the mechanics of manipulation and what to do when you recognize it."
+summary: "Gaslighting starts with small denials that make you doubt your own memory. The 12 phrases, the mechanics, and how to rebuild trust in yourself."
 pin_a: "The scariest part of gaslighting isn't that you start believing their lies. It's that you stop believing your own memory."
 pin_b: "If you've caught yourself saying 'maybe I'm remembering it wrong' more often lately, read this."
 ---
@@ -30,7 +30,7 @@ Real-world gaslighting is subtler. Nobody says "the lights aren't dimmer." Inste
 
 One or two instances could be memory differences. But when it's a pattern, the person on the receiving end starts relying on the manipulator's version to construct their own reality. **That's the core of gaslighting: one person's perception gets systematically overwritten by another person's narrative.**
 
-![](2026-07-04-gaslighting-01.png)
+![A woman reaching toward a dimming wall lamp, captioned 'the lights haven't changed'](2026-07-04-gaslighting-01.png)
 
 ## What are the common gaslighting tactics?
 
@@ -40,7 +40,7 @@ There are several variations beyond flat denial.
 
 **Rewriting history.** They replace what happened with a completely different story. "I was trying to help you — don't you remember?" After enough repetitions, you genuinely can't recall what the original intention was.
 
-**Triangulation.** They bring in a third party to reinforce their version. "Even Sarah thinks you're overreacting." This doubles the isolation — now it's not just one person invalidating your experience.
+**Triangulation.** They bring in a third party to reinforce their version. "Even our friends think you're overreacting." This doubles the isolation — now it's not just one person invalidating your experience.
 
 **Moving the goalposts.** Each time you ask for accountability, the standard shifts. You bring proof, and the conversation becomes about your tone. You match their tone, and the conversation becomes about timing. You can win the moment and still lose the argument.
 
@@ -92,7 +92,7 @@ The phrases below are the ones that, when they start clustering, tell you the re
 
 One phrase is a bad day. Three in a week is a method. Twelve of them in rotation is a system — and you are not the one running it.
 
-![](2026-07-04-gaslighting-02.png)
+![A woman at a desk studying a handwritten note, captioned 'you're remembering it wrong'](2026-07-04-gaslighting-02.png)
 
 ## How do you know if you're being gaslit?
 
@@ -102,7 +102,7 @@ Are you saying "maybe I remembered wrong" more than you used to? Do you spend ho
 
 **If your trust in your own perception has been steadily declining inside a specific relationship — that's the signal.** Healthy relationships don't make you doubt your own mind.
 
-![](2026-07-04-gaslighting-03.png)
+![A woman on a sofa staring at her phone as framed pictures float overhead](2026-07-04-gaslighting-03.png)
 
 ## What do you do once you recognize gaslighting?
 
@@ -118,13 +118,13 @@ There's also a quieter cognitive layer. In *Thinking, Fast and Slow*, Daniel Kah
 
 The deepest damage gaslighting inflicts isn't making you believe the lies. **It's making you stop believing yourself.** Recovery isn't about proving the manipulator wrong. It's about rebuilding your relationship with your own perception.
 
-## The machine version
+## The machine version — an analogy, not the same thing
 
-There's a new player in this game, and it's worth a minute, because it wears the same costume with none of the tells.
+There's a new player in this game, and it's worth a minute, because it wears the same costume with none of the tells. What follows is an analogy: an algorithm is not a person, and curation is not gaslighting — but the parallel is useful, because the defense is the same.
 
 An algorithm doesn't have to lie to rewrite your reality. It just curates it. It decides what you see, in what order, and what you never see at all. Feed enough of your attention into that loop and a strange thing happens: your "consensus" stops coming from the people around you and starts coming from a ranking system you never chose. What gets amplified feels like what everyone thinks. What gets buried starts to feel like it never happened.
 
-Sound familiar? **That's gaslighting's core mechanism — one perception overwritten by a narrative it never agreed to — running quietly at the scale of your whole information diet.** Nobody is gaslighting you personally. That's what makes it hard to notice. The denial isn't "you're remembering wrong." It's "this is what everyone's talking about," and the machinery decides who "everyone" is.
+Sound familiar? **That echoes gaslighting's core mechanism — one perception overwritten by a narrative it never agreed to — running quietly at the scale of your whole information diet.** Nobody is gaslighting you personally. That's what makes it hard to notice. The denial isn't "you're remembering wrong." It's "this is what everyone's talking about," and the machinery decides who "everyone" is.
 
 The defense is the same as the human version: **rebuild an external reference point the loop can't edit.** Talk to a person who isn't behind a ranking. Write down what actually happened, where the algorithm can't touch it. The goal was never to win the argument with the machine. It's to keep your own version of events from being quietly replaced.
 

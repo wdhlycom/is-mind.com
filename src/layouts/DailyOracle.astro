@@ -1,7 +1,10 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-interface Props { title: string; summary?: string; }
-const { title, summary } = Astro.props;
+import { render } from 'astro:content';
+import type { CollectionEntry } from 'astro:content';
+interface Props { title: string; summary?: string; entry?: CollectionEntry<'pages'>; }
+const { title, summary, entry } = Astro.props;
+const { Content } = entry ? await render(entry) : { Content: null };
 
 // Optional AI backend. If ORACLE_AI_ENDPOINT is set (a serverless relay you control),
 // the reading is generated server-side with the user's own words woven in. If it is
@@ -322,6 +325,7 @@ const AI_ENDPOINT = (import.meta.env.ORACLE_AI_ENDPOINT as string) || '';
     <div class="dc-inner">
       <h1 class="dc-title">Daily Oracle</h1>
       <p class="dc-sub">Still your mind, hold a question, and let a single card mirror the energy moving through you today — then read its deeper psychological reflection.</p>
+      {Content && <div class="dc-intro"><Content /></div>}
 
       <!-- Step dots -->
       <div class="dc-progress" id="dcProgress">
@@ -435,7 +439,8 @@ const AI_ENDPOINT = (import.meta.env.ORACLE_AI_ENDPOINT as string) || '';
 
           <div class="dc-divider"></div>
           <p class="dc-cta">
-            Want more? <a href="/reviews/">See every game and our handpicked toolkits</a> — the others all speak the same inner language.
+            New to tarot? Start with <a href="/tarot/tarot-for-beginners/">Tarot for Beginners</a> — or
+            <a href="/reviews/">see every game and our handpicked toolkits</a>.
           </p>
         </div>
       </div>

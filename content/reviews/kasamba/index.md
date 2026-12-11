@@ -7,7 +7,7 @@ tags:
   - kasamba
   - platform review
 directory: /reviews/
-summary: "Kasamba has run since 1999 on text, phone, and email — not live video. Its edge is depth: readers who've spent twenty years on love, past lives, and karmic ties. Every new advisor gives you three free minutes to audition. Here is what it is, what it costs, what it does well, and where it stops short."
+summary: "Kasamba review (2026): founded 1999, text / phone / email readings, 3 free minutes per new advisor — pricing, vetting and honest downsides."
 pin_a: "A stage shows you a performer. A quiet room shows you who's actually listening."
 pin_b: "Three free minutes with each new advisor isn't a gift. It's the difference between guessing and knowing."
 ---
@@ -22,7 +22,9 @@ Here's what it is, what it costs, what a session actually feels like, and where 
 
 ## TL;DR
 
-Here's my honest read: Kasamba is one of the longest-running online psychic platforms in the world, founded in 1999, and one of the longest-running text-and-phone platforms (founded 1999). It does three things well: it specializes in love, soulmates, and karmic work; it has a long bench of advisors with years—sometimes decades—of public track records; and it offers a genuinely useful try-before-you-buy mechanic in three free minutes with every new advisor. The trade-offs are real: no live video, top-tier readers are pricey ($20–$30/min is normal), and the satisfaction guarantee is limited to your first session. If your question is the kind that wants time to unfold rather than a quick show, Kasamba is in a different category from most platforms. If you want face-to-face energy and a free live preview, [Oranum](/reviews/oranum/) is the better fit.
+Here's my honest read: Kasamba is one of the longest-running online psychic platforms in the world (founded 1999), and one of the longest-running text-and-phone platforms. It does three things well: it specializes in love, soulmates, and karmic work; it has a long bench of advisors with years—sometimes decades—of public track records; and it offers a genuinely useful try-before-you-buy mechanic in three free minutes with every new advisor. The trade-offs are real: no live video, top-tier readers are pricey (up to about $35/min), and the satisfaction guarantee is limited to your first session. If your question is the kind that wants time to unfold rather than a quick show, Kasamba is in a different category from most platforms. If you want face-to-face energy and a free live preview, [Oranum](/reviews/oranum/) is the better fit.
+
+**[Visit Kasamba →](https://bargestech.go2cloud.org/aff_c?offer_id=191&aff_id=2559)**
 
 ## What Kasamba is
 
@@ -49,9 +51,9 @@ You don't need the terms. Walk in through Love, Career, or Family, and match you
 
 This is what lets Kasamba call itself "established" without flinching.
 
-**A real screen.** Advisors go through multiple rounds of assessment and ability verification, running since 1999. One third-party review notes a $50 entry fee for applicants — a small economic wall that alone filters out the casual.
+**A real screen.** Advisors go through multiple rounds of assessment and ability verification, running since 1999.
 
-**A traceable track record.** Many readers show ten, fifteen, even twenty-plus years on the platform, with thousands of verified reviews. Top advisors display tens of thousands of readings and join dates back to 2004–2014. Long public history is harder to fake than a headshot.
+**A traceable track record.** Many readers show ten, fifteen, even twenty-plus years on the platform, with thousands of verified reviews. Long public history is harder to fake than a headshot.
 
 **Transparent pages.** Every advisor profile shows rating, specialty, join year, and feedback — the information you need before you spend.
 
@@ -87,25 +89,25 @@ A first-time session on Kasamba has a few predictable beats. Knowing the rhythm 
 
 ## What it costs
 
-Pay by the minute, priced by each advisor — so the range is wide:
+Pay by the minute, priced by each advisor — so the range is wide. Prices checked Dec 2026 — verify on Kasamba before booking, as rates change per advisor.
 
 | Method | Typical range |
 |--------|---------------|
-| Chat | ~$1.99–4.99/min (top readers to $34.99) |
-| Phone | ~$1.99–39.99/min |
+| Chat | ~$1.99–4.99/min (median $4.99) |
+| Phone | often higher than chat — median ~$9.99/min |
 | New/entry advisors | often $0.99–1.99/min to build rep |
-| Top/specialty | $20–30+/min |
+| Top/specialty readers | up to ~$39.99/min |
 
-New-user offers stack on top: three free minutes with each new advisor, a first-order discount (commonly 50% off the first paid reading; some promos say 15%), and occasional "deposit $10 to access free minutes with up to three advisors." All low-threshold ways to test the water.
+New-user offers stack on top: three free minutes with each new advisor, a first-order discount, and occasional "deposit $10 to access free minutes with up to three advisors." New-user offers change often — check the current offer on Kasamba before your first session. All low-threshold ways to test the water.
 
 **A satisfaction backstop.** If a session disappoints, Kasamba offers up to $50 in credit to retry another advisor. That's more reassuring than platforms with no refund at all — but note it usually covers only your **first** reading. Choose advisor number one with care.
 
-A practical budget tip: most users find their best long-term reader in the $4–$8/min range after their first few auditions. The $20+/min specialists are worth it for one important question, not for general use. The platform is designed to let you climb the price ladder over time, not to live at the top.
+A practical budget tip: most users find their best long-term reader in the $2–$5/min range after their first few auditions. The top-priced specialists are worth it for one important question, not for general use. The platform is designed to let you climb the price ladder over time, not to live at the top.
 
 ## The honest edges
 
 - **No video.** If you need to see a face and read the energy in a room, this isn't the tool.
-- **Top advisors are pricey.** $20–30+ per minute is real money. Use the free minutes to screen before you pick a tier.
+- **Top advisors are pricey.** Up to ~$35 per minute is real money. Use the free minutes to screen before you pick a tier.
 - **Five-star ratings are dense — read the text.** With so many high scores, the star alone won't separate "excellent" from "fine." Read the written reviews.
 - **The guarantee is first-order only.** Pick your first advisor thoughtfully; the safety net shrinks after.
 - **No appointment scheduling.** Most sessions are "online now, chat now." If you need a fixed time, plan around availability.
@@ -116,7 +118,7 @@ A practical budget tip: most users find their best long-term reader in the $4–
 
 **You'll probably like it if** you're wrestling with love, soulmates, past lives, or karmic ties and want a reader who specializes there; if you prefer text, phone, or email over being on camera; if you want to audition several advisors cheaply; if you value seniority, long track records, and transparent ratings; or if you're often on a phone and want the app to just work.
 
-**It's probably not your fit if** you strongly need live video (see [Oranum](/reviews/oranum/)); if you expect unconditional, full refunds (Kasamba's guarantee is first-order); or if you'd treat a reading as your only source for a medical, investment, or legal decision.
+**It's probably not your fit if** you strongly need live video; if you expect unconditional, full refunds (Kasamba's guarantee is first-order); or if you'd treat a reading as your only source for a medical, investment, or legal decision.
 
 ## FAQ
 
@@ -130,7 +132,7 @@ The honest answer: that's not something a platform review can settle. What we ca
 The iOS and Android apps are functional, not flashy. They handle chat, calls, and account management smoothly. The browser version is more comfortable for long sessions, especially email readings. If you mostly use the platform on a phone, the app is fine; for serious work, a laptop is better.
 
 **What about privacy — do they record sessions?**
-Chat sessions are saved as transcripts on your account, accessible to you afterward. Phone calls are not recorded by default, though some readers take written notes during the call. Kasamba's privacy policy follows standard US data-handling practices. They don't sell your data. The main privacy risk is what you choose to share in a session — use a pseudonym for sensitive questions, especially for first contact.
+Chat sessions are saved as transcripts on your account, accessible to you afterward. For phone calls and how your data is handled, check Kasamba's current privacy policy before you share anything sensitive. The main privacy risk is what you choose to share in a session — use a pseudonym for sensitive questions, especially for first contact.
 
 **Can I get a refund if the reading was bad?**
 Up to $50 in credit is available for your first session if you're unsatisfied. After that, the platform expects you to use the free audition minutes and review system to find the right reader. There's no general refund policy beyond the first session.
