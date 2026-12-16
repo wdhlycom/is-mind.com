@@ -561,7 +561,10 @@ const AI_ENDPOINT = '/api/oracle';
       });
 
       // step 2 -> 3
-      document.getElementById('tcToNote').addEventListener('click', function () { go(3); });
+      document.getElementById('tcToNote').addEventListener('click', function () {
+        if (state.restored) { go(3); getReading(); return; }
+        go(3);
+      });
       document.getElementById('tcSkipNote').addEventListener('click', function () {
         document.getElementById('tcNote').value = '';
         getReading();
@@ -663,7 +666,8 @@ const AI_ENDPOINT = '/api/oracle';
       if (restoreFromHash()) {
         go(2);
         document.getElementById('tcRevealActions').style.display = 'flex';
-        document.getElementById('tcToNote').textContent = 'Read these cards';
+        var readBtn = document.getElementById('tcToNote');
+        readBtn.textContent = 'Read these cards';
         renderRecords();
       }
     })();
