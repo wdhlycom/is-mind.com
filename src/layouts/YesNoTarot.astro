@@ -4,7 +4,7 @@ interface Props { title: string; summary?: string; }
 const { title, summary } = Astro.props;
 
 // Optional AI backend. Same relay as the Daily Oracle.
-const AI_ENDPOINT = (import.meta.env.ORACLE_AI_ENDPOINT as string) || '';
+const AI_ENDPOINT = (import.meta.env.ORACLE_AI_ENDPOINT as string) || '/api/oracle';
 ---
 <BaseLayout title={title} description={summary} bodyClass="dc-page">
   <style is:global>

@@ -14,6 +14,7 @@ import EditorialTeam from '../layouts/EditorialTeam.astro';
 import DailyOracle from '../layouts/DailyOracle.astro';
 import YesNoTarot from '../layouts/YesNoTarot.astro';
 import SignCompatibility from '../layouts/SignCompatibility.astro';
+import ThreeCardReading from '../layouts/ThreeCardReading.astro';
 import LanguageHome from '../layouts/LanguageHome.astro';
 
 // Reproduce every Hugo URL as a static route, 1:1.
@@ -107,6 +108,7 @@ const isReviews = sec === 'reviews';
 const isDailyOracle = sec === 'daily-oracle';
 const isRuneCast = sec === 'rune-cast';
 const isSignCompat = sec === 'sign-compatibility';
+const isThreeCard = sec === 'three-card-reading';
 
 // ---- About parent page: render prose + sub-page cards ----
 const isAboutParent = id.toLowerCase() === 'about/_index';
@@ -136,6 +138,7 @@ const isLangStub = /^(es|zh)\//i.test(id);
 {entry && kind === 'section' && isDailyOracle && <DailyOracle title={entry.data.title ?? 'Daily Oracle'} summary={entry.data.description} entry={entry} />}
 {entry && kind === 'section' && isRuneCast && <YesNoTarot title={entry.data.title ?? 'Rune Cast'} summary={entry.data.description} />}
 {entry && kind === 'section' && isSignCompat && <SignCompatibility title={entry.data.title ?? 'Sign Compatibility'} summary={entry.data.description} />}
+{entry && kind === 'section' && isThreeCard && <ThreeCardReading title={entry.data.title ?? 'Three-Card Reading'} summary={entry.data.description} />}
 {entry && kind === 'section' && isTarot && <TarotSection title={entry.data.title ?? ''} summary={entry.data.summary ?? entry.data.description} items={items} />}
 {entry && kind === 'section' && isEnergy && <EnergySection title={entry.data.title ?? ''} summary={entry.data.summary ?? entry.data.description} items={items} />}
 {entry && kind === 'section' && isAstrology && <AstrologySection title={entry.data.title ?? ''} summary={entry.data.summary ?? entry.data.description} items={items} />}
@@ -146,7 +149,7 @@ const isLangStub = /^(es|zh)\//i.test(id);
 {entry && kind === 'section' && isPsych && isPsychSub && (
   <PsychSection title={entry.data.title ?? ''} summary={entry.data.summary ?? entry.data.description} isParent={false} theme={psychTheme} items={items} />
 )}
-{entry && kind === 'section' && !isZhHome && !isEsHome && !isAboutParent && !isDailyOracle && !isRuneCast && !isSignCompat && !isTarot && !isPsych && !isEnergy && !isAstrology && !isReviews && <SectionList title={entry.data.title ?? ''} summary={entry.data.summary ?? entry.data.description} items={items} />}
+{entry && kind === 'section' && !isZhHome && !isEsHome && !isAboutParent && !isDailyOracle && !isRuneCast && !isSignCompat && !isThreeCard && !isTarot && !isPsych && !isEnergy && !isAstrology && !isReviews && <SectionList title={entry.data.title ?? ''} summary={entry.data.summary ?? entry.data.description} items={items} />}
 {entry && kind === 'basic' && isEditorialTeam && <EditorialTeam entry={entry} />}
 {entry && kind === 'basic' && !isEditorialTeam && <BasicPage entry={entry} lang={id.toLowerCase().startsWith('zh/') ? 'zh' : id.toLowerCase().startsWith('es/') ? 'es' : 'en'} noindex={isLangStub} />}
 {entry && kind === 'article' && <Article entry={entry} />}

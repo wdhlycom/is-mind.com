@@ -305,8 +305,8 @@ const organizationSchema = {
         var send = document.getElementById('mystic-send');
         if(!fab || !panel) return;
 
-        // AI endpoint injected via a global set by the page, or read from body attr
-        var aiEndpoint = window.__ORACLE_AI_ENDPOINT__ || document.body.getAttribute('data-ai-endpoint') || '';
+        // Same-domain Vercel Function; interactive pages may override via the global.
+        var aiEndpoint = window.__ORACLE_AI_ENDPOINT__ || document.body.getAttribute('data-ai-endpoint') || '/api/oracle';
         var history = []; // {role, content}
         var busy = false;
 

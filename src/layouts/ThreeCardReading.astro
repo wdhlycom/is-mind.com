@@ -1,0 +1,456 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CARDS from '../data/tarot-cards.json';
+interface Props { title: string; summary?: string; }
+const { title, summary } = Astro.props;
+// Same-domain Vercel Function. No key, no config needed in the browser.
+const AI_ENDPOINT = '/api/oracle';
+---
+<BaseLayout title={title} description={summary} bodyClass="tc-page">
+  <style is:global>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap');
+
+    .tc-page {
+      --gold: #E8A4B0;
+      --bright: #F3E5AB;
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse at 50% -10%, #2B2254 0%, transparent 55%),
+        radial-gradient(ellipse at 80% 110%, #322968 0%, transparent 50%),
+        linear-gradient(180deg, #1A1534 0%, #1A1534 100%);
+      position: relative;
+      padding: 5rem 1.25rem 7rem;
+    }
+    .tc-stars { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+    .tc-star { position: absolute; border-radius: 50%; background: #fff; opacity: .5; animation: tcTwinkle 4s infinite ease-in-out; }
+    @keyframes tcTwinkle { 0%,100% { opacity:.15; transform: scale(.7);} 50% { opacity:.9; transform: scale(1.2);} }
+    .tc-inner { position: relative; z-index: 2; max-width: 860px; margin: 0 auto; text-align: center; }
+
+    .tc-title {
+      font-family: 'Playfair Display', Georgia, serif; font-weight: 700;
+      font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.15; margin: 0 0 .6rem;
+      background: linear-gradient(90deg, #e8d8b8, var(--bright), #c0a880);
+      -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .tc-sub { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic;
+      font-size: clamp(1rem, 2.4vw, 1.25rem); color: rgba(223,214,193,.72); max-width: 36rem; margin: 0 auto 1.6rem; }
+    .tc-progress { display: flex; justify-content: center; gap: .6rem; margin: 0 0 2.4rem; }
+    .tc-dot { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,.14); transition: all .4s ease; }
+    .tc-dot.on { background: var(--gold); box-shadow: 0 0 12px rgba(232,164,176,.7); }
+    .tc-dot.done { background: rgba(232,164,176,.45); }
+
+    .tc-step { display: none; animation: tcIn .5s ease both; }
+    .tc-step.active { display: block; }
+    @keyframes tcIn { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+
+    .tc-q { font-family: 'Playfair Display', Georgia, serif; font-weight: 600;
+      font-size: clamp(1.3rem, 3vw, 1.7rem); color: #f3ead0; margin: 0 auto 1.4rem; max-width: 34rem; line-height: 1.35; }
+    .tc-note { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic;
+      font-size: 1.05rem; color: rgba(210,200,180,.62); margin: 0 auto 1.8rem; max-width: 34rem; }
+
+    .tc-btn {
+      display: inline-block; cursor: pointer; font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.15rem; color: #1A1534; background: linear-gradient(135deg, var(--bright), var(--gold));
+      border: none; border-radius: 999px; padding: .8rem 2.2rem; transition: transform .25s, box-shadow .25s, opacity .25s;
+    }
+    .tc-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px -10px rgba(232,164,176,.8); }
+    .tc-btn:disabled { opacity: .45; cursor: not-allowed; transform: none; }
+    .tc-btn.ghost { background: transparent; color: var(--bright); border: 1px solid rgba(232,164,176,.45); }
+    .tc-btn.ghost:hover { background: rgba(232,164,176,.1); }
+    .tc-actions { display: flex; gap: .8rem; justify-content: center; flex-wrap: wrap; margin-top: 1.6rem; }
+
+    /* focus chips */
+    .tc-chips { display: flex; gap: .7rem; justify-content: center; flex-wrap: wrap; margin: 0 auto 2rem; }
+    .tc-chip {
+      cursor: pointer; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.1rem;
+      color: #f3ead0; background: rgba(255,255,255,.04); border: 1px solid rgba(232,164,176,.28);
+      border-radius: 999px; padding: .5rem 1.3rem; transition: all .25s;
+    }
+    .tc-chip:hover { border-color: var(--bright); }
+    .tc-chip.sel { background: rgba(232,164,176,.18); border-color: var(--bright); color: var(--bright); }
+
+    /* number grid */
+    .tc-grid { display: grid; grid-template-columns: repeat(13, 1fr); gap: .35rem; max-width: 44rem; margin: 0 auto 1.4rem; }
+    @media (max-width: 620px) { .tc-grid { grid-template-columns: repeat(9, 1fr); } }
+    .tc-num {
+      aspect-ratio: 1; display: flex; align-items: center; justify-content: center; cursor: pointer;
+      font-family: 'Cormorant Garamond', Georgia, serif; font-size: .95rem; color: rgba(243,234,208,.75);
+      background: rgba(255,255,255,.035); border: 1px solid rgba(232,164,176,.18); border-radius: 8px;
+      transition: all .18s; user-select: none;
+    }
+    .tc-num:hover:not(.used) { border-color: var(--bright); color: var(--bright); background: rgba(232,164,176,.1); }
+    .tc-num.sel { background: linear-gradient(135deg, var(--bright), var(--gold)); color: #1A1534; border-color: transparent; font-weight: 700; }
+    .tc-num.used { opacity: .25; cursor: default; }
+    .tc-picks { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.15rem; color: var(--bright);
+      min-height: 1.8rem; margin-bottom: 1rem; letter-spacing: .08em; }
+
+    /* cards */
+    .tc-cards { display: flex; gap: 1.4rem; justify-content: center; flex-wrap: wrap; margin: 0 auto 1.8rem; }
+    .tc-card {
+      width: 180px; height: 290px; border-radius: 16px; cursor: pointer; position: relative;
+      perspective: 1000px; background: transparent; flex-shrink: 0;
+    }
+    @media (max-width: 620px) { .tc-card { width: 30vw; height: 48vw; max-width: 150px; max-height: 240px; } }
+    .tc-card-inner { position: relative; width: 100%; height: 100%; transition: transform .8s cubic-bezier(.3,.1,.4,1); transform-style: preserve-3d; }
+    .tc-card.flipped .tc-card-inner { transform: rotateY(180deg); }
+    .tc-face { position: absolute; inset: 0; backface-visibility: hidden; border-radius: 16px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 1rem; }
+    .tc-back {
+      background: radial-gradient(circle at 50% 35%, rgba(168,85,247,.25), transparent 65%),
+        linear-gradient(150deg, #241437, #0e0719);
+      border: 1px solid rgba(232,164,176,.5); box-shadow: 0 14px 40px -12px rgba(0,0,0,.8), inset 0 0 24px rgba(0,0,0,.6);
+    }
+    .tc-back .glyph { font-size: 3.2rem; filter: drop-shadow(0 0 14px rgba(232,164,176,.6)); }
+    .tc-back .pos { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic;
+      color: rgba(223,214,193,.7); font-size: 1.05rem; margin-top: .8rem; }
+    .tc-front {
+      transform: rotateY(180deg); background: linear-gradient(160deg, #2b2350, #17112c);
+      border: 1px solid var(--bright); box-shadow: 0 14px 40px -12px rgba(0,0,0,.8);
+    }
+    .tc-front .roman { font-family: 'Playfair Display', Georgia, serif; font-size: 2rem; color: var(--bright); }
+    .tc-front .cname { font-family: 'Playfair Display', Georgia, serif; font-size: 1.15rem;
+      color: #f3ead0; line-height: 1.25; margin-top: .8rem; }
+    .tc-front .ori { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic;
+      font-size: .95rem; color: var(--gold); margin-top: .6rem; }
+    .tc-front .poslabel { font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: .85rem; letter-spacing: .18em; text-transform: uppercase;
+      color: rgba(223,214,193,.55); position: absolute; bottom: 1rem; }
+    .tc-card.rev .tc-front .roman, .tc-card.rev .tc-front .cname { transform: rotate(180deg); }
+
+    .tc-hint { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic;
+      color: rgba(210,200,180,.6); font-size: 1.05rem; min-height: 1.6rem; margin-bottom: 1rem; }
+
+    textarea.tc-input, input.tc-input {
+      width: 100%; max-width: 34rem; margin: 0 auto; display: block;
+      font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.1rem; color: #f3ead0;
+      background: rgba(255,255,255,.04); border: 1px solid rgba(232,164,176,.28);
+      border-radius: 14px; padding: .9rem 1.1rem; resize: vertical;
+    }
+    textarea.tc-input:focus, input.tc-input:focus { outline: none; border-color: var(--bright); }
+    textarea.tc-input::placeholder, input.tc-input::placeholder { color: rgba(210,200,180,.4); }
+
+    /* report */
+    .tc-report { text-align: left; max-width: 42rem; margin: 0 auto; }
+    .tc-report h3 { font-family: 'Playfair Display', Georgia, serif; color: var(--bright);
+      font-size: 1.3rem; margin: 1.8rem 0 .5rem; }
+    .tc-report p { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.2rem;
+      line-height: 1.6; color: rgba(243,234,208,.9); }
+    .tc-report .tc-quote { font-style: italic; color: var(--gold); border-left: 2px solid rgba(232,164,176,.4); padding-left: 1rem; }
+    .tc-line { height: 1px; background: linear-gradient(90deg, transparent, rgba(232,164,176,.4), transparent); margin: 2rem 0; }
+    .tc-obs { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.1rem;
+      color: rgba(223,214,193,.75); padding: .5rem 0; border-bottom: 1px solid rgba(255,255,255,.06); }
+
+    /* chat */
+    .tc-chat { max-width: 42rem; margin: 1.6rem auto 0; text-align: left; }
+    .tc-msgs { max-height: 20rem; overflow-y: auto; padding-right: .4rem; }
+    .tc-msg { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.15rem;
+      line-height: 1.5; padding: .7rem 1rem; border-radius: 14px; margin-bottom: .6rem; max-width: 85%; }
+    .tc-msg.me { background: rgba(232,164,176,.15); margin-left: auto; color: #f3ead0; }
+    .tc-msg.ai { background: rgba(255,255,255,.05); color: rgba(243,234,208,.9); }
+    .tc-chatrow { display: flex; gap: .6rem; margin-top: .8rem; }
+    .tc-chatrow input { flex: 1; }
+    .tc-wait { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic;
+      color: rgba(210,200,180,.6); min-height: 1.5rem; }
+    .tc-disclaimer { font-family: 'Cormorant Garamond', Georgia, serif; font-size: .95rem;
+      color: rgba(210,200,180,.45); margin-top: 3rem; text-align: center; }
+  </style>
+
+  <div class="tc-stars" id="tcStars"></div>
+  <div class="tc-inner" data-ai-endpoint={AI_ENDPOINT}>
+    <h1 class="tc-title">{title}</h1>
+    <p class="tc-sub">{summary || 'Choose your numbers. Turn the cards. Stay for the conversation.'}</p>
+    <div class="tc-progress" id="tcProgress">
+      <span class="tc-dot on"></span><span class="tc-dot"></span><span class="tc-dot"></span>
+      <span class="tc-dot"></span><span class="tc-dot"></span>
+    </div>
+
+    <!-- 1. focus -->
+    <section class="tc-step active" data-step="0">
+      <p class="tc-q">What is on your mind?</p>
+      <p class="tc-note">You can hold a question silently, or just pick a direction.</p>
+      <div class="tc-chips" id="tcChips">
+        <span class="tc-chip sel" data-focus="general">An unspoken inner state</span>
+        <span class="tc-chip" data-focus="love">Relationships &amp; closeness</span>
+        <span class="tc-chip" data-focus="career">Work &amp; direction</span>
+      </div>
+      <button class="tc-btn" id="tcGoPick">Choose my cards</button>
+    </section>
+
+    <!-- 2. pick numbers -->
+    <section class="tc-step" data-step="1">
+      <p class="tc-q">Pick three different numbers, 1 to 78</p>
+      <p class="tc-note">The order matters — first is Past, second Present, third Future. Each shuffle lays the deck out afresh.</p>
+      <div class="tc-picks" id="tcPicks">Your picks: —</div>
+      <div class="tc-grid" id="tcGrid"></div>
+      <div class="tc-actions">
+        <button class="tc-btn ghost" id="tcShuffle">Shuffle again</button>
+        <button class="tc-btn" id="tcConfirm" disabled>Turn the cards</button>
+      </div>
+    </section>
+
+    <!-- 3. reveal one by one -->
+    <section class="tc-step" data-step="2">
+      <p class="tc-q">Turn them over, one at a time</p>
+      <p class="tc-hint" id="tcHint">Tap the first card.</p>
+      <div class="tc-cards" id="tcCards"></div>
+      <div class="tc-actions" id="tcRevealActions" style="display:none">
+        <button class="tc-btn" id="tcToNote">Continue</button>
+      </div>
+    </section>
+
+    <!-- 4. what you noticed -->
+    <section class="tc-step" data-step="3">
+      <p class="tc-q">What caught your eye?</p>
+      <p class="tc-note">A colour, a figure, a feeling, or nothing at all. This becomes a clue in your reading. Optional.</p>
+      <textarea class="tc-input" id="tcNote" rows="3" maxlength="300" placeholder="I kept noticing the small lamp…"></textarea>
+      <div class="tc-actions">
+        <button class="tc-btn ghost" id="tcSkipNote">Skip</button>
+        <button class="tc-btn" id="tcGetReading">Read my spread</button>
+      </div>
+      <p class="tc-wait" id="tcWait"></p>
+    </section>
+
+    <!-- 5. report + chat -->
+    <section class="tc-step" data-step="4">
+      <div class="tc-report" id="tcReport"></div>
+      <div class="tc-line"></div>
+      <p class="tc-q" style="font-size:1.35rem">Keep talking about it</p>
+      <p class="tc-note">Ask about a card, a feeling, or what to sit with. The reading stays in the conversation.</p>
+      <div class="tc-chat">
+        <div class="tc-msgs" id="tcMsgs"></div>
+        <div class="tc-chatrow">
+          <input class="tc-input" id="tcChatInput" maxlength="300" placeholder="Say something…" />
+          <button class="tc-btn" id="tcSend">Send</button>
+        </div>
+        <p class="tc-wait" id="tcChatWait"></p>
+      </div>
+      <div class="tc-actions"><button class="tc-btn ghost" id="tcRestart">Draw again</button></div>
+    </section>
+
+    <p class="tc-disclaimer">For entertainment and self-reflection only. The cards cannot predict outcomes or replace professional advice.</p>
+  </div>
+
+  <script define:vars={{ CARDS: CARDS, ENDPOINT: AI_ENDPOINT }}>
+    (function () {
+      var stars = document.getElementById('tcStars');
+      for (var i = 0; i < 42; i++) {
+        var s = document.createElement('span');
+        s.className = 'tc-star';
+        s.style.left = (Math.random() * 100).toFixed(2) + '%';
+        s.style.top = (Math.random() * 100).toFixed(2) + '%';
+        s.style.width = s.style.height = (Math.random() * 2 + 1).toFixed(1) + 'px';
+        s.style.animationDelay = (Math.random() * 4).toFixed(2) + 's';
+        stars.appendChild(s);
+      }
+
+      var POS = ['Past', 'Present', 'Future'];
+      var state = { step: 0, focus: 'general', picks: [], deck: [], drawn: [], revealed: 0, note: '', reading: null, history: [] };
+      var steps = document.querySelectorAll('.tc-step');
+      var dots = document.querySelectorAll('.tc-dot');
+
+      function go(n) {
+        state.step = n;
+        steps.forEach(function (el, i) { el.classList.toggle('active', i === n); });
+        dots.forEach(function (d, i) {
+          d.classList.toggle('on', i === n);
+          d.classList.toggle('done', i < n);
+        });
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+      function shuffle(a) {
+        for (var i = a.length - 1; i > 0; i--) {
+          var j = Math.floor(Math.random() * (i + 1));
+          var t = a[i]; a[i] = a[j]; a[j] = t;
+        }
+        return a;
+      }
+      function newDeck() {
+        state.deck = shuffle(CARDS.map(function (_, i) { return i; }));
+        state.picks = [];
+        renderPicks(); renderGrid();
+      }
+      function renderPicks() {
+        document.getElementById('tcPicks').textContent =
+          'Your picks: ' + (state.picks.length ? state.picks.map(function (p) { return p + 1; }).join('  ·  ') : '—');
+        document.getElementById('tcConfirm').disabled = state.picks.length !== 3;
+      }
+      function renderGrid() {
+        var g = document.getElementById('tcGrid');
+        g.innerHTML = '';
+        for (var i = 0; i < 78; i++) {
+          (function (n) {
+            var b = document.createElement('div');
+            b.className = 'tc-num' + (state.picks.indexOf(n) >= 0 ? ' sel' : '') + (state.picks.indexOf(n) >= 0 ? ' used' : '');
+            b.textContent = n + 1;
+            b.addEventListener('click', function () {
+              var k = state.picks.indexOf(n);
+              if (k >= 0) state.picks.splice(k, 1);
+              else if (state.picks.length < 3) state.picks.push(n);
+              else return;
+              renderPicks(); renderGrid();
+            });
+            g.appendChild(b);
+          })(i);
+        }
+      }
+      function el(tag, cls, text) {
+        var e = document.createElement(tag);
+        if (cls) e.className = cls;
+        if (text != null) e.textContent = text;
+        return e;
+      }
+      function renderCards() {
+        var wrap = document.getElementById('tcCards');
+        wrap.innerHTML = '';
+        state.drawn.forEach(function (d, i) {
+          var c = document.createElement('div');
+          c.className = 'tc-card' + (d.reversed ? ' rev' : '') + (i < state.revealed ? ' flipped' : '');
+          c.dataset.i = i;
+          var inner = el('div', 'tc-card-inner');
+          var back = el('div', 'tc-face tc-back');
+          back.appendChild(el('span', 'glyph', '✦'));
+          back.appendChild(el('span', 'pos', POS[i]));
+          var front = el('div', 'tc-face tc-front');
+          front.appendChild(el('span', 'roman', d.card.major ? String(d.card.num) : (d.card.suit || '').slice(0, 1).toUpperCase()));
+          front.appendChild(el('span', 'cname', d.card.name));
+          front.appendChild(el('span', 'ori', d.reversed ? 'Reversed' : 'Upright'));
+          front.appendChild(el('span', 'poslabel', POS[i]));
+          inner.appendChild(back); inner.appendChild(front);
+          c.appendChild(inner);
+          c.addEventListener('click', function () {
+            if (i !== state.revealed) return;
+            c.classList.add('flipped');
+            state.revealed++;
+            var hints = [
+              'Sit with this one for a moment. Tap the next card.',
+              'Two are open. Tap the last one.',
+              'All three are open. Take a breath before you continue.'
+            ];
+            document.getElementById('tcHint').textContent = hints[Math.min(state.revealed - 1, 2)];
+            if (state.revealed === 3) document.getElementById('tcRevealActions').style.display = 'flex';
+          });
+          wrap.appendChild(c);
+        });
+      }
+      function msg(text, who) {
+        var box = document.getElementById('tcMsgs');
+        box.appendChild(el('div', 'tc-msg ' + who, text));
+        box.scrollTop = box.scrollHeight;
+      }
+      async function post(payload) {
+        var r = await fetch(ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      }
+      function renderReport(data) {
+        var box = document.getElementById('tcReport');
+        box.innerHTML = '';
+        box.appendChild(el('h3', '', 'The thread'));
+        box.appendChild(el('p', '', data.thread || ''));
+        box.appendChild(el('h3', '', 'The mirror'));
+        box.appendChild(el('p', '', data.mirror || ''));
+        if (Array.isArray(data.cards) && data.cards.length) {
+          box.appendChild(el('h3', '', 'The three cards'));
+          data.cards.forEach(function (t, i) { box.appendChild(el('div', 'tc-obs', POS[i] + ' — ' + t)); });
+        }
+        if (data.question) box.appendChild(el('p', 'tc-quote', data.question));
+      }
+
+      // step 0 -> 1
+      document.getElementById('tcChips').addEventListener('click', function (e) {
+        var chip = e.target.closest('.tc-chip');
+        if (!chip) return;
+        document.querySelectorAll('.tc-chip').forEach(function (c) { c.classList.remove('sel'); });
+        chip.classList.add('sel');
+        state.focus = chip.dataset.focus;
+      });
+      document.getElementById('tcGoPick').addEventListener('click', function () { newDeck(); go(1); });
+      document.getElementById('tcShuffle').addEventListener('click', newDeck);
+
+      // step 1 -> 2
+      document.getElementById('tcConfirm').addEventListener('click', function () {
+        state.drawn = state.picks.map(function (n) {
+          return { card: CARDS[state.deck[n]], reversed: Math.random() < 0.5 };
+        });
+        state.revealed = 0;
+        document.getElementById('tcHint').textContent = 'Tap the first card.';
+        document.getElementById('tcRevealActions').style.display = 'none';
+        renderCards();
+        go(2);
+      });
+
+      // step 2 -> 3
+      document.getElementById('tcToNote').addEventListener('click', function () { go(3); });
+      document.getElementById('tcSkipNote').addEventListener('click', function () {
+        document.getElementById('tcNote').value = '';
+        getReading();
+      });
+      document.getElementById('tcGetReading').addEventListener('click', getReading);
+
+      async function getReading() {
+        state.note = document.getElementById('tcNote').value.trim();
+        var wait = document.getElementById('tcWait');
+        wait.textContent = 'Reading the spread…';
+        document.getElementById('tcGetReading').disabled = true;
+        try {
+          var data = await post({
+            mode: 'three-card',
+            focus: state.focus,
+            note: state.note,
+            cards: state.drawn.map(function (d) { return { id: d.card.id, reversed: d.reversed }; })
+          });
+          state.reading = data;
+          state.history = [];
+          document.getElementById('tcMsgs').innerHTML = '';
+          renderReport(data);
+          var ctx = 'Spread: ' + state.drawn.map(function (d, i) {
+            return POS[i] + ' ' + d.card.name + (d.reversed ? ' (reversed)' : '');
+          }).join(', ') + '. Focus: ' + state.focus + '. Reading: ' + (data.thread || '') + ' ' + (data.mirror || '');
+          state.context = ctx;
+          go(4);
+        } catch (err) {
+          wait.textContent = 'The reading could not be reached. Please try again in a moment.';
+        } finally {
+          document.getElementById('tcGetReading').disabled = false;
+        }
+      }
+
+      // step 4 chat
+      async function send() {
+        var input = document.getElementById('tcChatInput');
+        var text = input.value.trim();
+        if (!text || state.sending) return;
+        state.sending = true;
+        input.value = '';
+        msg(text, 'me');
+        state.history.push({ role: 'user', content: text });
+        var wait = document.getElementById('tcChatWait');
+        wait.textContent = 'Thinking…';
+        try {
+          var data = await post({ mode: 'chat', messages: state.history, context: state.context || '' });
+          var reply = data.reply || '…';
+          msg(reply, 'ai');
+          state.history.push({ role: 'assistant', content: reply });
+        } catch (err) {
+          msg('Sorry, that did not go through. Try again.', 'ai');
+        } finally {
+          wait.textContent = '';
+          state.sending = false;
+        }
+      }
+      document.getElementById('tcSend').addEventListener('click', send);
+      document.getElementById('tcChatInput').addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') send();
+      });
+      document.getElementById('tcRestart').addEventListener('click', function () {
+        state.drawn = []; state.revealed = 0; state.reading = null; state.history = [];
+        document.getElementById('tcNote').value = '';
+        go(0);
+      });
+    })();
+  </script>
+</BaseLayout>
