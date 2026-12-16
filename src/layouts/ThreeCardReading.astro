@@ -153,6 +153,21 @@ const AI_ENDPOINT = '/api/oracle';
       color: rgba(210,200,180,.6); min-height: 1.5rem; }
     .tc-disclaimer { font-family: 'Cormorant Garamond', Georgia, serif; font-size: .95rem;
       color: rgba(210,200,180,.45); margin-top: 3rem; text-align: center; }
+
+    /* saved records */
+    .tc-rec { display: flex; align-items: center; gap: .8rem; justify-content: space-between;
+      max-width: 42rem; margin: 0 auto; padding: .7rem 1rem; border-radius: 12px;
+      background: rgba(255,255,255,.04); border: 1px solid rgba(232,164,176,.18); margin-bottom: .5rem; }
+    .tc-rec-txt { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.05rem;
+      color: rgba(243,234,208,.85); text-align: left; flex: 1; }
+    .tc-rec-date { font-family: 'Cormorant Garamond', Georgia, serif; font-size: .9rem;
+      color: rgba(210,200,180,.5); }
+    .tc-rec button { cursor: pointer; font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: .95rem; color: var(--bright); background: transparent;
+      border: 1px solid rgba(232,164,176,.35); border-radius: 999px; padding: .3rem .9rem; }
+    .tc-rec button:hover { background: rgba(232,164,176,.12); }
+    .tc-rec-head { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic;
+      color: rgba(210,200,180,.6); font-size: 1.05rem; margin: 1.4rem 0 .7rem; }
   </style>
 
   <div class="tc-stars" id="tcStars"></div>
@@ -224,6 +239,13 @@ const AI_ENDPOINT = '/api/oracle';
         </div>
         <p class="tc-wait" id="tcChatWait"></p>
       </div>
+      <div class="tc-actions" style="margin-top:2rem">
+        <button class="tc-btn ghost" id="tcSavePoster">Save as image</button>
+        <button class="tc-btn ghost" id="tcCopyLink">Copy spread link</button>
+        <button class="tc-btn ghost" id="tcSaveRecord">Save to my records</button>
+      </div>
+      <p class="tc-wait" id="tcShareWait"></p>
+      <div id="tcRecords" style="margin-top:1.2rem"></div>
       <div class="tc-actions"><button class="tc-btn ghost" id="tcRestart">Draw again</button></div>
     </section>
 
@@ -360,6 +382,161 @@ const AI_ENDPOINT = '/api/oracle';
         if (data.question) box.appendChild(el('p', 'tc-quote', data.question));
       }
 
+      // ---- 分享 / 保存 ----
+      var LS_KEY = 'ismind-three-card-records';
+      function spreadCode() {
+        // 只编码牌与正逆位；不含问题、不含用户写下的文字。
+        return state.drawn.map(function (d) { return d.card.id + (d.reversed ? 'r' : 'u'); }).join('.');
+      }
+      function loadRecords() {
+        try { return JSON.parse(localStorage.getItem(LS_KEY) || '[]'); } catch (e) { return []; }
+      }
+      function saveRecords(list) {
+        try { localStorage.setItem(LS_KEY, JSON.stringify(list.slice(0, 50))); } catch (e) { /* storage unavailable */ }
+      }
+      function shortLabel() {
+        return state.drawn.map(function (d) { return d.card.name; }).join(' · ');
+      }
+      function renderRecords() {
+        var box = document.getElementById('tcRecords');
+        var list = loadRecords();
+        box.innerHTML = '';
+        if (!list.length) return;
+        box.appendChild(el('div', 'tc-rec-head', 'Saved spreads (kept on this device only)'));
+        list.slice(0, 8).forEach(function (rec) {
+          var row = el('div', 'tc-rec');
+          var left = el('div');
+          left.appendChild(el('div', 'tc-rec-txt', rec.label));
+          left.appendChild(el('div', 'tc-rec-date', rec.date));
+          row.appendChild(left);
+          var open = el('button', '', 'Open');
+          open.addEventListener('click', function () {
+            location.hash = 'v1/' + rec.code;
+            location.reload();
+          });
+          var del = el('button', '', 'Remove');
+          del.addEventListener('click', function () {
+            saveRecords(loadRecords().filter(function (x) { return x.code !== rec.code; }));
+            renderRecords();
+          });
+          var acts = el('div');
+          acts.style.display = 'flex'; acts.style.gap = '.4rem';
+          acts.appendChild(open); acts.appendChild(del);
+          row.appendChild(acts);
+          box.appendChild(row);
+        });
+      }
+      function copyText(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          return navigator.clipboard.writeText(text);
+        }
+        var ta = document.createElement('textarea');
+        ta.value = text; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); } finally { document.body.removeChild(ta); }
+        return Promise.resolve();
+      }
+      function wrapText(ctx, text, x, y, maxW, lh) {
+        var words = text.split(' '), line = '';
+        words.forEach(function (w) {
+          var test = line ? line + ' ' + w : w;
+          if (ctx.measureText(test).width > maxW && line) {
+            ctx.fillText(line, x, y); y += lh; line = w;
+          } else line = test;
+        });
+        if (line) { ctx.fillText(line, x, y); y += lh; }
+        return y;
+      }
+      function makePoster() {
+        var W = 900, H = 1400;
+        var cv = document.createElement('canvas');
+        cv.width = W; cv.height = H;
+        var ctx = cv.getContext('2d');
+        var g = ctx.createLinearGradient(0, 0, 0, H);
+        g.addColorStop(0, '#2B2254'); g.addColorStop(0.5, '#1A1534'); g.addColorStop(1, '#241437');
+        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+        // soft glows
+        [[450, 120, 420], [100, 1200, 380], [820, 900, 340]].forEach(function (a) {
+          var rg = ctx.createRadialGradient(a[0], a[1], 0, a[0], a[1], a[2]);
+          rg.addColorStop(0, 'rgba(168,85,247,.22)'); rg.addColorStop(1, 'rgba(168,85,247,0)');
+          ctx.fillStyle = rg; ctx.fillRect(0, 0, W, H);
+        });
+        ctx.strokeStyle = 'rgba(232,164,176,.35)'; ctx.lineWidth = 2;
+        ctx.strokeRect(36, 36, W - 72, H - 72);
+        ctx.textAlign = 'center';
+        ctx.fillStyle = '#F3E5AB';
+        ctx.font = '600 46px Georgia, serif';
+        ctx.fillText('Three-Card Reading', W / 2, 120);
+        ctx.fillStyle = 'rgba(223,214,193,.7)';
+        ctx.font = 'italic 26px Georgia, serif';
+        ctx.fillText('Past  ·  Present  ·  Future', W / 2, 166);
+
+        // three card panels
+        var cw = 240, ch = 360, gap = 30, total = cw * 3 + gap * 2, x0 = (W - total) / 2, y0 = 220;
+        state.drawn.forEach(function (d, i) {
+          var x = x0 + i * (cw + gap);
+          ctx.fillStyle = 'rgba(255,255,255,.045)';
+          ctx.strokeStyle = 'rgba(243,229,171,.6)'; ctx.lineWidth = 1.5;
+          ctx.beginPath(); ctx.roundRect(x, y0, cw, ch, 16); ctx.fill(); ctx.stroke();
+          ctx.fillStyle = '#F3E5AB'; ctx.font = '600 40px Georgia, serif';
+          ctx.fillText(d.card.major ? String(d.card.num) : (d.card.suit || '').slice(0, 1).toUpperCase(), x + cw / 2, y0 + 90);
+          ctx.fillStyle = '#f3ead0'; ctx.font = '600 25px Georgia, serif';
+          var nm = d.card.name.split(' ');
+          var ny = y0 + 175;
+          var line = '', lines = [];
+          nm.forEach(function (w) {
+            var t = line ? line + ' ' + w : w;
+            if (ctx.measureText(t).width > cw - 40 && line) { lines.push(line); line = w; } else line = t;
+          });
+          if (line) lines.push(line);
+          lines.forEach(function (l) { ctx.fillText(l, x + cw / 2, ny); ny += 34; });
+          ctx.fillStyle = '#E8A4B0'; ctx.font = 'italic 21px Georgia, serif';
+          ctx.fillText(d.reversed ? 'Reversed' : 'Upright', x + cw / 2, y0 + 280);
+          ctx.fillStyle = 'rgba(223,214,193,.55)'; ctx.font = '19px Georgia, serif';
+          ctx.fillText(POS[i].toUpperCase(), x + cw / 2, y0 + 325);
+        });
+
+        // reading text
+        ctx.textAlign = 'left';
+        var ty = 650;
+        ctx.fillStyle = '#F3E5AB'; ctx.font = '600 26px Georgia, serif';
+        ctx.fillText('The thread', 80, ty); ty += 18;
+        ctx.fillStyle = 'rgba(243,234,208,.9)'; ctx.font = '24px Georgia, serif';
+        ty = wrapText(ctx, (state.reading && state.reading.thread) || '', 80, ty + 34, W - 160, 38) + 34;
+        ctx.fillStyle = '#F3E5AB'; ctx.font = '600 26px Georgia, serif';
+        ctx.fillText('The mirror', 80, ty); ty += 18;
+        ctx.fillStyle = 'rgba(243,234,208,.9)'; ctx.font = '24px Georgia, serif';
+        ty = wrapText(ctx, (state.reading && state.reading.mirror) || '', 80, ty + 34, W - 160, 38) + 30;
+        if (state.reading && state.reading.question) {
+          ctx.fillStyle = '#E8A4B0'; ctx.font = 'italic 25px Georgia, serif';
+          ty = wrapText(ctx, state.reading.question, 80, ty, W - 160, 36) + 20;
+        }
+        ctx.textAlign = 'center';
+        ctx.fillStyle = 'rgba(210,200,180,.45)'; ctx.font = 'italic 19px Georgia, serif';
+        ctx.fillText('is-mind.com  ·  for entertainment and self-reflection', W / 2, H - 70);
+        return cv;
+      }
+
+      // ---- 从链接还原牌阵（不含问题与私密文字） ----
+      function restoreFromHash() {
+        var m = (location.hash || '').match(/v1\/([a-z0-9.]+)/i);
+        if (!m) return false;
+        var parts = m[1].split('.');
+        if (parts.length !== 3) return false;
+        var byId = {};
+        CARDS.forEach(function (c) { byId[c.id] = c; });
+        var drawn = parts.map(function (p) {
+          var id = p.slice(0, -1), rev = p.slice(-1) === 'r';
+          return byId[id] ? { card: byId[id], reversed: rev } : null;
+        });
+        if (drawn.some(function (d) { return !d; })) return false;
+        state.drawn = drawn;
+        state.revealed = 3;
+        state.restored = true;
+        renderCards();
+        document.getElementById('tcHint').textContent = 'Restored from a shared link. The cards are shown as they were drawn.';
+        return true;
+      }
+
       // step 0 -> 1
       document.getElementById('tcChips').addEventListener('click', function (e) {
         var chip = e.target.closest('.tc-chip');
@@ -448,9 +625,47 @@ const AI_ENDPOINT = '/api/oracle';
       });
       document.getElementById('tcRestart').addEventListener('click', function () {
         state.drawn = []; state.revealed = 0; state.reading = null; state.history = [];
+        state.restored = false;
+        history.replaceState(null, '', location.pathname);
         document.getElementById('tcNote').value = '';
         go(0);
       });
+
+      // share buttons
+      var shareWait = document.getElementById('tcShareWait');
+      document.getElementById('tcCopyLink').addEventListener('click', async function () {
+        var url = location.origin + location.pathname + '#v1/' + spreadCode();
+        try {
+          await copyText(url);
+          shareWait.textContent = 'Link copied. It shows the cards only — not your question or notes.';
+        } catch (e) { shareWait.textContent = 'Could not copy. Please copy the address from the bar.'; }
+      });
+      document.getElementById('tcSavePoster').addEventListener('click', function () {
+        try {
+          var cv = makePoster();
+          var a = document.createElement('a');
+          a.download = 'three-card-reading.png';
+          a.href = cv.toDataURL('image/png');
+          document.body.appendChild(a); a.click(); document.body.removeChild(a);
+          shareWait.textContent = 'Image saved. Long-press or download from your browser to keep it.';
+        } catch (e) { shareWait.textContent = 'Could not create the image on this browser.'; }
+      });
+      document.getElementById('tcSaveRecord').addEventListener('click', function () {
+        var code = spreadCode();
+        var list = loadRecords().filter(function (x) { return x.code !== code; });
+        list.unshift({ code: code, label: shortLabel(), date: new Date().toLocaleDateString() });
+        saveRecords(list);
+        renderRecords();
+        shareWait.textContent = 'Saved on this device only.';
+      });
+
+      // 打开分享链接时，直接展示牌阵（跳过抽牌，不生成解读）
+      if (restoreFromHash()) {
+        go(2);
+        document.getElementById('tcRevealActions').style.display = 'flex';
+        document.getElementById('tcToNote').textContent = 'Read these cards';
+        renderRecords();
+      }
     })();
   </script>
 </BaseLayout>
