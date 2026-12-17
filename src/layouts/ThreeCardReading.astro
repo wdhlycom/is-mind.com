@@ -1,9 +1,9 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import CARDS from '../data/tarot-cards.json';
+import { SPREADS } from '../data/spreads.ts';
 interface Props { title: string; summary?: string; }
 const { title, summary } = Astro.props;
-// Same-domain Vercel Function. No key, no config needed in the browser.
 const AI_ENDPOINT = '/api/oracle';
 ---
 <BaseLayout title={title} description={summary} bodyClass="tc-page">
@@ -24,7 +24,7 @@ const AI_ENDPOINT = '/api/oracle';
     .tc-stars { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
     .tc-star { position: absolute; border-radius: 50%; background: #fff; opacity: .5; animation: tcTwinkle 4s infinite ease-in-out; }
     @keyframes tcTwinkle { 0%,100% { opacity:.15; transform: scale(.7);} 50% { opacity:.9; transform: scale(1.2);} }
-    .tc-inner { position: relative; z-index: 2; max-width: 860px; margin: 0 auto; text-align: center; }
+    .tc-inner { position: relative; z-index: 2; max-width: 980px; margin: 0 auto; text-align: center; }
 
     .tc-title {
       font-family: 'Playfair Display', Georgia, serif; font-weight: 700;
@@ -33,7 +33,7 @@ const AI_ENDPOINT = '/api/oracle';
       -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
     }
     .tc-sub { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic;
-      font-size: clamp(1rem, 2.4vw, 1.25rem); color: rgba(223,214,193,.72); max-width: 36rem; margin: 0 auto 1.6rem; }
+      font-size: clamp(1rem, 2.4vw, 1.25rem); color: rgba(223,214,193,.72); max-width: 38rem; margin: 0 auto 1.6rem; }
     .tc-progress { display: flex; justify-content: center; gap: .6rem; margin: 0 0 2.4rem; }
     .tc-dot { width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,.14); transition: all .4s ease; }
     .tc-dot.on { background: var(--gold); box-shadow: 0 0 12px rgba(232,164,176,.7); }
@@ -44,9 +44,9 @@ const AI_ENDPOINT = '/api/oracle';
     @keyframes tcIn { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
 
     .tc-q { font-family: 'Playfair Display', Georgia, serif; font-weight: 600;
-      font-size: clamp(1.3rem, 3vw, 1.7rem); color: #f3ead0; margin: 0 auto 1.4rem; max-width: 34rem; line-height: 1.35; }
+      font-size: clamp(1.3rem, 3vw, 1.7rem); color: #f3ead0; margin: 0 auto 1.4rem; max-width: 36rem; line-height: 1.35; }
     .tc-note { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic;
-      font-size: 1.05rem; color: rgba(210,200,180,.62); margin: 0 auto 1.8rem; max-width: 34rem; }
+      font-size: 1.05rem; color: rgba(210,200,180,.62); margin: 0 auto 1.8rem; max-width: 36rem; }
 
     .tc-btn {
       display: inline-block; cursor: pointer; font-family: 'Cormorant Garamond', Georgia, serif;
@@ -59,7 +59,26 @@ const AI_ENDPOINT = '/api/oracle';
     .tc-btn.ghost:hover { background: rgba(232,164,176,.1); }
     .tc-actions { display: flex; gap: .8rem; justify-content: center; flex-wrap: wrap; margin-top: 1.6rem; }
 
-    /* focus chips */
+    /* spread picker */
+    .tc-spreads { display: grid; grid-template-columns: repeat(3, 1fr); gap: .9rem; max-width: 52rem; margin: 0 auto 1.8rem; text-align: left; }
+    @media (max-width: 760px) { .tc-spreads { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 480px) { .tc-spreads { grid-template-columns: 1fr; } }
+    .tc-spread {
+      cursor: pointer; padding: 1rem 1.1rem; border-radius: 14px;
+      background: rgba(255,255,255,.035); border: 1px solid rgba(232,164,176,.2); transition: all .25s;
+    }
+    .tc-spread:hover { border-color: rgba(243,229,171,.6); background: rgba(232,164,176,.07); }
+    .tc-spread.sel { border-color: var(--bright); background: rgba(232,164,176,.15); box-shadow: 0 0 0 1px rgba(243,229,171,.25); }
+    .tc-sp-name { font-family: 'Playfair Display', Georgia, serif; font-size: 1.05rem; color: #f3ead0; line-height: 1.25; }
+    .tc-sp-short { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic;
+      font-size: .95rem; color: var(--gold); margin-top: .3rem; }
+    .tc-sp-intro { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1rem;
+      color: rgba(223,214,193,.7); line-height: 1.4; margin-top: .55rem; }
+    .tc-sp-count { font-family: 'Cormorant Garamond', Georgia, serif; font-size: .85rem;
+      letter-spacing: .14em; text-transform: uppercase; color: rgba(210,200,180,.45); margin-top: .6rem; }
+    .tc-spread-detail { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.05rem;
+      color: rgba(223,214,193,.75); max-width: 42rem; margin: 0 auto 1.6rem; line-height: 1.5; font-style: italic; }
+
     .tc-chips { display: flex; gap: .7rem; justify-content: center; flex-wrap: wrap; margin: 0 auto 2rem; }
     .tc-chip {
       cursor: pointer; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.1rem;
@@ -85,37 +104,47 @@ const AI_ENDPOINT = '/api/oracle';
       min-height: 1.8rem; margin-bottom: 1rem; letter-spacing: .08em; }
 
     /* cards */
-    .tc-cards { display: flex; gap: 1.4rem; justify-content: center; flex-wrap: wrap; margin: 0 auto 1.8rem; }
+    .tc-cards { display: flex; gap: .9rem; justify-content: center; flex-wrap: wrap; margin: 0 auto 1.8rem; }
     .tc-card {
-      width: 180px; height: 290px; border-radius: 16px; cursor: pointer; position: relative;
+      width: 150px; height: 250px; border-radius: 12px; cursor: pointer; position: relative;
       perspective: 1000px; background: transparent; flex-shrink: 0;
     }
-    @media (max-width: 620px) { .tc-card { width: 30vw; height: 48vw; max-width: 150px; max-height: 240px; } }
+    .tc-cards.many .tc-card { width: 122px; height: 204px; }
+    @media (max-width: 620px) {
+      .tc-card { width: 29vw; height: 48vw; max-width: 132px; max-height: 220px; }
+      .tc-cards.many .tc-card { width: 26vw; height: 43vw; max-width: 112px; max-height: 186px; }
+    }
     .tc-card-inner { position: relative; width: 100%; height: 100%; transition: transform .8s cubic-bezier(.3,.1,.4,1); transform-style: preserve-3d; }
     .tc-card.flipped .tc-card-inner { transform: rotateY(180deg); }
-    .tc-face { position: absolute; inset: 0; backface-visibility: hidden; border-radius: 16px;
-      display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 1rem; }
+    .tc-face { position: absolute; inset: 0; backface-visibility: hidden; border-radius: 12px; overflow: hidden; }
     .tc-back {
       background: radial-gradient(circle at 50% 35%, rgba(168,85,247,.25), transparent 65%),
         linear-gradient(150deg, #241437, #0e0719);
       border: 1px solid rgba(232,164,176,.5); box-shadow: 0 14px 40px -12px rgba(0,0,0,.8), inset 0 0 24px rgba(0,0,0,.6);
+      display: flex; flex-direction: column; align-items: center; justify-content: center; padding: .6rem;
     }
-    .tc-back .glyph { font-size: 3.2rem; filter: drop-shadow(0 0 14px rgba(232,164,176,.6)); }
+    .tc-back .glyph { font-size: 2.4rem; filter: drop-shadow(0 0 14px rgba(232,164,176,.6)); }
     .tc-back .pos { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic;
-      color: rgba(223,214,193,.7); font-size: 1.05rem; margin-top: .8rem; }
+      color: rgba(223,214,193,.7); font-size: .95rem; margin-top: .7rem; line-height: 1.2; }
     .tc-front {
       transform: rotateY(180deg); background: linear-gradient(160deg, #2b2350, #17112c);
       border: 1px solid var(--bright); box-shadow: 0 14px 40px -12px rgba(0,0,0,.8);
+      display: flex; flex-direction: column;
     }
-    .tc-front .roman { font-family: 'Playfair Display', Georgia, serif; font-size: 2rem; color: var(--bright); }
-    .tc-front .cname { font-family: 'Playfair Display', Georgia, serif; font-size: 1.15rem;
-      color: #f3ead0; line-height: 1.25; margin-top: .8rem; }
-    .tc-front .ori { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic;
-      font-size: .95rem; color: var(--gold); margin-top: .6rem; }
+    .tc-front img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .tc-card.rev .tc-front img { transform: rotate(180deg); }
+    .tc-front .meta {
+      position: absolute; left: 0; right: 0; bottom: 0; padding: .35rem .4rem .4rem;
+      background: linear-gradient(0deg, rgba(16,10,30,.94), rgba(16,10,30,.65) 70%, transparent);
+      text-align: center;
+    }
+    .tc-front .cname { font-family: 'Playfair Display', Georgia, serif; font-size: .82rem;
+      color: #f3ead0; line-height: 1.15; }
     .tc-front .poslabel { font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: .85rem; letter-spacing: .18em; text-transform: uppercase;
-      color: rgba(223,214,193,.55); position: absolute; bottom: 1rem; }
-    .tc-card.rev .tc-front .roman, .tc-card.rev .tc-front .cname { transform: rotate(180deg); }
+      font-size: .68rem; letter-spacing: .12em; text-transform: uppercase;
+      color: var(--gold); margin-top: .2rem; }
+    .tc-front .ori { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic;
+      font-size: .7rem; color: rgba(223,214,193,.65); margin-top: .1rem; }
 
     .tc-hint { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic;
       color: rgba(210,200,180,.6); font-size: 1.05rem; min-height: 1.6rem; margin-bottom: 1rem; }
@@ -130,7 +159,7 @@ const AI_ENDPOINT = '/api/oracle';
     textarea.tc-input::placeholder, input.tc-input::placeholder { color: rgba(210,200,180,.4); }
 
     /* report */
-    .tc-report { text-align: left; max-width: 42rem; margin: 0 auto; }
+    .tc-report { text-align: left; max-width: 44rem; margin: 0 auto; }
     .tc-report h3 { font-family: 'Playfair Display', Georgia, serif; color: var(--bright);
       font-size: 1.3rem; margin: 1.8rem 0 .5rem; }
     .tc-report p { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.2rem;
@@ -139,9 +168,15 @@ const AI_ENDPOINT = '/api/oracle';
     .tc-line { height: 1px; background: linear-gradient(90deg, transparent, rgba(232,164,176,.4), transparent); margin: 2rem 0; }
     .tc-obs { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.1rem;
       color: rgba(223,214,193,.75); padding: .5rem 0; border-bottom: 1px solid rgba(255,255,255,.06); }
+    .tc-obs b { color: var(--bright); font-weight: 600; }
+    .tc-relnotes { background: rgba(232,164,176,.07); border: 1px solid rgba(232,164,176,.2);
+      border-radius: 14px; padding: 1rem 1.2rem; margin-top: .8rem; }
+    .tc-relnotes div { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.05rem;
+      color: rgba(223,214,193,.8); padding: .3rem 0; line-height: 1.4; }
+    .tc-relnotes div::before { content: '✦'; color: var(--gold); margin-right: .6rem; }
 
     /* chat */
-    .tc-chat { max-width: 42rem; margin: 1.6rem auto 0; text-align: left; }
+    .tc-chat { max-width: 44rem; margin: 1.6rem auto 0; text-align: left; }
     .tc-msgs { max-height: 20rem; overflow-y: auto; padding-right: .4rem; }
     .tc-msg { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.15rem;
       line-height: 1.5; padding: .7rem 1rem; border-radius: 14px; margin-bottom: .6rem; max-width: 85%; }
@@ -154,9 +189,8 @@ const AI_ENDPOINT = '/api/oracle';
     .tc-disclaimer { font-family: 'Cormorant Garamond', Georgia, serif; font-size: .95rem;
       color: rgba(210,200,180,.45); margin-top: 3rem; text-align: center; }
 
-    /* saved records */
     .tc-rec { display: flex; align-items: center; gap: .8rem; justify-content: space-between;
-      max-width: 42rem; margin: 0 auto; padding: .7rem 1rem; border-radius: 12px;
+      max-width: 44rem; margin: 0 auto; padding: .7rem 1rem; border-radius: 12px;
       background: rgba(255,255,255,.04); border: 1px solid rgba(232,164,176,.18); margin-bottom: .5rem; }
     .tc-rec-txt { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.05rem;
       color: rgba(243,234,208,.85); text-align: left; flex: 1; }
@@ -173,15 +207,19 @@ const AI_ENDPOINT = '/api/oracle';
   <div class="tc-stars" id="tcStars"></div>
   <div class="tc-inner" data-ai-endpoint={AI_ENDPOINT}>
     <h1 class="tc-title">{title}</h1>
-    <p class="tc-sub">{summary || 'Choose your numbers. Turn the cards. Stay for the conversation.'}</p>
+    <p class="tc-sub">{summary || 'Choose a spread, pick your numbers, turn the cards. Stay for the conversation.'}</p>
     <div class="tc-progress" id="tcProgress">
       <span class="tc-dot on"></span><span class="tc-dot"></span><span class="tc-dot"></span>
-      <span class="tc-dot"></span><span class="tc-dot"></span>
+      <span class="tc-dot"></span><span class="tc-dot"></span><span class="tc-dot"></span>
     </div>
 
-    <!-- 1. focus -->
+    <!-- 1. spread + focus -->
     <section class="tc-step active" data-step="0">
-      <p class="tc-q">What is on your mind?</p>
+      <p class="tc-q">First, how many cards do you want to lay out?</p>
+      <p class="tc-note">Six spreads, from a quick three to the full ten-card cross. Tap one to see what each position means.</p>
+      <div class="tc-spreads" id="tcSpreads"></div>
+      <p class="tc-spread-detail" id="tcSpreadDetail"></p>
+      <p class="tc-q" style="margin-top:2rem">What is on your mind?</p>
       <p class="tc-note">You can hold a question silently, or just pick a direction.</p>
       <div class="tc-chips" id="tcChips">
         <span class="tc-chip sel" data-focus="general">An unspoken inner state</span>
@@ -193,12 +231,13 @@ const AI_ENDPOINT = '/api/oracle';
 
     <!-- 2. pick numbers -->
     <section class="tc-step" data-step="1">
-      <p class="tc-q">Pick three different numbers, 1 to 78</p>
-      <p class="tc-note">The order matters — first is Past, second Present, third Future. Each shuffle lays the deck out afresh.</p>
+      <p class="tc-q" id="tcPickQ">Pick three different numbers, 1 to 78</p>
+      <p class="tc-note" id="tcPickNote">The order matters — first is Past, second Present, third Future. Each shuffle lays the deck out afresh.</p>
       <div class="tc-picks" id="tcPicks">Your picks: —</div>
       <div class="tc-grid" id="tcGrid"></div>
       <div class="tc-actions">
         <button class="tc-btn ghost" id="tcShuffle">Shuffle again</button>
+        <button class="tc-btn ghost" id="tcBackToSpread">Change spread</button>
         <button class="tc-btn" id="tcConfirm" disabled>Turn the cards</button>
       </div>
     </section>
@@ -252,7 +291,7 @@ const AI_ENDPOINT = '/api/oracle';
     <p class="tc-disclaimer">For entertainment and self-reflection only. The cards cannot predict outcomes or replace professional advice.</p>
   </div>
 
-  <script define:vars={{ CARDS: CARDS, ENDPOINT: AI_ENDPOINT }}>
+  <script define:vars={{ CARDS: CARDS, SPREADS: SPREADS, ENDPOINT: AI_ENDPOINT }}>
     (function () {
       var stars = document.getElementById('tcStars');
       for (var i = 0; i < 42; i++) {
@@ -265,10 +304,15 @@ const AI_ENDPOINT = '/api/oracle';
         stars.appendChild(s);
       }
 
-      var POS = ['Past', 'Present', 'Future'];
-      var state = { step: 0, focus: 'general', picks: [], deck: [], drawn: [], revealed: 0, note: '', reading: null, history: [] };
+      var SB = {}; SPREADS.forEach(function (s) { SB[s.id] = s; });
+      var state = {
+        step: 0, focus: 'general', spreadId: 'three', picks: [], deck: [],
+        drawn: [], revealed: 0, note: '', reading: null, history: [], restored: false
+      };
       var steps = document.querySelectorAll('.tc-step');
       var dots = document.querySelectorAll('.tc-dot');
+      function spread() { return SB[state.spreadId] || SB.three; }
+      function POS() { return spread().positions; }
 
       function go(n) {
         state.step = n;
@@ -286,15 +330,56 @@ const AI_ENDPOINT = '/api/oracle';
         }
         return a;
       }
+      function el(tag, cls, text) {
+        var e = document.createElement(tag);
+        if (cls) e.className = cls;
+        if (text != null) e.textContent = text;
+        return e;
+      }
+
+      // ---- 牌阵选择 ----
+      function renderSpreads() {
+        var box = document.getElementById('tcSpreads');
+        box.innerHTML = '';
+        SPREADS.forEach(function (s) {
+          var d = el('div', 'tc-spread' + (s.id === state.spreadId ? ' sel' : ''));
+          d.dataset.id = s.id;
+          d.appendChild(el('div', 'tc-sp-name', s.name));
+          d.appendChild(el('div', 'tc-sp-short', s.short));
+          d.appendChild(el('div', 'tc-sp-intro', s.intro));
+          d.appendChild(el('div', 'tc-sp-count', s.count + ' cards'));
+          box.appendChild(d);
+        });
+        renderSpreadDetail();
+      }
+      function renderSpreadDetail() {
+        var s = spread();
+        document.getElementById('tcSpreadDetail').textContent =
+          s.positions.map(function (p, i) { return (i + 1) + '. ' + p + ' — ' + s.posNote[i]; }).join('   ·   ');
+        document.getElementById('tcPickQ').textContent =
+          'Pick ' + s.count + ' different numbers, 1 to 78';
+        document.getElementById('tcPickNote').textContent =
+          'The order matters. ' + s.positions.join(' → ') + '. Each shuffle lays the deck out afresh.';
+      }
+      document.getElementById('tcSpreads').addEventListener('click', function (e) {
+        var d = e.target.closest('.tc-spread');
+        if (!d) return;
+        state.spreadId = d.dataset.id;
+        renderSpreads();
+      });
+
+      // ---- 数字网格 ----
       function newDeck() {
         state.deck = shuffle(CARDS.map(function (_, i) { return i; }));
         state.picks = [];
         renderPicks(); renderGrid();
       }
       function renderPicks() {
+        var n = spread().count;
         document.getElementById('tcPicks').textContent =
-          'Your picks: ' + (state.picks.length ? state.picks.map(function (p) { return p + 1; }).join('  ·  ') : '—');
-        document.getElementById('tcConfirm').disabled = state.picks.length !== 3;
+          'Your picks (' + state.picks.length + '/' + n + '): ' +
+          (state.picks.length ? state.picks.map(function (p) { return p + 1; }).join('  ·  ') : '—');
+        document.getElementById('tcConfirm').disabled = state.picks.length !== n;
       }
       function renderGrid() {
         var g = document.getElementById('tcGrid');
@@ -302,12 +387,13 @@ const AI_ENDPOINT = '/api/oracle';
         for (var i = 0; i < 78; i++) {
           (function (n) {
             var b = document.createElement('div');
-            b.className = 'tc-num' + (state.picks.indexOf(n) >= 0 ? ' sel' : '') + (state.picks.indexOf(n) >= 0 ? ' used' : '');
+            var sel = state.picks.indexOf(n) >= 0;
+            b.className = 'tc-num' + (sel ? ' sel used' : '');
             b.textContent = n + 1;
             b.addEventListener('click', function () {
-              var k = state.picks.indexOf(n);
+              var k = state.picks.indexOf(n), lim = spread().count;
               if (k >= 0) state.picks.splice(k, 1);
-              else if (state.picks.length < 3) state.picks.push(n);
+              else if (state.picks.length < lim) state.picks.push(n);
               else return;
               renderPicks(); renderGrid();
             });
@@ -315,45 +401,47 @@ const AI_ENDPOINT = '/api/oracle';
           })(i);
         }
       }
-      function el(tag, cls, text) {
-        var e = document.createElement(tag);
-        if (cls) e.className = cls;
-        if (text != null) e.textContent = text;
-        return e;
-      }
+
+      // ---- 翻牌 ----
       function renderCards() {
         var wrap = document.getElementById('tcCards');
+        wrap.className = 'tc-cards' + (state.drawn.length > 5 ? ' many' : '');
         wrap.innerHTML = '';
+        var pos = POS();
         state.drawn.forEach(function (d, i) {
           var c = document.createElement('div');
           c.className = 'tc-card' + (d.reversed ? ' rev' : '') + (i < state.revealed ? ' flipped' : '');
-          c.dataset.i = i;
           var inner = el('div', 'tc-card-inner');
           var back = el('div', 'tc-face tc-back');
           back.appendChild(el('span', 'glyph', '✦'));
-          back.appendChild(el('span', 'pos', POS[i]));
+          back.appendChild(el('span', 'pos', pos[i]));
           var front = el('div', 'tc-face tc-front');
-          front.appendChild(el('span', 'roman', d.card.major ? String(d.card.num) : (d.card.suit || '').slice(0, 1).toUpperCase()));
-          front.appendChild(el('span', 'cname', d.card.name));
-          front.appendChild(el('span', 'ori', d.reversed ? 'Reversed' : 'Upright'));
-          front.appendChild(el('span', 'poslabel', POS[i]));
+          var img = document.createElement('img');
+          img.src = '/tarot-cards/' + d.card.id + '.webp';
+          img.alt = d.card.name;
+          img.loading = 'eager';
+          front.appendChild(img);
+          var meta = el('div', 'meta');
+          meta.appendChild(el('div', 'cname', d.card.name));
+          meta.appendChild(el('div', 'poslabel', pos[i]));
+          meta.appendChild(el('div', 'ori', d.reversed ? 'Reversed' : 'Upright'));
+          front.appendChild(meta);
           inner.appendChild(back); inner.appendChild(front);
           c.appendChild(inner);
           c.addEventListener('click', function () {
             if (i !== state.revealed) return;
             c.classList.add('flipped');
             state.revealed++;
-            var hints = [
-              'Sit with this one for a moment. Tap the next card.',
-              'Two are open. Tap the last one.',
-              'All three are open. Take a breath before you continue.'
-            ];
-            document.getElementById('tcHint').textContent = hints[Math.min(state.revealed - 1, 2)];
-            if (state.revealed === 3) document.getElementById('tcRevealActions').style.display = 'flex';
+            var left = state.drawn.length - state.revealed;
+            document.getElementById('tcHint').textContent = left === 0
+              ? 'All ' + state.drawn.length + ' are open. Take a breath before you continue.'
+              : 'Sit with this one for a moment. ' + left + ' still face down — tap the next card.';
+            if (left === 0) document.getElementById('tcRevealActions').style.display = 'flex';
           });
           wrap.appendChild(c);
         });
       }
+
       function msg(text, who) {
         var box = document.getElementById('tcMsgs');
         box.appendChild(el('div', 'tc-msg ' + who, text));
@@ -371,21 +459,37 @@ const AI_ENDPOINT = '/api/oracle';
       function renderReport(data) {
         var box = document.getElementById('tcReport');
         box.innerHTML = '';
-        box.appendChild(el('h3', '', 'The thread'));
+        var sp = spread();
+        box.appendChild(el('h3', '', sp.name));
+        box.appendChild(el('p', '', 'The thread'));
         box.appendChild(el('p', '', data.thread || ''));
+        if (data.relations) {
+          box.appendChild(el('h3', '', 'How the cards speak to each other'));
+          box.appendChild(el('p', '', data.relations));
+        }
+        if (Array.isArray(data.relationNotes) && data.relationNotes.length) {
+          var rn = el('div', 'tc-relnotes');
+          data.relationNotes.forEach(function (t) { rn.appendChild(el('div', '', t)); });
+          box.appendChild(rn);
+        }
         box.appendChild(el('h3', '', 'The mirror'));
         box.appendChild(el('p', '', data.mirror || ''));
         if (Array.isArray(data.cards) && data.cards.length) {
-          box.appendChild(el('h3', '', 'The three cards'));
-          data.cards.forEach(function (t, i) { box.appendChild(el('div', 'tc-obs', POS[i] + ' — ' + t)); });
+          box.appendChild(el('h3', '', 'Card by card'));
+          data.cards.forEach(function (t, i) {
+            var d = el('div', 'tc-obs');
+            var b = el('b', '', (sp.positions[i] || 'Position ' + (i + 1)) + ' — ');
+            d.appendChild(b);
+            d.appendChild(document.createTextNode(t));
+            box.appendChild(d);
+          });
         }
         if (data.question) box.appendChild(el('p', 'tc-quote', data.question));
       }
 
       // ---- 分享 / 保存 ----
-      var LS_KEY = 'ismind-three-card-records';
+      var LS_KEY = 'ismind-spread-records';
       function spreadCode() {
-        // 只编码牌与正逆位；不含问题、不含用户写下的文字。
         return state.drawn.map(function (d) { return d.card.id + (d.reversed ? 'r' : 'u'); }).join('.');
       }
       function loadRecords() {
@@ -393,9 +497,6 @@ const AI_ENDPOINT = '/api/oracle';
       }
       function saveRecords(list) {
         try { localStorage.setItem(LS_KEY, JSON.stringify(list.slice(0, 50))); } catch (e) { /* storage unavailable */ }
-      }
-      function shortLabel() {
-        return state.drawn.map(function (d) { return d.card.name; }).join(' · ');
       }
       function renderRecords() {
         var box = document.getElementById('tcRecords');
@@ -407,11 +508,11 @@ const AI_ENDPOINT = '/api/oracle';
           var row = el('div', 'tc-rec');
           var left = el('div');
           left.appendChild(el('div', 'tc-rec-txt', rec.label));
-          left.appendChild(el('div', 'tc-rec-date', rec.date));
+          left.appendChild(el('div', 'tc-rec-date', rec.date + (rec.spread ? '  ·  ' + rec.spread : '')));
           row.appendChild(left);
           var open = el('button', '', 'Open');
           open.addEventListener('click', function () {
-            location.hash = 'v1/' + rec.code;
+            location.hash = 'v2/' + (rec.sid || 'three') + '/' + rec.code;
             location.reload();
           });
           var del = el('button', '', 'Remove');
@@ -427,9 +528,7 @@ const AI_ENDPOINT = '/api/oracle';
         });
       }
       function copyText(text) {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          return navigator.clipboard.writeText(text);
-        }
+        if (navigator.clipboard && navigator.clipboard.writeText) return navigator.clipboard.writeText(text);
         var ta = document.createElement('textarea');
         ta.value = text; document.body.appendChild(ta); ta.select();
         try { document.execCommand('copy'); } finally { document.body.removeChild(ta); }
@@ -447,15 +546,14 @@ const AI_ENDPOINT = '/api/oracle';
         return y;
       }
       function makePoster() {
-        var W = 900, H = 1400;
+        var W = 900, H = 1500;
         var cv = document.createElement('canvas');
         cv.width = W; cv.height = H;
         var ctx = cv.getContext('2d');
         var g = ctx.createLinearGradient(0, 0, 0, H);
         g.addColorStop(0, '#2B2254'); g.addColorStop(0.5, '#1A1534'); g.addColorStop(1, '#241437');
         ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-        // soft glows
-        [[450, 120, 420], [100, 1200, 380], [820, 900, 340]].forEach(function (a) {
+        [[450, 120, 420], [100, 1300, 380], [820, 950, 340]].forEach(function (a) {
           var rg = ctx.createRadialGradient(a[0], a[1], 0, a[0], a[1], a[2]);
           rg.addColorStop(0, 'rgba(168,85,247,.22)'); rg.addColorStop(1, 'rgba(168,85,247,0)');
           ctx.fillStyle = rg; ctx.fillRect(0, 0, W, H);
@@ -463,65 +561,58 @@ const AI_ENDPOINT = '/api/oracle';
         ctx.strokeStyle = 'rgba(232,164,176,.35)'; ctx.lineWidth = 2;
         ctx.strokeRect(36, 36, W - 72, H - 72);
         ctx.textAlign = 'center';
-        ctx.fillStyle = '#F3E5AB';
-        ctx.font = '600 46px Georgia, serif';
-        ctx.fillText('Three-Card Reading', W / 2, 120);
-        ctx.fillStyle = 'rgba(223,214,193,.7)';
-        ctx.font = 'italic 26px Georgia, serif';
-        ctx.fillText('Past  ·  Present  ·  Future', W / 2, 166);
+        ctx.fillStyle = '#F3E5AB'; ctx.font = '600 44px Georgia, serif';
+        ctx.fillText(spread().name, W / 2, 120);
+        ctx.fillStyle = 'rgba(223,214,193,.7)'; ctx.font = 'italic 24px Georgia, serif';
+        ctx.fillText(spread().short, W / 2, 162);
 
-        // three card panels
-        var cw = 240, ch = 360, gap = 30, total = cw * 3 + gap * 2, x0 = (W - total) / 2, y0 = 220;
+        // draw card names in a compact grid
+        var n = state.drawn.length, cols = Math.min(n, 5), rows = Math.ceil(n / cols);
+        var cw = 150, ch = 60, gap = 12;
+        var total = cols * cw + (cols - 1) * gap, x0 = (W - total) / 2, y0 = 200;
         state.drawn.forEach(function (d, i) {
-          var x = x0 + i * (cw + gap);
+          var x = x0 + (i % cols) * (cw + gap), y = y0 + Math.floor(i / cols) * (ch + gap);
           ctx.fillStyle = 'rgba(255,255,255,.045)';
-          ctx.strokeStyle = 'rgba(243,229,171,.6)'; ctx.lineWidth = 1.5;
-          ctx.beginPath(); ctx.roundRect(x, y0, cw, ch, 16); ctx.fill(); ctx.stroke();
-          ctx.fillStyle = '#F3E5AB'; ctx.font = '600 40px Georgia, serif';
-          ctx.fillText(d.card.major ? String(d.card.num) : (d.card.suit || '').slice(0, 1).toUpperCase(), x + cw / 2, y0 + 90);
-          ctx.fillStyle = '#f3ead0'; ctx.font = '600 25px Georgia, serif';
-          var nm = d.card.name.split(' ');
-          var ny = y0 + 175;
-          var line = '', lines = [];
-          nm.forEach(function (w) {
-            var t = line ? line + ' ' + w : w;
-            if (ctx.measureText(t).width > cw - 40 && line) { lines.push(line); line = w; } else line = t;
-          });
-          if (line) lines.push(line);
-          lines.forEach(function (l) { ctx.fillText(l, x + cw / 2, ny); ny += 34; });
-          ctx.fillStyle = '#E8A4B0'; ctx.font = 'italic 21px Georgia, serif';
-          ctx.fillText(d.reversed ? 'Reversed' : 'Upright', x + cw / 2, y0 + 280);
-          ctx.fillStyle = 'rgba(223,214,193,.55)'; ctx.font = '19px Georgia, serif';
-          ctx.fillText(POS[i].toUpperCase(), x + cw / 2, y0 + 325);
+          ctx.strokeStyle = 'rgba(243,229,171,.5)'; ctx.lineWidth = 1.2;
+          ctx.beginPath(); ctx.roundRect(x, y, cw, ch, 10); ctx.fill(); ctx.stroke();
+          ctx.fillStyle = '#f3ead0'; ctx.font = '600 17px Georgia, serif';
+          var nm = d.card.name, shown = nm;
+          while (ctx.measureText(shown).width > cw - 16 && shown.length > 4) shown = shown.slice(0, -2) + '…';
+          ctx.fillText(shown, x + cw / 2, y + 26);
+          ctx.fillStyle = '#E8A4B0'; ctx.font = 'italic 15px Georgia, serif';
+          ctx.fillText((d.reversed ? 'Reversed' : 'Upright') + '  ·  ' + (spread().positions[i] || ''), x + cw / 2, y + 48);
         });
 
-        // reading text
         ctx.textAlign = 'left';
-        var ty = 650;
-        ctx.fillStyle = '#F3E5AB'; ctx.font = '600 26px Georgia, serif';
-        ctx.fillText('The thread', 80, ty); ty += 18;
-        ctx.fillStyle = 'rgba(243,234,208,.9)'; ctx.font = '24px Georgia, serif';
-        ty = wrapText(ctx, (state.reading && state.reading.thread) || '', 80, ty + 34, W - 160, 38) + 34;
-        ctx.fillStyle = '#F3E5AB'; ctx.font = '600 26px Georgia, serif';
-        ctx.fillText('The mirror', 80, ty); ty += 18;
-        ctx.fillStyle = 'rgba(243,234,208,.9)'; ctx.font = '24px Georgia, serif';
-        ty = wrapText(ctx, (state.reading && state.reading.mirror) || '', 80, ty + 34, W - 160, 38) + 30;
+        var ty = y0 + rows * (ch + gap) + 30;
+        function section(title, text, size) {
+          if (!text) return;
+          ctx.fillStyle = '#F3E5AB'; ctx.font = '600 26px Georgia, serif';
+          ctx.fillText(title, 80, ty); ty += 12;
+          ctx.fillStyle = 'rgba(243,234,208,.9)'; ctx.font = (size || 23) + 'px Georgia, serif';
+          ty = wrapText(ctx, text, 80, ty + 34, W - 160, 36) + 30;
+        }
+        section('The thread', state.reading && state.reading.thread);
+        section('How the cards speak to each other', state.reading && state.reading.relations);
+        section('The mirror', state.reading && state.reading.mirror);
         if (state.reading && state.reading.question) {
-          ctx.fillStyle = '#E8A4B0'; ctx.font = 'italic 25px Georgia, serif';
-          ty = wrapText(ctx, state.reading.question, 80, ty, W - 160, 36) + 20;
+          ctx.fillStyle = '#E8A4B0'; ctx.font = 'italic 24px Georgia, serif';
+          ty = wrapText(ctx, state.reading.question, 80, ty, W - 160, 34) + 20;
         }
         ctx.textAlign = 'center';
         ctx.fillStyle = 'rgba(210,200,180,.45)'; ctx.font = 'italic 19px Georgia, serif';
-        ctx.fillText('is-mind.com  ·  for entertainment and self-reflection', W / 2, H - 70);
+        ctx.fillText('is-mind.com  ·  for entertainment and self-reflection', W / 2, H - 60);
         return cv;
       }
 
-      // ---- 从链接还原牌阵（不含问题与私密文字） ----
+      // ---- 从链接还原牌阵 ----
       function restoreFromHash() {
-        var m = (location.hash || '').match(/v1\/([a-z0-9.]+)/i);
+        var m = (location.hash || '').match(/v2\/([a-z]+)\/([a-z0-9.]+)/i);
         if (!m) return false;
-        var parts = m[1].split('.');
-        if (parts.length !== 3) return false;
+        var sid = m[1];
+        if (!SB[sid]) return false;
+        var parts = m[2].split('.');
+        if (parts.length !== SB[sid].count) return false;
         var byId = {};
         CARDS.forEach(function (c) { byId[c.id] = c; });
         var drawn = parts.map(function (p) {
@@ -529,15 +620,16 @@ const AI_ENDPOINT = '/api/oracle';
           return byId[id] ? { card: byId[id], reversed: rev } : null;
         });
         if (drawn.some(function (d) { return !d; })) return false;
+        state.spreadId = sid;
         state.drawn = drawn;
-        state.revealed = 3;
+        state.revealed = drawn.length;
         state.restored = true;
-        renderCards();
+        renderSpreads(); renderCards();
         document.getElementById('tcHint').textContent = 'Restored from a shared link. The cards are shown as they were drawn.';
         return true;
       }
 
-      // step 0 -> 1
+      // ---- 步骤流转 ----
       document.getElementById('tcChips').addEventListener('click', function (e) {
         var chip = e.target.closest('.tc-chip');
         if (!chip) return;
@@ -547,20 +639,19 @@ const AI_ENDPOINT = '/api/oracle';
       });
       document.getElementById('tcGoPick').addEventListener('click', function () { newDeck(); go(1); });
       document.getElementById('tcShuffle').addEventListener('click', newDeck);
+      document.getElementById('tcBackToSpread').addEventListener('click', function () { go(0); });
 
-      // step 1 -> 2
       document.getElementById('tcConfirm').addEventListener('click', function () {
         state.drawn = state.picks.map(function (n) {
           return { card: CARDS[state.deck[n]], reversed: Math.random() < 0.5 };
         });
         state.revealed = 0;
+        state.restored = false;
         document.getElementById('tcHint').textContent = 'Tap the first card.';
         document.getElementById('tcRevealActions').style.display = 'none';
         renderCards();
         go(2);
       });
-
-      // step 2 -> 3
       document.getElementById('tcToNote').addEventListener('click', function () {
         if (state.restored) { go(3); getReading(); return; }
         go(3);
@@ -574,11 +665,12 @@ const AI_ENDPOINT = '/api/oracle';
       async function getReading() {
         state.note = document.getElementById('tcNote').value.trim();
         var wait = document.getElementById('tcWait');
-        wait.textContent = 'Reading the spread…';
+        wait.textContent = 'Reading ' + state.drawn.length + ' cards…';
         document.getElementById('tcGetReading').disabled = true;
         try {
           var data = await post({
-            mode: 'three-card',
+            mode: 'spread',
+            spreadId: state.spreadId,
             focus: state.focus,
             note: state.note,
             cards: state.drawn.map(function (d) { return { id: d.card.id, reversed: d.reversed }; })
@@ -587,10 +679,11 @@ const AI_ENDPOINT = '/api/oracle';
           state.history = [];
           document.getElementById('tcMsgs').innerHTML = '';
           renderReport(data);
-          var ctx = 'Spread: ' + state.drawn.map(function (d, i) {
-            return POS[i] + ' ' + d.card.name + (d.reversed ? ' (reversed)' : '');
-          }).join(', ') + '. Focus: ' + state.focus + '. Reading: ' + (data.thread || '') + ' ' + (data.mirror || '');
-          state.context = ctx;
+          var pos = POS();
+          state.context = 'Spread: ' + spread().name + '. ' + state.drawn.map(function (d, i) {
+            return pos[i] + ' ' + d.card.name + (d.reversed ? ' (reversed)' : '');
+          }).join(', ') + '. Focus: ' + state.focus +
+            '. Reading: ' + (data.thread || '') + ' ' + (data.relations || '') + ' ' + (data.mirror || '');
           go(4);
         } catch (err) {
           wait.textContent = 'The reading could not be reached. Please try again in a moment.';
@@ -599,7 +692,6 @@ const AI_ENDPOINT = '/api/oracle';
         }
       }
 
-      // step 4 chat
       async function send() {
         var input = document.getElementById('tcChatInput');
         var text = input.value.trim();
@@ -634,20 +726,19 @@ const AI_ENDPOINT = '/api/oracle';
         go(0);
       });
 
-      // share buttons
       var shareWait = document.getElementById('tcShareWait');
       document.getElementById('tcCopyLink').addEventListener('click', async function () {
-        var url = location.origin + location.pathname + '#v1/' + spreadCode();
+        var url = location.origin + location.pathname + '#v2/' + state.spreadId + '/' + spreadCode();
         try {
           await copyText(url);
-          shareWait.textContent = 'Link copied. It shows the cards only — not your question or notes.';
+          shareWait.textContent = 'Link copied. It shows the spread and cards only — not your question or notes.';
         } catch (e) { shareWait.textContent = 'Could not copy. Please copy the address from the bar.'; }
       });
       document.getElementById('tcSavePoster').addEventListener('click', function () {
         try {
           var cv = makePoster();
           var a = document.createElement('a');
-          a.download = 'three-card-reading.png';
+          a.download = 'tarot-reading.png';
           a.href = cv.toDataURL('image/png');
           document.body.appendChild(a); a.click(); document.body.removeChild(a);
           shareWait.textContent = 'Image saved. Long-press or download from your browser to keep it.';
@@ -656,18 +747,21 @@ const AI_ENDPOINT = '/api/oracle';
       document.getElementById('tcSaveRecord').addEventListener('click', function () {
         var code = spreadCode();
         var list = loadRecords().filter(function (x) { return x.code !== code; });
-        list.unshift({ code: code, label: shortLabel(), date: new Date().toLocaleDateString() });
+        list.unshift({
+          code: code, sid: state.spreadId, spread: spread().name,
+          label: state.drawn.map(function (d) { return d.card.name; }).join(' · '),
+          date: new Date().toLocaleDateString()
+        });
         saveRecords(list);
         renderRecords();
         shareWait.textContent = 'Saved on this device only.';
       });
 
-      // 打开分享链接时，直接展示牌阵（跳过抽牌，不生成解读）
+      renderSpreads();
       if (restoreFromHash()) {
         go(2);
         document.getElementById('tcRevealActions').style.display = 'flex';
-        var readBtn = document.getElementById('tcToNote');
-        readBtn.textContent = 'Read these cards';
+        document.getElementById('tcToNote').textContent = 'Read these cards';
         renderRecords();
       }
     })();

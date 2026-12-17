@@ -3,6 +3,8 @@
 // 密钥只存在于服务端环境变量 AI_API_KEY，绝不下发到浏览器。
 
 import MEANINGS from './card-meanings.json' with { type: 'json' };
+import { SPREAD_BY_ID } from './spreads.js';
+import { analyseRelations } from './relations.js';
 
 const AI_API_URL = process.env.AI_API_URL || 'https://api.deepseek.com/chat/completions';
 const AI_MODEL = process.env.AI_MODEL || 'deepseek-chat';
@@ -91,40 +93,49 @@ const BASE_RULES = [
   'Reply in English unless the user wrote in Chinese.',
 ].join('\n');
 
-// ---- 三牌解读：一次调用生成报告 ----
-function buildThreeCardPrompt(body) {
-  const { cards, focus, note } = body;
-  if (!Array.isArray(cards) || cards.length !== 3) return null;
-  const positions = ['Past', 'Present', 'Future'];
+// ---- 牌阵解读：一次调用生成报告（支持 3–10 张牌）----
+function buildSpreadPrompt(body) {
+  const { cards, focus, note, spreadId } = body;
+  const spread = SPREAD_BY_ID[spreadId] || SPREAD_BY_ID.three;
+  if (!Array.isArray(cards) || cards.length !== spread.count) return null;
   const lines = cards.map((c, i) => {
     const m = MEANINGS[c.id];
     if (!m) return null;
     const meaning = c.reversed ? m.rev : m.up;
-    return `${positions[i]} — ${m.name}${c.reversed ? ' (reversed)' : ' (upright)'}\n` +
+    return `${spread.positions[i]} (${spread.posNote[i]}) — ${m.name}${c.reversed ? ' (reversed)' : ' (upright)'}\n` +
       `  Traditional keywords: ${meaning}\n` +
-      `  Image: ${m.desc.slice(0, 260)}`;
+      `  Image: ${m.desc.slice(0, 200)}`;
   });
   if (lines.some((l) => l === null)) return null;
 
+  const rel = analyseRelations(cards, MEANINGS);
   const focusText =
     focus === 'love' ? 'relationships and closeness' :
     focus === 'career' ? 'work and direction' : 'an inner state they cannot quite name';
 
-  return `${BASE_RULES}
+  return {
+    prompt: `${BASE_RULES}
 
-The user drew three cards for a Past / Present / Future spread, focused on ${focusText}.
+The user drew ${spread.count} cards for the "${spread.name}" spread (${spread.short}), focused on ${focusText}.
 
 ${lines.join('\n\n')}
+
+CLASSICAL NOTES ON HOW THESE CARDS RELATE (use as grounding, do not quote or list them):
+${rel.rules.map((r, i) => `${i + 1}. ${r}`).join('\n')}
 ${note ? `\nThe user wrote this about what they noticed: "${String(note).slice(0, 300)}"\nWeave it in naturally as a clue; do not quote it back verbatim.` : ''}
 
-Write ONE reading with four parts, in English:
-1. "thread": 70-100 words. Find the thread connecting the three cards. Mirror the movement from past to future without predicting events.
-2. "mirror": 50-70 words. What this spread may be reflecting about the user right now.
-3. "question": one reflective question under 20 words.
-4. "cards": an array of 3 short strings (max 18 words each), one per position, naming the card and one gentle observation.
+Write ONE reading in English with five parts:
+1. "thread": 80-120 words. Find the thread connecting the cards across their positions. Trace the movement of the spread without predicting events.
+2. "relations": 50-80 words. Specifically about how the cards speak to each other — echoes, tensions, what repeats, what shifts from one position to the next. Ground this in the classical notes above, but write it as natural prose, never as a list of rules.
+3. "mirror": 50-70 words. What this spread may be reflecting about the user right now.
+4. "question": one reflective question under 20 words.
+5. "cards": an array of ${spread.count} short strings (max 16 words each), one per position, naming the card and one gentle observation.
 
 Output STRICT JSON only, no other text:
-{"thread":"...","mirror":"...","question":"...","cards":["...","...","..."]}`;
+{"thread":"...","relations":"...","mirror":"...","question":"...","cards":[...]}`,
+    rel,
+    spread,
+  };
 }
 
 // ---- 报告后的追问：多轮对话 ----
@@ -132,7 +143,7 @@ function buildChatMessages(body) {
   const messages = Array.isArray(body.messages) ? body.messages.slice(-20) : [];
   const context = body.context || '';
   const system = `${BASE_RULES}
-You are continuing a conversation about a three-card tarot spread. Keep replies 40-90 words, warm and conversational.
+You are continuing a conversation about a tarot spread. Keep replies 40-90 words, warm and conversational.
 ${context ? `\nThe spread and the reading so far:\n${String(context).slice(0, 1500)}\nContinue naturally; do not restate it.` : ''}`;
   return [{ role: 'system', content: system }, ...messages];
 }
@@ -183,13 +194,15 @@ export default async function handler(req, res) {
   }
 
   const mode = body.mode || 'reading';
-  let messages, maxTokens, timeoutMs, shape;
+  let messages, maxTokens, timeoutMs, shape, rel = null, spread = null;
 
-  if (mode === 'three-card') {
-    const prompt = buildThreeCardPrompt(body);
-    if (!prompt) { res.status(400).json({ error: 'Need exactly 3 valid cards' }); return; }
-    messages = [{ role: 'user', content: prompt }];
-    maxTokens = 900; timeoutMs = 25000; shape = 'three';
+  if (mode === 'three-card' || mode === 'spread') {
+    const built = buildSpreadPrompt(body);
+    if (!built) { res.status(400).json({ error: 'Cards do not match the chosen spread' }); return; }
+    messages = [{ role: 'user', content: built.prompt }];
+    rel = built.rel; spread = built.spread;
+    const n = spread.count;
+    maxTokens = 600 + n * 70; timeoutMs = 25000 + n * 1000; shape = 'three';
   } else if (mode === 'chat') {
     const msgs = buildChatMessages(body);
     if (msgs.length < 2) { res.status(400).json({ error: 'Missing messages' }); return; }
@@ -208,9 +221,12 @@ export default async function handler(req, res) {
     if (shape === 'three') {
       res.status(200).json({
         thread: parsed?.thread || content.slice(0, 600),
+        relations: parsed?.relations || '',
         mirror: parsed?.mirror || '',
         question: parsed?.question || '',
-        cards: Array.isArray(parsed?.cards) ? parsed.cards.slice(0, 3) : [],
+        cards: Array.isArray(parsed?.cards) ? parsed.cards.slice(0, spread?.count || 3) : [],
+        relationNotes: rel ? rel.notes : [],
+        spreadId: spread ? spread.id : 'three',
       });
     } else if (shape === 'chat') {
       res.status(200).json({ reply: content.slice(0, 1200) });
