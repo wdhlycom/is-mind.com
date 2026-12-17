@@ -622,6 +622,10 @@ const AI_ENDPOINT = '/api/oracle';
         if (drawn.some(function (d) { return !d; })) return false;
         state.spreadId = sid;
         state.drawn = drawn;
+        drawn.forEach(function (d) {
+          var im = new Image();
+          im.src = '/tarot-cards/' + d.card.id + '.webp';
+        });
         state.revealed = drawn.length;
         state.restored = true;
         renderSpreads(); renderCards();
@@ -644,6 +648,11 @@ const AI_ENDPOINT = '/api/oracle';
       document.getElementById('tcConfirm').addEventListener('click', function () {
         state.drawn = state.picks.map(function (n) {
           return { card: CARDS[state.deck[n]], reversed: Math.random() < 0.5 };
+        });
+        // 预取本次牌图，避免翻牌瞬间空白
+        state.drawn.forEach(function (d) {
+          var im = new Image();
+          im.src = '/tarot-cards/' + d.card.id + '.webp';
         });
         state.revealed = 0;
         state.restored = false;
