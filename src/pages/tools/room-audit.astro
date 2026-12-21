@@ -1,0 +1,129 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { AFFILIATES } from '../../config/affiliates';
+const ORANUM_URL = AFFILIATES.oranum.home;
+---
+<BaseLayout title="Feng Shui Room Audit" description="A two-minute feng shui check for your bedroom, desk, entryway or living room: light, clutter, flow and rest scored, with fixes for the weakest area.">
+  <style is:global>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap');
+
+.tool-page{min-height:100vh;background:radial-gradient(ellipse at 50% -10%,#2B2254 0%,transparent 55%),radial-gradient(ellipse at 80% 110%,#322968 0%,transparent 50%),linear-gradient(180deg,#1A1534,#1A1534);padding:4.5rem 1.25rem 5rem;position:relative}
+.tool-page:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 12% 18%,rgba(255,255,255,.8),transparent),radial-gradient(1px 1px at 82% 12%,rgba(255,255,255,.6),transparent),radial-gradient(1.5px 1.5px at 68% 38%,rgba(255,255,255,.5),transparent),radial-gradient(1px 1px at 28% 62%,rgba(255,255,255,.55),transparent),radial-gradient(1.5px 1.5px at 90% 74%,rgba(255,255,255,.65),transparent),radial-gradient(1px 1px at 6% 86%,rgba(255,255,255,.5),transparent)}
+.tool-head{position:relative;z-index:2;text-align:center;max-width:760px;margin:0 auto 2rem}
+.tool-kicker{display:inline-block;font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;color:#E8A4B0;margin-bottom:.8rem}
+.tool-title{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:clamp(2rem,5.5vw,3.2rem);line-height:1.12;margin:0;background:linear-gradient(90deg,#e8d8b8,#F3E5AB,#c0a880);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.tool-wrap{position:relative;z-index:2}
+.tool-wrap .card{margin-top:0}
+.tool-seo{position:relative;z-index:2;max-width:680px;margin:2.6rem auto 0;color:rgba(233,224,203,.85);font-family:Georgia,serif;font-size:1.02rem;line-height:1.7}
+.tool-seo a{color:#F3E5AB}
+
+
+
+.card{max-width:680px;margin:40px auto;background:#fffdf8;border:1px solid #e3d9c6;border-radius:16px;padding:32px;box-shadow:0 8px 30px rgba(80,60,30,.08)}
+h1{font-size:28px;line-height:1.25} .sub{color:#6b6252;font-style:italic}
+.bar{height:6px;background:#eee3cf;border-radius:3px;overflow:hidden;margin:20px 0}
+.bar i{display:block;height:100%;background:#b98a3e;width:0;transition:width .3s}
+button.opt{display:block;width:100%;text-align:left;margin:10px 0;padding:14px 16px;border:1px solid #ddd0b8;border-radius:12px;background:#fff;font:inherit;cursor:pointer;min-height:48px}
+button.opt:hover,button.opt:focus-visible{border-color:#b98a3e;background:#fbf6ea}
+.q{font-size:20px;margin:8px 0 16px}.meta{color:#8a7d63;font-size:14px}
+a.btn{display:inline-block;margin:12px 8px 0 0;padding:12px 18px;background:#2e2a24;color:#f7f2e9;border-radius:999px;text-decoration:none}
+a.ghost{background:transparent;color:#2e2a24;border:1px solid #2e2a24}
+.score{font-size:56px;line-height:1;margin:8px 0}
+.dim{margin:14px 0}.dim .row{display:flex;justify-content:space-between;font-size:15px}
+.dim .bar{margin:6px 0 0}
+ul.fixes{padding-left:20px} ul.fixes li{margin:10px 0;line-height:1.5}
+.privacy{color:#8a7d63;font-size:14px;font-style:italic;margin-top:24px}
+@media(max-width:480px){.card{padding:22px;margin:16px auto}h1{font-size:24px}}
+
+  </style>
+  <main class="tool-page">
+    <div class="tool-head">
+      <span class="tool-kicker">Interactive</span>
+      <h1 class="tool-title">Feng Shui Room Audit</h1>
+    </div>
+    <div class="tool-wrap">
+<div class="card" id="app" aria-live="polite"></div>
+<script is:inline define:vars={{ ORANUM_URL }}>
+const ROOMS={
+ bedroom:{name:"Bedroom",slug:"/feng-shui/feng-shui-bedroom-sleep/",tip:"In a bedroom, rest outranks everything: if one change only, make the bed the calmest, clearest surface in the room."},
+ desk:{name:"Desk / Home Office",slug:"/feng-shui/feng-shui-desk-focus/",tip:"At a desk, flow is focus: whatever your eyes land on when you look up is what your mind returns to."},
+ entry:{name:"Entryway",slug:"/feng-shui/feng-shui-entryway/",tip:"The entryway sets the tone for the whole home — it is the first thing your nervous system reads when you walk in."},
+ living:{name:"Living Room",slug:"/feng-shui/",tip:"A living room works when people can face each other without anything tall or sharp between them."}
+};
+// dim: light | clutter | flow | rest ; each option scores 0-3
+const Q=[
+ {dim:"light",q:"How does daylight reach this room during the day?",opts:["Barely — it feels dim even at noon","Some, but corners stay gloomy","Decent light most of the day","Bright and even, windows unblocked"]},
+ {dim:"light",q:"In the evening, what does the lighting feel like?",opts:["One harsh overhead light","Bright but flat, no warmth","A mix, mostly comfortable","Layered and warm — lamps at sitting height"]},
+ {dim:"clutter",q:"Look at the flat surfaces. Honestly?",opts:["Covered — piles on piles","A few permanent piles","Mostly clear, one messy spot","Clear, everything has a home"]},
+ {dim:"clutter",q:"Is there anything here you have been meaning to fix, return, or throw away?",opts:["Several things, for months","One or two, nagging at me","Just something small","Nothing — it is handled"]},
+ {dim:"clutter",q:"When you walk in, where does your eye land first?",opts:["On the mess, every time","On something that annoys me","Nothing in particular","On something I actually like"]},
+ {dim:"flow",q:"Can you walk through the room without sidestepping anything?",opts:["No — it is an obstacle course","Mostly, one tight squeeze","Yes, paths are clear","Yes, and it feels spacious"]},
+ {dim:"flow",q:"Does the door open fully, with nothing behind it?",opts:["No, it bangs into stuff","Almost — something is behind it","Yes, fully","Yes, and the entry feels welcoming"]},
+ {dim:"flow",q:"From where you sit or lie, can you see the door without turning around?",opts:["My back is to the door","Only if I twist around","Yes, at an angle","Yes, comfortably — I feel settled"]},
+ {dim:"rest",q:"How does the air feel in here?",opts:["Stale, stuffy, a bit heavy","Fine, but windows rarely open","Fresh most days","Fresh, and there is something living — a plant"]},
+ {dim:"rest",q:"What is the screen situation in this room?",opts:["Screens on, glowing, always within reach","A screen faces me where I rest","Screens exist but get put away","This room is mostly screen-free"]}
+];
+const DIMS={
+ light:{name:"Light",slug:"/feng-shui/",amazon:"https://www.amazon.com/s?k=warm+table+lamp",amazonLabel:"See warm lamps on Amazon",
+  fixes:["Unblock the window first: move anything tall standing in front of it and open curtains fully in the morning — daylight is the cheapest energy shift there is.",
+         "Replace the single overhead glare with one warm lamp at sitting height; light at eye level tells the body it is evening, not an office.",
+         "Put a mirror or a pale surface opposite the window to bounce what light you have deeper into the room."]},
+ clutter:{name:"Clutter",slug:"/feng-shui/space-clearing-energy-cleansing/",amazon:"https://www.amazon.com/s?k=simple+storage+boxes",amazonLabel:"See simple storage on Amazon",
+  fixes:["Clear one surface completely — just one — and keep it empty for a week. A single calm surface changes how the whole room reads.",
+         "Deal with the one broken or pending item today: fix it, return it, or let it go. Unfinished things quietly tax attention every time you pass them.",
+         "Give the permanent pile a closed box or basket with a lid. Out of sight is not denial here — visual noise is the problem, and a lid solves it."]},
+ flow:{name:"Flow",slug:"/feng-shui/bagua-map-five-elements/",amazon:"https://www.amazon.com/s?k=simple+storage+boxes",amazonLabel:"See space-saving storage on Amazon",
+  fixes:["Open the door fully and clear whatever is behind it. A door that cannot open is the classic blocked-qi picture — and it genuinely feels like squeezing into your own room.",
+         "Walk your main path through the room and move the one thing you sidestep. Paths are where a room breathes.",
+         "Turn your chair or bed so you can see the door without twisting. Feeling settled in a room is mostly this one angle."]},
+ rest:{name:"Rest & Air",slug:"/feng-shui/feng-shui-bedroom-sleep/",amazon:"https://www.amazon.com/s?k=easy+care+houseplants",amazonLabel:"See easy houseplants on Amazon",
+  fixes:["Open a window for ten minutes every morning, even in winter. Stale air is the fastest way a room starts to feel heavy.",
+         "Move charging cables and glowing screens out of your line of rest — charge the phone across the room or outside it.",
+         "Add one living thing: a hardy plant you cannot easily kill. It is not magic, it is a daily visual cue that the room is alive and tended."]}
+};
+let room=null,step=0,scores=null,maxScores=null;
+const app=document.getElementById('app');
+function reset(){room=null;step=0;scores={light:0,clutter:0,flow:0,rest:0};maxScores={light:0,clutter:0,flow:0,rest:0};Q.forEach(q=>maxScores[q.dim]+=3);}
+function pickRoom(key){room=key;step=1;render();}
+function answer(i){const q=Q[step-1];scores[q.dim]+=i;step++;render();}
+function render(){
+ if(step===0){
+  app.innerHTML=`<h1>Feng Shui Room Audit</h1><p class="sub">Ten honest questions about one room. Two minutes, no compass required.</p><p>Which room feels most “off” lately?</p>`
+   +Object.keys(ROOMS).map(k=>`<button class="opt" onclick="pickRoom('${k}')">${ROOMS[k].name}</button>`).join('')
+   +`<p class="privacy">Your answers stay in your browser. Nothing is uploaded.</p>`;
+  return;
+ }
+ if(step<=Q.length){
+  const q=Q[step-1];
+  app.innerHTML=`<div class="meta">${ROOMS[room].name} · Question ${step} of ${Q.length}</div>
+   <div class="bar" role="progressbar" aria-valuenow="${step-1}" aria-valuemin="0" aria-valuemax="${Q.length}"><i style="width:${(step-1)/Q.length*100}%"></i></div>
+   <div class="q">${q.q}</div>`
+   +q.opts.map((o,i)=>`<button class="opt" onclick="answer(${i})">${o}</button>`).join('');
+  return;
+ }
+ const pct={};let total=0,max=0;
+ Object.keys(DIMS).forEach(d=>{pct[d]=Math.round(scores[d]/maxScores[d]*100);total+=scores[d];max+=maxScores[d];});
+ const overall=Math.round(total/max*100);
+ const grade=overall>=80?"A room that supports you":overall>=60?"Good bones, a few leaks":overall>=40?"Workable, but it is costing you":"This room is working against you";
+ const lowest=Object.keys(DIMS).sort((a,b)=>pct[a]-pct[b])[0];
+ const d=DIMS[lowest];
+ try{localStorage.setItem("ismind:room-audit:v1",JSON.stringify({room,overall,pct,ts:Date.now()}));}catch(e){}
+ app.innerHTML=`<div class="meta">Your ${ROOMS[room].name} audit</div>
+  <div class="score">${overall}<span style="font-size:22px;color:#8a7d63"> / 100</span></div>
+  <h1 style="font-size:24px">${grade}</h1>
+  <p class="sub">${ROOMS[room].tip}</p>`
+  +Object.keys(DIMS).map(k=>`<div class="dim"><div class="row"><span>${DIMS[k].name}</span><span>${pct[k]}</span></div><div class="bar"><i style="width:${pct[k]}%"></i></div></div>`).join('')
+  +`<h2 style="font-size:20px;margin-top:28px">Start with ${d.name} — three fixes, in order</h2>
+  <ul class="fixes">${d.fixes.map(f=>`<li>${f}</li>`).join('')}</ul>
+  <a class="btn" href="${ROOMS[room].slug}">Read the ${ROOMS[room].name} feng shui guide</a>
+  <a class="btn ghost" href="${d.slug}">More on ${d.name.toLowerCase()}</a>
+  <a class="btn ghost" href="${d.amazon}" rel="sponsored nofollow noopener" rel="sponsored nofollow noopener" target="_blank">${d.amazonLabel}</a>
+  <button class="opt" style="margin-top:20px" onclick="reset();render()">Audit another room</button>
+  <p class="privacy">Your answers stay in your browser. Nothing is uploaded.</p>`;
+}
+reset();render();
+</script>
+    </div>
+    <section class="tool-seo"><p>Feng shui begins with how a room actually feels to be in. This audit asks ten plain questions about light, clutter, movement and rest, scores each area, and gives three concrete fixes for whichever scored lowest — most take under fifteen minutes and cost nothing. Your answers stay in your browser.</p></section>
+  </main>
+</BaseLayout>

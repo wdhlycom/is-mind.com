@@ -1,0 +1,70 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { AFFILIATES } from '../../config/affiliates';
+const ORANUM_URL = AFFILIATES.oranum.home;
+---
+<BaseLayout title="Which Manifestation Method Fits You?" description="Eight honest questions that match you to the manifestation method you will actually stick with: 369, scripting, SATS, affirmations or the law of assumption.">
+  <style is:global>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap');
+
+.tool-page{min-height:100vh;background:radial-gradient(ellipse at 50% -10%,#2B2254 0%,transparent 55%),radial-gradient(ellipse at 80% 110%,#322968 0%,transparent 50%),linear-gradient(180deg,#1A1534,#1A1534);padding:4.5rem 1.25rem 5rem;position:relative}
+.tool-page:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 12% 18%,rgba(255,255,255,.8),transparent),radial-gradient(1px 1px at 82% 12%,rgba(255,255,255,.6),transparent),radial-gradient(1.5px 1.5px at 68% 38%,rgba(255,255,255,.5),transparent),radial-gradient(1px 1px at 28% 62%,rgba(255,255,255,.55),transparent),radial-gradient(1.5px 1.5px at 90% 74%,rgba(255,255,255,.65),transparent),radial-gradient(1px 1px at 6% 86%,rgba(255,255,255,.5),transparent)}
+.tool-head{position:relative;z-index:2;text-align:center;max-width:760px;margin:0 auto 2rem}
+.tool-kicker{display:inline-block;font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;color:#E8A4B0;margin-bottom:.8rem}
+.tool-title{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:clamp(2rem,5.5vw,3.2rem);line-height:1.12;margin:0;background:linear-gradient(90deg,#e8d8b8,#F3E5AB,#c0a880);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.tool-wrap{position:relative;z-index:2}
+.tool-wrap .card{margin-top:0}
+.tool-seo{position:relative;z-index:2;max-width:680px;margin:2.6rem auto 0;color:rgba(233,224,203,.85);font-family:Georgia,serif;font-size:1.02rem;line-height:1.7}
+.tool-seo a{color:#F3E5AB}
+
+
+
+.card{max-width:680px;margin:40px auto;background:#fffdf8;border:1px solid #e3d9c6;border-radius:16px;padding:32px;box-shadow:0 8px 30px rgba(80,60,30,.08)}
+h1{font-size:28px;line-height:1.25} .sub{color:#6b6252;font-style:italic}
+.bar{height:6px;background:#eee3cf;border-radius:3px;overflow:hidden;margin:20px 0}
+.bar i{display:block;height:100%;background:#b98a3e;width:0;transition:width .3s}
+button.opt{display:block;width:100%;text-align:left;margin:10px 0;padding:14px 16px;border:1px solid #ddd0b8;border-radius:12px;background:#fff;font:inherit;cursor:pointer}
+button.opt:hover{border-color:#b98a3e;background:#fbf6ea}
+.q{font-size:20px;margin:8px 0 16px}.meta{color:#8a7d63;font-size:14px}
+a.btn{display:inline-block;margin:12px 8px 0 0;padding:12px 18px;background:#2e2a24;color:#f7f2e9;border-radius:999px;text-decoration:none}
+a.ghost{background:transparent;color:#2e2a24;border:1px solid #2e2a24}
+
+  </style>
+  <main class="tool-page">
+    <div class="tool-head">
+      <span class="tool-kicker">Interactive</span>
+      <h1 class="tool-title">Which Manifestation Method Fits You?</h1>
+    </div>
+    <div class="tool-wrap">
+<div class="card" id="app"></div>
+<script is:inline define:vars={{ ORANUM_URL }}>
+const Q=[
+["When do you have your clearest, calmest ten minutes?",["Morning, with coffee and a plan","Whenever I can sit with a notebook","In bed, in the last minutes before sleep","In scraps — walking, driving, showering","It is about how I carry myself all day"]],
+["Which of these sounds most like relief?",["A clear routine with numbers to check off","Writing the whole scene until it feels real","Closing my eyes and watching it like a film","One strong sentence repeated until it steadies me","Deciding who I am now, letting the rest follow"]],
+["Your honest relationship with journaling:",["Short and structured, or I lose interest","I already think in writing","My imagination is stronger than my pen","I talk to myself instead of writing","I write to figure out who I am being"]],
+["What usually derails a new practice?",["Vagueness — was I doing it right?","Boredom — identical repeats numb me","Busy days — nothing left by evening","Forgetting — set times die","Doubt — people like me don't get that"]],
+["Pick the sentence that feels most true:",["Show me the steps and I will do the steps.","If I can describe it in detail, I can believe it.","I rehearse scenes in my head anyway.","The right words change my whole state.","I become the person outcomes belong to."]],
+["Your goal right now is mostly about:",["One specific thing I can name","A whole scene of life to step into","Something I keep picturing","A belief about myself to replace","A new identity, across the board"]],
+["How do you feel about repetition?",["Comforting. Count it done.","Only if each round adds detail","Natural — my mind replays anyway","Powerful in short bursts, all day","Less important than the state I repeat from"]],
+["At the end of a hard day, you are most likely to:",["Check your list, do the last small item","Write it out until it makes sense","Replay today and tomorrow as you drift off","Talk yourself through it","Remind yourself who you decided to be"]]];
+const R=[
+["The 369 Method","You run on structure — that is an advantage here. One affirmation, three set times a day, a count you can check off, for a 33-day cycle. Your warning: do not let it go mechanical; read each line as you write it.","/manifestation/369-method/","Read the 369 guide"],
+["Scripting","You think in story, so use story. Journal a detailed scene in present tense, two or three times a week, and end each entry with one small real-world action within 48 hours.","/manifestation/scripting-manifestation/","Read the scripting guide"],
+["SATS — State Akin to Sleep","Your imagination already rehearses scenes without permission; SATS gives it a script. Replay one short scene, first person, as you fall asleep. Keep it to a few seconds of 'after', not the whole movie.","/manifestation/sats-neville-goddard/","Read the SATS guide"],
+["Affirmations","You live in motion and think out loud. One well-built, believable sentence, repeated in the scraps of the day, until it sounds like a description instead of a claim.","/manifestation/manifestation-journal-prompts/","Build your sentence from the prompts"],
+["The Law of Assumption","You are working on identity, not technique. Live from the state of the wish fulfilled in small concrete moments — and anchor it with one countable habit so it has somewhere to land.","/manifestation/law-of-assumption-vs-law-of-attraction/","Read law of assumption vs attraction"]];
+let i=0,score=[0,0,0,0,0];
+const app=document.getElementById('app');
+function render(){
+ if(i===0){app.innerHTML=`<h1>Which Manifestation Method Fits You?</h1><p class="sub">The best method is not the most powerful one. It is the one you will still be doing on day twenty.</p><p>Eight honest questions, about two minutes. Answer as you are on an ordinary tired Tuesday.</p><button class="opt" onclick="i=1;render()">Start the quiz →</button>`;return;}
+ if(i<=Q.length){const q=Q[i-1];app.innerHTML=`<div class="meta">Question ${i} of ${Q.length}</div><div class="bar"><i style="width:${(i-1)/Q.length*100}%"></i></div><div class="q">${q[0]}</div>`+q[1].map((o,j)=>`<button class="opt" onclick="score[${j}]++;i++;render()">${o}</button>`).join('');return;}
+ const best=Math.max(...score),idx=score.indexOf(best),r=R[idx];
+ const tied=score.filter(s=>s===best).length>1;
+ app.innerHTML=`<div class="meta">Your result${tied?' (tied — start with this one)':''}</div><h1>${r[0]}</h1><p>${r[1]}</p><a class="btn" href="${r[2]}">${r[3]}</a><a class="btn ghost" href="${ORANUM_URL}" rel="sponsored nofollow noopener">Talk it through with a human reader</a><p class="sub" style="margin-top:20px">Stuck on the pattern underneath? A short reading can name what you keep rehearsing without noticing.</p><button class="opt" onclick="i=0;score=[0,0,0,0,0];render()">Retake</button>`;
+}
+render();
+</script>
+    </div>
+    <section class="tool-seo"><p>Manifestation methods fail less from weak belief than from poor fit. This short quiz looks at when your mind is calmest, how you think, and what usually derails a practice, then points you to one method and the guide that explains it. Answer as you are on an ordinary tired Tuesday — the best method is the one still standing on day twenty.</p></section>
+  </main>
+</BaseLayout>

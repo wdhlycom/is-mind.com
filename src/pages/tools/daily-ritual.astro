@@ -1,0 +1,190 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { AFFILIATES } from '../../config/affiliates';
+const ORANUM_URL = AFFILIATES.oranum.home;
+---
+<BaseLayout title="Your Daily Ritual — Card, Intention, Reflection" description="A five-minute daily ritual: today's tarot card, one manifestation sentence with a small action, and a single line of reflection. Same card for everyone, every day.">
+  <style is:global>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap');
+
+.tool-page{min-height:100vh;background:radial-gradient(ellipse at 50% -10%,#2B2254 0%,transparent 55%),radial-gradient(ellipse at 80% 110%,#322968 0%,transparent 50%),linear-gradient(180deg,#1A1534,#1A1534);padding:4.5rem 1.25rem 5rem;position:relative}
+.tool-page:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 12% 18%,rgba(255,255,255,.8),transparent),radial-gradient(1px 1px at 82% 12%,rgba(255,255,255,.6),transparent),radial-gradient(1.5px 1.5px at 68% 38%,rgba(255,255,255,.5),transparent),radial-gradient(1px 1px at 28% 62%,rgba(255,255,255,.55),transparent),radial-gradient(1.5px 1.5px at 90% 74%,rgba(255,255,255,.65),transparent),radial-gradient(1px 1px at 6% 86%,rgba(255,255,255,.5),transparent)}
+.tool-head{position:relative;z-index:2;text-align:center;max-width:760px;margin:0 auto 2rem}
+.tool-kicker{display:inline-block;font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;color:#E8A4B0;margin-bottom:.8rem}
+.tool-title{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:clamp(2rem,5.5vw,3.2rem);line-height:1.12;margin:0;background:linear-gradient(90deg,#e8d8b8,#F3E5AB,#c0a880);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.tool-wrap{position:relative;z-index:2}
+.tool-wrap .card{margin-top:0}
+.tool-seo{position:relative;z-index:2;max-width:680px;margin:2.6rem auto 0;color:rgba(233,224,203,.85);font-family:Georgia,serif;font-size:1.02rem;line-height:1.7}
+.tool-seo a{color:#F3E5AB}
+
+
+
+.card{max-width:680px;margin:40px auto;background:#fffdf8;border:1px solid #e3d9c6;border-radius:16px;padding:32px;box-shadow:0 8px 30px rgba(80,60,30,.08)}
+h1{font-size:28px;line-height:1.25;margin:6px 0 10px}
+.sub{color:#6b6252;font-style:italic;line-height:1.55}.meta{color:#8a7d63;font-size:14px}
+.step{border:1px solid #e3d9c6;border-radius:16px;padding:20px;margin:16px 0;background:#fff}
+.step .kicker{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#b98a3e}
+.step .big{font-size:26px;line-height:1.3;margin:8px 0 6px}
+.step p{line-height:1.6;margin:8px 0}
+.tarotcard{text-align:center;padding:26px 16px;background:#fbf6ea;border:1px solid #eee3cf;border-radius:14px;margin:12px 0}
+.tarotcard .glyph{font-size:44px;line-height:1;color:#b98a3e}
+.tarotcard .name{font-size:24px;margin:10px 0 4px}
+.tarotcard .kw{color:#6b6252;font-style:italic}
+textarea{width:100%;box-sizing:border-box;min-height:96px;padding:13px 14px;border:1px solid #ddd0b8;border-radius:12px;background:#fff;font:inherit;font-size:16px;line-height:1.5;resize:vertical}
+button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid #b98a3e;outline-offset:2px}
+button.opt{display:block;width:100%;text-align:left;margin:10px 0;padding:14px 16px;border:1px solid #ddd0b8;border-radius:12px;background:#fff;min-height:48px}
+button.opt:hover{border-color:#b98a3e;background:#fbf6ea}
+button.donebtn{display:block;width:100%;min-height:54px;border-radius:999px;border:1px solid #2e2a24;background:#2e2a24;color:#f7f2e9;padding:14px 18px;margin:18px 0 6px}
+button.donebtn[disabled]{background:#b98a3e;border-color:#b98a3e;cursor:default}
+a.btn{display:inline-block;margin:12px 8px 0 0;padding:12px 18px;background:#2e2a24;color:#f7f2e9;border-radius:999px;text-decoration:none}
+a.ghost{background:transparent;color:#2e2a24;border:1px solid #2e2a24}
+.streak{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.stat{flex:1;min-width:130px;text-align:center;border:1px solid #eee3cf;border-radius:12px;padding:12px 6px;background:#fff}
+.stat b{display:block;font-size:26px}.stat span{font-size:13px;color:#8a7d63}
+.week{display:flex;gap:7px;margin:10px 0}
+.week i{flex:1;height:34px;border-radius:9px;border:1px solid #e3d9c6;background:#fff;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;color:#8a7d63}
+.week i.on{background:#b98a3e;border-color:#b98a3e;color:#fff}
+.week i.today{box-shadow:0 0 0 2px #2e2a24 inset}
+.privacy{color:#8a7d63;font-size:14px;font-style:italic;margin-top:24px;line-height:1.5}
+.saved{color:#b98a3e;font-size:14px;min-height:20px;margin-top:6px}
+@media(max-width:480px){.card{padding:22px;margin:16px auto}h1{font-size:24px}}
+
+  </style>
+  <main class="tool-page">
+    <div class="tool-head">
+      <span class="tool-kicker">Interactive</span>
+      <h1 class="tool-title">Your Daily Ritual — Card, Intention, Reflection</h1>
+    </div>
+    <div class="tool-wrap">
+<div class="card" id="app" aria-live="polite"></div>
+<script is:inline define:vars={{ ORANUM_URL }}>
+const KEY="ismind:daily-ritual:v1";
+/* Major Arcana: name, keyword, today's lens, reflection prompt */
+const CARDS=[
+["The Fool","beginnings","Where could you start before you feel ready?","What would you try if looking foolish cost you nothing?"],
+["The Magician","resourcefulness","You already have the tools on the table. Which one have you not picked up?","What is one skill you own that today is asking for?"],
+["The High Priestess","inner knowing","The answer is quieter than the question. Listen before you search.","What do you know that you have not yet admitted out loud?"],
+["The Empress","nourishment","Make something comfortable today — a meal, a corner, a person.","What in your life grows when you stop forcing it?"],
+["The Emperor","structure","One boundary, kept kindly, will do more than ten intentions.","Where would a simple rule set you free?"],
+["The Hierophant","tradition","Borrow an old form today: a ritual, a recipe, a teacher's words.","Which inherited rule still serves you — and which is just habit?"],
+["The Lovers","alignment","Choose the option your whole body agrees with, not just your head.","Where are your values and your calendar telling different stories?"],
+["The Chariot","direction","Pick one direction and let the rest be scenery for today.","What are you steering toward, in one sentence?"],
+["Strength","gentleness","The soft approach is not the weak one. Try patience as a tactic.","Where could kindness to yourself change the outcome?"],
+["The Hermit","solitude","Ten unplugged minutes will tell you more than an hour of scrolling.","What question gets clearer when nobody is watching?"],
+["Wheel of Fortune","turning","Something is already turning. Your job is to not grip the wheel.","What change are you resisting that might be carrying you somewhere good?"],
+["Justice","honesty","Weigh it plainly today. Facts first, feelings second, decision third.","What would you decide if you told yourself the whole truth?"],
+["The Hanged Man","surrender","A pause is not a defeat. Look at the problem upside down.","What are you pushing that might move on its own if you waited?"],
+["Death","endings","Let one finished thing be finished. Clear the space it was holding.","What are you keeping alive out of loyalty rather than love?"],
+["Temperance","balance","Blend, don't swing. A little of both is today's medicine.","Where has 'all or nothing' been running your week?"],
+["The Devil","attachment","Notice the loop: the scroll, the snack, the same argument. Naming it loosens it.","What small compulsion is quietly setting your schedule?"],
+["The Tower","release","If something shaky falls today, check what it was blocking before you mourn it.","What truth would set you free if you stopped propping up the old story?"],
+["The Star","hope","Refill before you perform. Water, light, rest, one honest wish.","What would you wish for if you believed wishing was allowed?"],
+["The Moon","uncertainty","Not everything unclear is dangerous. Walk slowly, trust your feet.","Which fear is information, and which is just fog?"],
+["The Sun","vitality","Say yes to the simple good thing today. Let it be uncomplicated.","When did you last feel plainly glad — and what was around you?"],
+["Judgement","calling","An old version of you is knocking. You get to decide whether to answer.","What keeps calling you back, and what is it asking for this time?"],
+["The World","completion","Finish the loop. Send it, file it, celebrate it — then begin again.","What deserves a proper ending before the next beginning?"]];
+/* sentence, small action */
+const SENTENCES=[
+["I am becoming someone who finishes what matters.","Send the message you have been drafting in your head."],
+["I move toward what I want in small, real steps.","Do the two-minute version of the thing you keep postponing."],
+["I am allowed to want more and be grateful at the same time.","Write down one thing that is already working."],
+["My attention is my offering; I spend it on purpose.","Put your phone in another room for one hour."],
+["I trust the version of me who shows up daily.","Lay out tomorrow's first small step where you will see it."],
+["I make room for what I say I want.","Clear one flat surface completely. Feng shui starts there."],
+["I am calm, clear, and hard to rush.","Take three slow breaths before your first reply of the day."],
+["Money and work respond to clarity, and I am getting clear.","Write the exact number or outcome you are aiming at."],
+["I receive help as gracefully as I give it.","Ask one person for one specific thing."],
+["My home supports the life I am building.","Open a window and let the air change for five minutes."],
+["I speak about my future like someone who lives there.","Tell one person, plainly, what you are working toward."],
+["I release the timeline and keep the direction.","Cross one stale item off your list — done or deleted."],
+["I am the kind of person good things can find.","Stand in daylight for five minutes, no phone."],
+["What I repeat becomes what I believe.","Write your sentence three times by hand, slowly."]];
+const app=document.getElementById("app");
+function todayStr(d){d=d||new Date();return d.toLocaleDateString("en-CA");}
+function addDays(s,n){const p=s.split("-").map(Number);const d=new Date(p[0],p[1]-1,p[2]+n);return todayStr(d);}
+function seed(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return Math.abs(h);}
+function load(){try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.days)return s;}catch(e){}return {days:{}};}
+let state=load();
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function streak(){
+  let cur=todayStr();
+  if(!(state.days[cur]&&state.days[cur].done))cur=addDays(cur,-1);
+  let n=0;while(state.days[cur]&&state.days[cur].done){n++;cur=addDays(cur,-1);}
+  return n;
+}
+function saveReflection(){
+  const v=document.getElementById("refl").value;
+  const t=todayStr();
+  state.days[t]=Object.assign({},state.days[t],{reflection:v});
+  save();
+  document.getElementById("savedMsg").textContent=v.trim()?"Saved in your browser ✓":"";
+}
+function markDone(){
+  saveReflection();
+  const t=todayStr();
+  state.days[t]=Object.assign({},state.days[t],{done:true});
+  save();render();
+}
+function copyShare(cardName,sentence){
+  const text="My 5-minute ritual today: "+cardName+" — “"+sentence+"” (is-mind.com)";
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(()=>{document.getElementById("savedMsg").textContent="Copied — share it anywhere ✓";});
+  }else{
+    document.getElementById("savedMsg").textContent=text;
+  }
+}
+function render(){
+  const t=todayStr(),h=seed(t);
+  const card=CARDS[h%CARDS.length];
+  const sent=SENTENCES[Math.floor(h/7)%SENTENCES.length];
+  const rec=state.days[t]||{};
+  const done=!!rec.done;
+  const dateLabel=new Date().toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"});
+  let week="";
+  for(let i=6;i>=0;i--){
+    const d=addDays(t,-i);
+    const on=state.days[d]&&state.days[d].done;
+    const label=new Date(d+"T12:00:00").toLocaleDateString("en-US",{weekday:"narrow"});
+    week+=`<i class="${on?"on":""}${i===0?" today":""}" title="${d}">${label}</i>`;
+  }
+  app.innerHTML=`
+  <div class="meta">${dateLabel} · about 5 minutes</div>
+  <h1>Your Daily Ritual</h1>
+  <p class="sub">One card, one sentence, one small action, one honest line. The same for everyone today — what you do with it is yours.</p>
+  <div class="streak">
+    <div class="stat"><b>${streak()}</b><span>day streak</span></div>
+    <div class="stat"><b>${Object.keys(state.days).filter(d=>state.days[d].done).length}</b><span>rituals completed</span></div>
+  </div>
+  <div class="week" aria-label="Last seven days">${week}</div>
+
+  <div class="step"><div class="kicker">1 · Today's card</div>
+    <div class="tarotcard"><div class="glyph">✦</div><div class="name">${card[0]}</div><div class="kw">${card[1]}</div></div>
+    <p>${card[2]}</p>
+    <p class="meta">Want the full reading? <a href="/tarot/">Tarot &amp; Oracle</a> · or pull a <a href="/three-card-reading/">three-card spread</a>.</p>
+  </div>
+
+  <div class="step"><div class="kicker">2 · Today's sentence &amp; small action</div>
+    <div class="big">“${sent[0]}”</div>
+    <p><strong>Small action:</strong> ${sent[1]}</p>
+    <p class="meta">This is manifestation at human scale. <a href="/manifestation/">Explore the methods</a> or start the <a href="/manifestation/369-method/">369 practice</a>.</p>
+  </div>
+
+  <div class="step"><div class="kicker">3 · One honest line</div>
+    <p>${card[3]}</p>
+    <textarea id="refl" maxlength="600" placeholder="One or two sentences is plenty. Nobody reads this but you." oninput="saveReflection()">${esc(rec.reflection||"")}</textarea>
+    <div class="saved" id="savedMsg">${rec.reflection?"Saved in your browser ✓":""}</div>
+    <p class="meta">Curious why a daily line works? That is the <a href="/psych/">psychology side of the bridge</a>.</p>
+  </div>
+
+  <button class="donebtn" onclick="markDone()" ${done?"disabled":""}>${done?"Done for today ✓ — see you tomorrow":"Mark today's ritual done"}</button>
+  <button class="opt" onclick="copyShare('${card[0]}','${sent[0].replace(/'/g,"\\'")}')">Copy today's card + sentence to share</button>
+  <p class="sub" style="margin-top:16px">Something heavier underneath today's card? <a href="${ORANUM_URL}" rel="sponsored nofollow noopener">Talk it through with a human reader</a> — bring the card name and your one honest line.</p>
+  <p class="privacy">Your reflection and streak stay in your browser. Nothing is uploaded. Miss a day? The streak forgives — welcome back counts more than perfection.</p>`;
+}
+render();
+</script>
+    </div>
+    <section class="tool-seo"><p>Three small things, done daily, beat one big resolution. Draw today's card, read the intention and its one small action, then write a single honest line about where it lands in your life. The card is fixed by date, so the whole site shares the same pull — come back tomorrow for the next one and keep your streak alive.</p></section>
+  </main>
+</BaseLayout>

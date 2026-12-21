@@ -1,0 +1,214 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { AFFILIATES } from '../../config/affiliates';
+const ORANUM_URL = AFFILIATES.oranum.home;
+---
+<BaseLayout title="369 Method Tracker — 33 Days" description="A free 369 manifestation tracker: write your affirmation 3 times in the morning, 6 in the afternoon and 9 at night, and watch the 33-day cycle fill in.">
+  <style is:global>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap');
+
+.tool-page{min-height:100vh;background:radial-gradient(ellipse at 50% -10%,#2B2254 0%,transparent 55%),radial-gradient(ellipse at 80% 110%,#322968 0%,transparent 50%),linear-gradient(180deg,#1A1534,#1A1534);padding:4.5rem 1.25rem 5rem;position:relative}
+.tool-page:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 12% 18%,rgba(255,255,255,.8),transparent),radial-gradient(1px 1px at 82% 12%,rgba(255,255,255,.6),transparent),radial-gradient(1.5px 1.5px at 68% 38%,rgba(255,255,255,.5),transparent),radial-gradient(1px 1px at 28% 62%,rgba(255,255,255,.55),transparent),radial-gradient(1.5px 1.5px at 90% 74%,rgba(255,255,255,.65),transparent),radial-gradient(1px 1px at 6% 86%,rgba(255,255,255,.5),transparent)}
+.tool-head{position:relative;z-index:2;text-align:center;max-width:760px;margin:0 auto 2rem}
+.tool-kicker{display:inline-block;font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;color:#E8A4B0;margin-bottom:.8rem}
+.tool-title{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:clamp(2rem,5.5vw,3.2rem);line-height:1.12;margin:0;background:linear-gradient(90deg,#e8d8b8,#F3E5AB,#c0a880);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.tool-wrap{position:relative;z-index:2}
+.tool-wrap .card{margin-top:0}
+.tool-seo{position:relative;z-index:2;max-width:680px;margin:2.6rem auto 0;color:rgba(233,224,203,.85);font-family:Georgia,serif;font-size:1.02rem;line-height:1.7}
+.tool-seo a{color:#F3E5AB}
+
+
+
+.card{max-width:680px;margin:40px auto;background:#fffdf8;border:1px solid #e3d9c6;border-radius:16px;padding:32px;box-shadow:0 8px 30px rgba(80,60,30,.08)}
+h1{font-size:28px;line-height:1.25;margin:6px 0 10px} h2{font-size:20px;margin:26px 0 10px}
+.sub{color:#6b6252;font-style:italic;line-height:1.55}.meta{color:#8a7d63;font-size:14px}
+.bar{height:8px;background:#eee3cf;border-radius:4px;overflow:hidden;margin:10px 0}
+.bar i{display:block;height:100%;background:#b98a3e;width:0;transition:width .3s}
+button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #b98a3e;outline-offset:2px}
+button.opt{display:block;width:100%;text-align:left;margin:10px 0;padding:14px 16px;border:1px solid #ddd0b8;border-radius:12px;background:#fff;min-height:48px}
+button.opt:hover{border-color:#b98a3e;background:#fbf6ea}
+label{display:block;margin:16px 0 6px;font-size:15px}
+input[type=text],input[type=date]{width:100%;box-sizing:border-box;padding:13px 14px;border:1px solid #ddd0b8;border-radius:12px;background:#fff;font:inherit;font-size:16px}
+.affirm{font-size:23px;line-height:1.45;text-align:center;padding:20px 16px;background:#fbf6ea;border:1px solid #eee3cf;border-radius:14px;margin:18px 0}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.stat{flex:1;min-width:120px;text-align:center;border:1px solid #eee3cf;border-radius:12px;padding:12px 6px;background:#fff}
+.stat b{display:block;font-size:26px}.stat span{font-size:13px;color:#8a7d63}
+.slot{display:flex;align-items:center;gap:12px;border:1px solid #ddd0b8;border-radius:14px;padding:14px 16px;margin:12px 0;background:#fff}
+.slot.done{border-color:#b98a3e;background:#fbf6ea}
+.slot .info{flex:1}.slot .name{font-size:18px}.slot .hint{font-size:13px;color:#8a7d63;margin-top:2px}
+.dots{letter-spacing:3px;color:#b98a3e;font-size:15px;margin-top:6px;word-break:break-all}
+button.tap{min-width:76px;min-height:52px;border-radius:999px;border:1px solid #2e2a24;background:#2e2a24;color:#f7f2e9;padding:10px 16px}
+button.tap:disabled{background:#cbbd9d;border-color:#cbbd9d;cursor:default}
+button.undo{min-height:44px;border-radius:999px;border:1px solid #ddd0b8;background:#fff;padding:8px 12px;color:#6b6252}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:7px;margin:12px 0}
+.cal button{min-height:44px;border-radius:10px;border:1px solid #e3d9c6;background:#fff;color:#6b6252;padding:4px 2px;font-size:14px}
+.cal button.full{background:#b98a3e;border-color:#b98a3e;color:#fff}
+.cal button.part{background:#f3e5c8;color:#2e2a24}
+.cal button.today{box-shadow:0 0 0 2px #2e2a24 inset;color:#2e2a24;font-weight:bold}
+.cal button.sel{outline:2px solid #b98a3e;outline-offset:1px}
+.cal button.future{opacity:.42}
+a.btn{display:inline-block;margin:12px 8px 0 0;padding:12px 18px;background:#2e2a24;color:#f7f2e9;border-radius:999px;text-decoration:none}
+a.ghost{background:transparent;color:#2e2a24;border:1px solid #2e2a24}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+button.small{min-height:44px;border-radius:999px;border:1px solid #ddd0b8;background:#fff;padding:9px 16px}
+.privacy{color:#8a7d63;font-size:14px;font-style:italic;margin-top:26px;line-height:1.5}
+.celebrate{text-align:center;padding:22px 14px;background:#fbf6ea;border:1px solid #b98a3e;border-radius:16px;margin:20px 0}
+.celebrate .big{font-size:30px;margin:6px 0}
+@media(max-width:480px){.card{padding:22px;margin:16px auto}h1{font-size:24px}.slot{flex-wrap:wrap}.cal{grid-template-columns:repeat(6,1fr)}}
+
+  </style>
+  <main class="tool-page">
+    <div class="tool-head">
+      <span class="tool-kicker">Interactive</span>
+      <h1 class="tool-title">369 Method Tracker — 33 Days</h1>
+    </div>
+    <div class="tool-wrap">
+<div class="card" id="app" aria-live="polite"></div>
+<script is:inline define:vars={{ ORANUM_URL }}>
+const KEY="ismind:369-tracker:v1";
+const SLOTS=[{name:"Morning",target:3,hint:"Write it 3 times, before the day gets loud."},
+{name:"Afternoon",target:6,hint:"Write it 6 times, in the middle of real life."},
+{name:"Night",target:9,hint:"Write it 9 times, last thing before sleep."}];
+const app=document.getElementById("app");
+let state=load(), editing=false, selected=null;
+
+function todayStr(d){d=d||new Date();return d.toLocaleDateString("en-CA");}
+function parseDate(s){const p=s.split("-").map(Number);return new Date(p[0],p[1]-1,p[2]);}
+function addDays(s,n){const d=parseDate(s);d.setDate(d.getDate()+n);return todayStr(d);}
+function diffDays(a,b){return Math.round((parseDate(a)-parseDate(b))/86400000);}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function load(){try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.affirmation&&s.start&&s.days)return s;}catch(e){}return null;}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function dayCounts(date){const d=state.days[date];return Array.isArray(d)?d:[0,0,0];}
+function isFull(date){const d=dayCounts(date);return d[0]>=3&&d[1]>=6&&d[2]>=9;}
+function repsDone(){let n=0;for(let i=0;i<33;i++){const d=dayCounts(addDays(state.start,i));n+=Math.min(d[0],3)+Math.min(d[1],6)+Math.min(d[2],9);}return n;}
+function fullDays(){let n=0;for(let i=0;i<33;i++)if(isFull(addDays(state.start,i)))n++;return n;}
+function streak(){
+  let cur=todayStr();
+  if(diffDays(cur,state.start)>32)cur=addDays(state.start,32);
+  if(!isFull(cur))cur=addDays(cur,-1);
+  let n=0;
+  while(diffDays(cur,state.start)>=0&&isFull(cur)){n++;cur=addDays(cur,-1);}
+  return n;
+}
+function fmt(s){return parseDate(s).toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"});}
+
+function renderSetup(){
+  app.innerHTML=`<div class="meta">Manifestation · 33-day practice</div>
+  <h1>The 369 Tracker</h1>
+  <p class="sub">One sentence. Three times in the morning, six in the afternoon, nine at night. Thirty-three days. The numbers are not magic — they are a rhythm your mind can actually keep.</p>
+  <label for="aff">Your affirmation (present tense, one sentence)</label>
+  <input type="text" id="aff" maxlength="140" placeholder="I am calmly building the work I was made for.">
+  <label for="start">Start date</label>
+  <input type="date" id="start" value="${todayStr()}">
+  <button class="opt" onclick="begin()">Begin my 33 days →</button>
+  <p class="sub">Not sure how to phrase it? <a href="/manifestation/369-method/">Read the 369 guide first</a> — a believable sentence beats a grand one.</p>
+  <p class="privacy">Your affirmation and check-ins stay in your browser. Nothing is uploaded.</p>`;
+}
+function begin(){
+  const aff=document.getElementById("aff").value.trim();
+  const start=document.getElementById("start").value||todayStr();
+  if(!aff){alert("Write one sentence first — present tense, as if it is already true.");return;}
+  state={affirmation:aff,start:start,days:{}};selected=null;save();render();
+}
+function tap(slot){
+  const date=selected;if(!date||diffDays(date,todayStr())>0)return;
+  const d=dayCounts(date).slice();
+  if(d[slot]<SLOTS[slot].target)d[slot]++;
+  state.days[date]=d;save();render();
+}
+function undo(slot){
+  const d=dayCounts(selected).slice();
+  if(d[slot]>0)d[slot]--;
+  state.days[selected]=d;save();render();
+}
+function pick(date){selected=date;render();}
+function editAffirmation(){
+  const v=document.getElementById("affEdit").value.trim();
+  if(!v){alert("Your affirmation cannot be empty.");return;}
+  state.affirmation=v;editing=false;save();render();
+}
+function resetAll(){
+  if(!confirm("Start over? This deletes your affirmation and all 33 days of check-ins in this browser."))return;
+  state=null;selected=null;editing=false;
+  try{localStorage.removeItem(KEY);}catch(e){}
+  render();
+}
+
+function render(){
+  if(!state){renderSetup();return;}
+  const today=todayStr();
+  const idx=diffDays(today,state.start);           // 0-based day index of today
+  const dayNum=Math.min(Math.max(idx+1,1),33);
+  if(!selected||diffDays(selected,state.start)<0||diffDays(selected,state.start)>32)
+    selected=idx<0?state.start:(idx>32?addDays(state.start,32):today);
+  const selIdx=diffDays(selected,state.start);
+  const counts=dayCounts(selected);
+  const reps=repsDone(),full=fullDays(),pct=Math.round(reps/(33*18)*100);
+  const finished=full===33, cycleOver=idx>32;
+
+  let html=`<div class="meta">369 Tracker · Day ${dayNum} of 33 · ${fmt(state.start)} → ${fmt(addDays(state.start,32))}</div>
+  <h1>Write it. Mean it. Repeat.</h1>
+  <div class="affirm">“${esc(state.affirmation)}”</div>
+  <div class="stats">
+    <div class="stat"><b>${pct}%</b><span>of all 594 writings</span></div>
+    <div class="stat"><b>${full}/33</b><span>full days</span></div>
+    <div class="stat"><b>${streak()}</b><span>day streak</span></div>
+  </div>
+  <div class="bar" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Overall progress"><i style="width:${pct}%"></i></div>`;
+
+  if(finished){
+    html+=`<div class="celebrate"><div class="big">33 days, complete.</div>
+    <p class="sub">You did the unglamorous thing most people skip: you repeated one sentence until it stopped feeling foreign. Whatever happens next, your attention has been retrained — notice what you notice now.</p>
+    <a class="btn" href="/manifestation/scripting-manifestation/">Go deeper: scripting</a>
+    <a class="btn ghost" href="/manifestation/369-method/">Re-read the 369 guide</a>
+    <p class="sub" style="margin-top:16px">Want a second pair of eyes on what is actually blocking you? <a href="${ORANUM_URL}" rel="sponsored nofollow noopener">Talk it through with a human reader</a>.</p></div>`;
+  }else if(idx<0){
+    html+=`<p class="sub">Your cycle begins ${fmt(state.start)}. Until then, read your sentence once each morning — arriving already familiar is half the practice.</p>`;
+  }else if(cycleOver){
+    html+=`<p class="sub">This 33-day cycle has ended with ${full} full day${full===1?"":"s"}. That is data, not failure. <a href="/manifestation/369-method/">Read what to do after day 33</a>, or reset below and run it again with a sharper sentence.</p>`;
+  }
+
+  html+=`<h2>${selected===today?"Today":fmt(selected)} — Day ${selIdx+1}</h2>
+  <p class="sub">Tap once each time you write the sentence. Slowly enough to read it.</p>`;
+  SLOTS.forEach((s,i)=>{
+    const c=Math.min(counts[i],s.target),done=c>=s.target;
+    const dots="●".repeat(c)+"○".repeat(s.target-c);
+    html+=`<div class="slot${done?" done":""}">
+      <div class="info"><div class="name">${s.name} ×${s.target}${done?" ✓":""}</div>
+      <div class="hint">${s.hint}</div><div class="dots" aria-hidden="true">${dots}</div></div>
+      <button class="undo" onclick="undo(${i})" ${c===0?"disabled":""} aria-label="Remove one ${s.name} writing">−1</button>
+      <button class="tap" onclick="tap(${i})" ${done||diffDays(selected,today)>0?"disabled":""}>${done?"Done":c+" / "+s.target+" +"}</button>
+    </div>`;
+  });
+
+  html+=`<h2>Your 33 days</h2><div class="cal">`;
+  for(let i=0;i<33;i++){
+    const date=addDays(state.start,i),d=dayCounts(date);
+    const cls=[isFull(date)?"full":(d[0]+d[1]+d[2]>0?"part":""),date===today?"today":"",date===selected?"sel":"",diffDays(date,today)>0?"future":""].join(" ");
+    html+=`<button class="${cls}" onclick="pick('${date}')" aria-label="Day ${i+1}, ${fmt(date)}${isFull(date)?", complete":""}">${i+1}</button>`;
+  }
+  html+=`</div><p class="meta">Gold = full day · pale = partly done · outlined = today. Tap any past day to fill in a missed check-in.</p>`;
+
+  if(editing){
+    html+=`<label for="affEdit">Edit your affirmation</label>
+    <input type="text" id="affEdit" maxlength="140" value="${esc(state.affirmation)}">
+    <div class="row"><button class="small" onclick="editAffirmation()">Save sentence</button>
+    <button class="small" onclick="editing=false;render()">Cancel</button></div>
+    <p class="sub">A small honest edit is fine. Rewriting it every week means the practice never gets to repeat — pick the sentence you can live with for 33 days.</p>`;
+  }else{
+    html+=`<div class="row">
+      <button class="small" onclick="editing=true;render()">Edit affirmation</button>
+      <button class="small" onclick="resetAll()">Reset / start over</button>
+      <a class="btn ghost" style="margin:0" href="/manifestation/369-method/">How 369 works</a>
+    </div>`;
+  }
+  html+=`<p class="privacy">Your affirmation and check-ins stay in your browser (localStorage). Nothing is uploaded, and clearing browser data will clear this tracker.</p>`;
+  app.innerHTML=html;
+}
+render();
+</script>
+    </div>
+    <section class="tool-seo"><p>The 369 method asks for one sentence, written 3-6-9 across the day for 33 days. This tracker keeps the count for you — tap each writing session, see your streak and the full calendar at a glance. Your affirmation and progress stay in your browser. Prefer paper? A dedicated <a href="https://link.amazon/B0dLk8Gdq" rel="sponsored nofollow noopener">369 manifestation journal</a> gives the cycle a physical home beside your bed.</p></section>
+  </main>
+</BaseLayout>

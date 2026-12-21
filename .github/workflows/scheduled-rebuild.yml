@@ -1,0 +1,30 @@
+name: Scheduled rebuild
+
+# Future-dated articles are filtered out at build time (src/utils/publish.ts),
+# so the site must rebuild daily for each article to appear on its date.
+# This workflow pushes an empty commit, which triggers the deployment
+# platform's normal push-to-deploy rebuild.
+#
+# It only runs on schedule / manual dispatch — never on push — so the empty
+# commit it creates cannot retrigger itself.
+
+on:
+  schedule:
+    # 16:00 UTC = 00:00 Asia/Taipei (next day).
+    - cron: '0 16 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Empty commit to trigger redeploy
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --allow-empty -m "chore: scheduled rebuild for scheduled posts"
+          git push

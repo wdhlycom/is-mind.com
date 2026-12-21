@@ -79,20 +79,20 @@ const organizationSchema = {
             <button id="logo-music-toggle" class="flex-shrink-0 rounded-full overflow-hidden border border-[#E8A4B0]/30 w-10 h-10 p-0 bg-transparent cursor-pointer" aria-label="Play the energy channel" title="Play the energy channel">
               <img id="logo-img" src="/img/logo.png" alt="is-mind.com" class="w-full h-full object-cover transition-transform duration-700">
             </button>
-            <div class="hidden md:flex items-center gap-4 lg:gap-6 flex-nowrap">
-              <a href="/" class="text-white/85 hover:text-[#E8A4B0] font-bold text-sm whitespace-nowrap transition-colors duration-300">Home</a>
-              <a href="/tarot/" class="text-white/85 hover:text-[#E8A4B0] font-bold text-sm whitespace-nowrap transition-colors duration-300">Tarot & Oracle</a>
-              <a href="/psych/" class="text-white/85 hover:text-[#E8A4B0] font-bold text-sm whitespace-nowrap transition-colors duration-300">Mind & Psych</a>
-              <a href="/energy/" class="text-white/85 hover:text-[#E8A4B0] font-bold text-sm whitespace-nowrap transition-colors duration-300">Energy & Chakras</a>
-              <a href="/astrology/" class="text-white/85 hover:text-[#E8A4B0] font-bold text-sm whitespace-nowrap transition-colors duration-300">Astrology & Symbols</a>
-              <a href="/reviews/" class="text-white/85 hover:text-[#E8A4B0] font-bold text-sm whitespace-nowrap transition-colors duration-300">Reviews & Tools</a>
-              <a href="/tags/" class="text-white/85 hover:text-[#E8A4B0] font-bold text-sm whitespace-nowrap transition-colors duration-300">Index</a>
+            <div class="hidden md:flex items-center gap-3 lg:gap-5 flex-nowrap">
+
+              <a href="/tarot/" class="text-white/85 hover:text-[#E8A4B0] font-bold text-sm whitespace-nowrap transition-colors duration-300">Tarot</a>
+              <a href="/astrology/" class="text-white/85 hover:text-[#E8A4B0] font-bold text-sm whitespace-nowrap transition-colors duration-300">Astrology</a>
+              <a href="/manifestation/" class="text-white/85 hover:text-[#E8A4B0] font-bold text-sm whitespace-nowrap transition-colors duration-300">Manifestation</a>
+              <a href="/feng-shui/" class="text-white/85 hover:text-[#E8A4B0] font-bold text-sm whitespace-nowrap transition-colors duration-300">Feng Shui &amp; Energy</a>
+              <a href="/psych/" class="text-white/85 hover:text-[#E8A4B0] font-bold text-sm whitespace-nowrap transition-colors duration-300">Psychology</a>
+              <a href="/tools/" class="text-white/85 hover:text-[#E8A4B0] font-bold text-sm whitespace-nowrap transition-colors duration-300">Interactive</a>
             </div>
           </div>
 
           <!-- Right: About us, search, theme toggle -->
           <div class="flex items-center gap-1 lg:gap-2">
-            <a href="/about/" class="hidden md:inline-block text-white/85 hover:text-[#E8A4B0] font-bold text-sm whitespace-nowrap transition-colors duration-300 px-2">About us</a>
+            <a href="/about/" class="hidden md:inline-block text-white/85 hover:text-[#E8A4B0] font-bold text-sm whitespace-nowrap transition-colors duration-300 px-2">About</a>
             <span class="hidden md:inline-block text-white/20 px-1">|</span>
 
             <!-- Language toggle removed (FIX-S05): /es/ and /zh/ are being
@@ -139,14 +139,13 @@ const organizationSchema = {
     <!-- Mobile menu panel -->
     <div id="mobile-menu-panel" class="fixed top-12 left-0 right-0 z-40 backdrop-blur-md hidden" style="background: rgba(33, 27, 67, 0.95);">
       <div class="px-6 py-4 flex flex-col space-y-4">
-        <a href="/" class="text-white font-bold py-2 border-b border-gray-700/50">Home</a>
-        <a href="/tarot/" class="text-white font-bold py-2 border-b border-gray-700/50">Tarot & Oracle</a>
-        <a href="/psych/" class="text-white font-bold py-2 border-b border-gray-700/50">Mind & Psych</a>
-        <a href="/energy/" class="text-white font-bold py-2 border-b border-gray-700/50">Energy & Chakras</a>
-        <a href="/astrology/" class="text-white font-bold py-2 border-b border-gray-700/50">Astrology & Symbols</a>
-        <a href="/reviews/" class="text-white font-bold py-2 border-b border-gray-700/50">Reviews & Tools</a>
-        <a href="/tags/" class="text-white font-bold py-2 border-b border-gray-700/50">Index</a>
-        <a href="/about/" class="text-white font-bold py-2 border-b border-gray-700/50">About us</a>
+        <a href="/tarot/" class="text-white font-bold py-2 border-b border-gray-700/50">Tarot</a>
+        <a href="/astrology/" class="text-white font-bold py-2 border-b border-gray-700/50">Astrology</a>
+        <a href="/manifestation/" class="text-white font-bold py-2 border-b border-gray-700/50">Manifestation</a>
+        <a href="/feng-shui/" class="text-white font-bold py-2 border-b border-gray-700/50">Feng Shui &amp; Energy</a>
+        <a href="/psych/" class="text-white font-bold py-2 border-b border-gray-700/50">Psychology</a>
+        <a href="/tools/" class="text-white font-bold py-2 border-b border-gray-700/50">Interactive</a>
+        <a href="/about/" class="text-white font-bold py-2 border-b border-gray-700/50">About</a>
         <form action="/search/" method="get" class="pt-2">
           <div class="flex items-center bg-white/10 border border-white/20 rounded-full px-4 py-2">
             <input type="text" name="q" placeholder="Search..." class="bg-transparent text-sm text-white placeholder-white/50 focus:outline-none flex-1">

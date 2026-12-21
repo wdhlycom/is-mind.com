@@ -1,0 +1,280 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { AFFILIATES } from '../../config/affiliates';
+const ORANUM_URL = AFFILIATES.oranum.home;
+---
+<BaseLayout title="Jungian Archetype Quiz — Which Archetype Leads Your Life?" description="Eighteen scenario questions reveal your primary, secondary and shadow archetypes — and how the same pattern speaks in tarot, manifestation, feng shui and psychology.">
+  <style is:global>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap');
+
+.tool-page{min-height:100vh;background:radial-gradient(ellipse at 50% -10%,#2B2254 0%,transparent 55%),radial-gradient(ellipse at 80% 110%,#322968 0%,transparent 50%),linear-gradient(180deg,#1A1534,#1A1534);padding:4.5rem 1.25rem 5rem;position:relative}
+.tool-page:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 12% 18%,rgba(255,255,255,.8),transparent),radial-gradient(1px 1px at 82% 12%,rgba(255,255,255,.6),transparent),radial-gradient(1.5px 1.5px at 68% 38%,rgba(255,255,255,.5),transparent),radial-gradient(1px 1px at 28% 62%,rgba(255,255,255,.55),transparent),radial-gradient(1.5px 1.5px at 90% 74%,rgba(255,255,255,.65),transparent),radial-gradient(1px 1px at 6% 86%,rgba(255,255,255,.5),transparent)}
+.tool-head{position:relative;z-index:2;text-align:center;max-width:760px;margin:0 auto 2rem}
+.tool-kicker{display:inline-block;font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;color:#E8A4B0;margin-bottom:.8rem}
+.tool-title{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:clamp(2rem,5.5vw,3.2rem);line-height:1.12;margin:0;background:linear-gradient(90deg,#e8d8b8,#F3E5AB,#c0a880);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.tool-wrap{position:relative;z-index:2}
+.tool-wrap .card{margin-top:0}
+.tool-seo{position:relative;z-index:2;max-width:680px;margin:2.6rem auto 0;color:rgba(233,224,203,.85);font-family:Georgia,serif;font-size:1.02rem;line-height:1.7}
+.tool-seo a{color:#F3E5AB}
+
+
+
+.card{max-width:720px;margin:32px auto;background:#fffdf8;border:1px solid #e3d9c6;border-radius:16px;padding:32px;box-shadow:0 8px 30px rgba(80,60,30,.08)}
+h1{font-size:28px;line-height:1.25} .sub{color:#6b6252;font-style:italic}
+.bar{height:6px;background:#eee3cf;border-radius:3px;overflow:hidden;margin:20px 0}
+.bar i{display:block;height:100%;background:#b98a3e;width:0;transition:width .3s}
+button.opt{display:block;width:100%;text-align:left;margin:10px 0;padding:14px 16px;border:1px solid #ddd0b8;border-radius:12px;background:#fff;font:inherit;cursor:pointer;min-height:48px}
+button.opt:hover{border-color:#b98a3e;background:#fbf6ea}
+.q{font-size:20px;margin:8px 0 16px}.meta{color:#8a7d63;font-size:14px}
+a.btn{display:inline-block;margin:12px 8px 0 0;padding:12px 18px;background:#2e2a24;color:#f7f2e9;border-radius:999px;text-decoration:none}
+a.ghost{background:transparent;color:#2e2a24;border:1px solid #2e2a24}
+.tag{font-size:19px;font-style:italic;color:#6b6252}
+h2{font-size:17px;margin:24px 0 6px;color:#8a6d2f;letter-spacing:.02em}
+.back{background:none;border:none;font:inherit;color:#8a7d63;cursor:pointer;padding:8px 0;margin-top:8px;min-height:48px}
+.note{font-size:14px;color:#8a7d63;margin-top:24px;border-top:1px solid #eee3cf;padding-top:14px}
+.bridge{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+.side{border:1px solid #e3d9c6;border-radius:12px;padding:16px;background:#fbf6ea}
+.side h3{margin:0 0 8px;font-size:15px;color:#8a6d2f;text-transform:uppercase;letter-spacing:.06em}
+@media(max-width:560px){.bridge{grid-template-columns:1fr}.card{padding:22px}}
+.row{display:flex;align-items:center;gap:10px;margin:6px 0;font-size:15px}
+.row .name{width:110px;flex:none}
+.row .track{flex:1;height:10px;background:#eee3cf;border-radius:5px;overflow:hidden}
+.row .fill{height:100%;background:#b98a3e}
+.row .pct{width:64px;flex:none;color:#6b6252}
+
+  </style>
+  <main class="tool-page">
+    <div class="tool-head">
+      <span class="tool-kicker">Interactive</span>
+      <h1 class="tool-title">Jungian Archetype Quiz — Which Archetype Leads Your Life?</h1>
+    </div>
+    <div class="tool-wrap">
+<div class="card" id="app"></div>
+<script is:inline define:vars={{ ORANUM_URL }}>
+// Archetype order: 0 Innocent, 1 Orphan, 2 Hero, 3 Caregiver, 4 Explorer, 5 Rebel,
+// 6 Lover, 7 Creator, 8 Jester, 9 Sage, 10 Magician, 11 Ruler
+// 18 questions x 4 options = 72 options; each archetype appears exactly 6 times.
+const Q=[
+["A free Saturday, no plans, nobody expecting anything. You…",[
+ ["Get in the car or on a train to somewhere you have never been",4],
+ ["Finally start making the thing that has been in your head all week",7],
+ ["Cook something good and check in on a friend who has been quiet",3],
+ ["Text the group chat an absurd plan and see who bites",8]]],
+["A project you care about falls apart two days before the deadline. First move?",[
+ ["Take charge. Long night, clear list, get it done",2],
+ ["Step back and find the pattern — what actually broke, and why",9],
+ ["Admit to the team that you are struggling and rally everyone",1],
+ ["Reassign roles, reset the deadline, rebuild the structure",11]]],
+["A friend keeps cancelling on you at the last minute. You…",[
+ ["Tell them honestly that the friendship matters and this hurts",6],
+ ["Assume there is a good reason and give them the benefit of the doubt",0],
+ ["Stop accepting it — name the pattern and set a boundary",5],
+ ["Check whether they are actually okay before anything else",3]]],
+["You are offered a promotion: more money, much less freedom. Your gut says…",[
+ ["No. Freedom is the whole point",4],
+ ["Yes. Influence is how you change things from the top",11],
+ ["Maybe — could you transform the role from the inside?",10],
+ ["Yes. Security and belonging beat going it alone",1]]],
+["On a group trip, you naturally become the one who…",[
+ ["Builds the itinerary and keeps the budget sane",11],
+ ["Keeps morale up with jokes and unplanned detours",8],
+ ["Researches the history and finds the best routes",9],
+ ["Makes sure everyone feels included and the moments feel special",6]]],
+["You see a rule that is clearly unfair to people with less power. You…",[
+ ["Challenge it openly, even if it costs you",5],
+ ["Stand next to the person it is hurting and defend them",2],
+ ["Gather evidence and build a case nobody can wave away",9],
+ ["Appeal through the proper channels, trusting it can be fixed",0]]],
+["Your ideal home feels like…",[
+ ["A studio — tools out, work in progress, light everywhere",7],
+ ["Bright, safe and simple. A place where nothing bad happens",0],
+ ["Full of objects and small rituals that mean something",10],
+ ["A place where everyone who walks in gets fed and comfortable",3]]],
+["When life feels stuck, your oldest instinct is to…",[
+ ["Change the scenery — new place, new air, new self",4],
+ ["Do inner work: a ritual, a reframing, a different story",10],
+ ["Train harder. Discipline and a challenge worth meeting",2],
+ ["Find people in the same boat and stop carrying it alone",1]]],
+["Which compliment would stay with you longest?",[
+ ["“You make things nobody else would think of.”",7],
+ ["“Being around you makes people feel seen.”",6],
+ ["“You see clearly. You explain things so they make sense.”",9],
+ ["“You make hard days lighter.”",8]]],
+["In a conflict with someone close, you tend to…",[
+ ["Reach for closeness first — repair the connection",6],
+ ["Say the unsaid true thing, even if it breaks the pattern",5],
+ ["Soothe, listen, and meet the need underneath",3],
+ ["Get clear: name the agreement and hold both sides to it",11]]],
+["As a kid, in games and stories, you always wanted to be…",[
+ ["The kind one, in a world where things turn out well",0],
+ ["The one mapping unknown lands beyond the edge",4],
+ ["The wizard — quiet, with hidden knowledge and powers",10],
+ ["The knight on a quest, rescuing whoever needed it",2]]],
+["Someday, what would you most like people to say about you?",[
+ ["“One of us. Never above anyone.”",1],
+ ["“Shook the things that needed shaking.”",5],
+ ["“Made things that did not exist before.”",7],
+ ["“Reminded us not to take life so seriously.”",8]]],
+["You receive an unexpected bonus. Your first honest impulse is to…",[
+ ["Put it somewhere safe and enjoy one simple, bright pleasure",0],
+ ["Use it to gather your people — a meal, a trip, a shared lift",1],
+ ["Invest it in training or a challenge that makes you stronger",2],
+ ["Quietly cover a need for someone you love",3]]],
+["First evening in a city where you know nobody. You…",[
+ ["Wander without a map until the city starts to make sense",4],
+ ["Find the underground place the guidebooks would never list",5],
+ ["Find a beautiful small cafe and watch people fall into conversation",6],
+ ["Sit somewhere with a view and sketch or write the place into being",7]]],
+["A meeting is going in circles and the room is losing energy. You…",[
+ ["Say the funny true thing that lets everyone breathe again",8],
+ ["Ask for the data: what do we actually know, and what is missing?",9],
+ ["Reframe the problem so a completely different move appears",10],
+ ["Decide, assign owners, and set the deadline",11]]],
+["Criticism lands harder than expected. By evening you have…",[
+ ["Talked it over with people who get it, so you are not alone with it",1],
+ ["Decided which part is a dead rule you refuse to obey",5],
+ ["Separated the useful signal from the noise, calmly",9],
+ ["Turned it into a better system so it cannot happen the same way twice",11]]],
+["Someone who loves you asks what a perfect day looks like. You say…",[
+ ["Simple and sunny: good food, no rush, nothing going wrong",0],
+ ["Cooking for the people I love and watching them relax",3],
+ ["Beauty and closeness — a slow morning, somewhere lovely, together",6],
+ ["Hours making something, lost in it, with the light changing",7]]],
+["If you could leave one mark on the world, it would be…",[
+ ["Proof that an ordinary person can do a brave, hard thing",2],
+ ["A path others can follow into places they feared to go",4],
+ ["A reminder, in the middle of serious life, to play",8],
+ ["A changed story: people seeing themselves differently than before",10]]]];
+const R=[
+["The Innocent","You move through the world believing it can be good — and that belief is a kind of strength.",
+ "Trust, optimism, and a clean conscience. You remind jaded people that simple goodness is still possible.",
+ "Naivety as avoidance: refusing to see the hard thing, and calling it positivity. The shadow Innocent would rather be fooled than be disappointed.",
+ "This week, name one uncomfortable fact you have been softening — out loud, to one person. Notice that the world does not end."],
+["The Orphan","You know what it is to be left out — so you build belonging wherever you go.",
+ "Realism, empathy, and solidarity. Nobody feels like an outsider for long around you.",
+ "Cynicism and settling: expecting abandonment, you may stay in mediocre situations because at least nobody leaves.",
+ "Notice one place you are settling for belonging over honesty. Ask what the honest version would cost — and what it would give."],
+["The Hero","When something hard needs doing, you are already moving.",
+ "Courage, discipline, and follow-through. You turn fear into fuel better than almost anyone.",
+ "The Hero who cannot stop: picking fights to feel worthy, and treating rest or help as weakness.",
+ "Deliberately leave one battle unfought this week. Let someone else carry it, and watch what happens in your body."],
+["The Caregiver","You notice what people need before they ask — and you show up.",
+ "Compassion, generosity, and steadiness. Your care is the quiet infrastructure of other people's lives.",
+ "Martyrdom: giving until resentment builds, then keeping score in silence. The shadow Caregiver helps to be needed.",
+ "Receive one thing this week without paying it back immediately. Let it just be given to you."],
+["The Explorer","A horizon is not a metaphor for you. It is a plan.",
+ "Independence, curiosity, and aliveness. You would rather be lost than bored, and it keeps you honest.",
+ "Perpetual leaving: new place, new job, new person — anything but staying long enough to be known.",
+ "Stay with one ordinary thing for seven days — a routine, a place, a conversation you would normally exit. See what shows up on day four."],
+["The Rebel","You can smell a dead rule from across the room, and you are not afraid of the door.",
+ "Honesty, liberation, and the courage to break what is already broken. Groups secretly rely on you to say it.",
+ "Rebellion as identity: opposing whatever is in front of you, even when the thing itself is fine — or when you built it.",
+ "Before your next “no”, ask: am I against this, or am I for something? Name the something in one sentence."],
+["The Lover","For you, life is measured in closeness — to people, to beauty, to the moment itself.",
+ "Warmth, devotion, and the gift of making people feel chosen. You turn ordinary days into occasions.",
+ "Losing yourself to keep the connection: merging, pleasing, and quietly abandoning your own wants.",
+ "Do one thing this week purely because you want it, that serves nobody else. Notice any guilt — and do it anyway."],
+["The Creator","If it does not exist yet, that is not a problem. That is the invitation.",
+ "Imagination and craft. You give inner life an outer form, and other people get to live in it.",
+ "Perfectionism as hiding: endless drafts, nothing shipped, because finished work can be judged.",
+ "Finish one small ugly version of something and show it to one person. Done and seen beats perfect and hidden."],
+["The Jester","You know the secret the serious people forgot: play is how humans survive.",
+ "Joy, perspective, and social glue. You can defuse a room in one line, and people breathe easier near you.",
+ "The joke as a shield: deflecting every real feeling with humor, so nobody — including you — has to feel it.",
+ "Next time you reach for the joke in a tender moment, pause and say the plain sentence first. Then joke if you still want to."],
+["The Sage","You would rather understand than win — and understanding usually wins anyway.",
+ "Clarity, patience, and truth-telling. People bring you their tangles because you can see the thread.",
+ "Detachment as a hiding place: analyzing life instead of living it, and calling the distance wisdom.",
+ "Take one thing you understand perfectly and act on it imperfectly this week. Knowledge wants a body."],
+["The Magician","You work at the level underneath events — symbols, stories, states of mind.",
+ "Transformation. You can reframe a stuck situation so completely that new moves appear where none were.",
+ "Manipulation and grandiosity: using insight to control outcomes and people, or believing you are exempt from ordinary limits.",
+ "Name one place you are trying to control an outcome that is not yours. Practice one honest, ordinary action instead."],
+["The Ruler","Chaos walks into a room; you quietly start building the structure that will hold it.",
+ "Leadership, order, and responsibility. Under your watch, things get decided, funded, and finished.",
+ "Control as safety: tightening your grip when you are anxious, and mistaking obedience for respect.",
+ "Delegate one decision completely this week — no checking, no correcting. Notice what the anxiety is actually about."]];
+const M=[
+["The Sun","clarity, warmth, and a world that can be trusted","Gentle affirmations","short believable sentences that keep your trust pointed at evidence, not denial","your entryway: bright light, clear floor, one welcoming object — the mouth of chi should feel like morning"],
+["The Moon","the outsider at night, looking for the lit window","Scripting","write the scene of belonging as if it already happened, in ordinary detail","your living room: seating that faces each other, photos of your people, no chair exiled in a corner"],
+["Strength","courage that does not need to roar","The 369 method","structure suits you — 3/6/9, counted daily, turns willpower into a track record","your desk: command position, back to a solid wall, one clear surface before you start"],
+["The Empress","nourishment, abundance, and care that feeds growth","Receiving affirmations","practice sentences about receiving, not only giving: \u201cI am allowed to be looked after too\u201d","your kitchen and one rest corner that is only for you — care needs a place to land"],
+["The World","the journey completed, and the next one beginning","Law of assumption","live from the identity of the person already on the road, not waiting for permission","your windows and pathways: keep routes through the home open, maps or travel objects where you wake up"],
+["The Tower","the false structure falling so a true one can stand","Law of assumption","your work is identity-level: stop rehearsing the old story about who you must be","one room rearranged against habit: clear inherited objects that carry rules you never chose"],
+["The Lovers","choice, union, and values made visible","SATS","replay a short scene of closeness as you fall asleep — feeling first, details second","your bedroom: pairs of objects, soft light, screens out — the room should say \u201ctwo\u201d or \u201ccherished one\u201d"],
+["The Star","inspiration after the storm, poured back into the world","Scripting","you think in scenes and images; write the finished work into a normal Tuesday","your creative corner: tools visible and within reach, unfinished work allowed to stay out"],
+["The Fool","the leap, the laugh, and beginner's luck","Playful affirmations","one light sentence repeated in the scraps of the day; solemnity kills your practice","your living room: one playful colour or object, floor space to gather, nothing too precious to touch"],
+["The Hermit","the lantern carried into the dark, one step at a time","Reflective scripting","write to think: state the question, then journal the answer your future self gives","your reading corner: the knowledge area, a good lamp, books you actually open within arm's reach"],
+["The Magician","tools on the table, will directed, above and below","SATS","state-akin-to-sleep rehearsal is your native language — one scene, felt as done","a small ritual corner: candle, bowl, or object that marks the shift from ordinary time"],
+["The Emperor","structure, boundary, and the realm kept in order","The 369 method","countable structure turns intention into administration — and you run a good administration","your entry and office: keys and papers have a home, command position, order you can see"]];
+
+let i=0,score=new Array(12).fill(0),history=[];
+const app=document.getElementById('app');
+function ranked(){return score.map((s,idx)=>[s,idx]).sort((a,b)=>b[0]-a[0]||a[1]-b[1]);}
+function render(){
+ if(i===0){app.innerHTML=`<h1>Which Archetype Leads Your Life?</h1>
+ <p class="tag">Twelve figures live in every psyche. One holds the pen, one walks beside you, and one waits in the shadow.</p>
+ <p>Eighteen everyday situations, about four minutes. Choose what you would actually do on an ordinary tired Tuesday — not your best self, your usual self. Your result is a bridge: the same pattern read in traditional symbols, and in psychology.</p>
+ <button class="opt" onclick="i=1;render()">Start the quiz →</button>
+ <p class="note">The twelve archetypes come from Carol Pearson's system, rooted in Jung's ideas. For reflection, not diagnosis. Your answers stay in your browser. Nothing is uploaded.</p>`;return;}
+ if(i<=Q.length){const q=Q[i-1];
+  app.innerHTML=`<div class="meta">Question ${i} of ${Q.length}</div>
+  <div class="bar" role="progressbar" aria-valuenow="${i-1}" aria-valuemin="0" aria-valuemax="${Q.length}"><i style="width:${(i-1)/Q.length*100}%"></i></div>
+  <div class="q">${q[0]}</div>`+
+  q[1].map(o=>`<button class="opt" onclick="answer(${o[1]})">${o[0]}</button>`).join('')+
+  (i>1?`<button class="back" onclick="back()">← Back</button>`:'');return;}
+ const order=ranked(),top=order[0][1],second=order[1][1];
+ const lowScore=order[11][0];
+ const shadowIdxs=order.filter(o=>o[0]===lowScore).map(o=>o[1]);
+ const shadow=shadowIdxs[0],r=R[top],r2=R[second],rs=R[shadow],m=M[top];
+ const tiedTop=order[0][0]===order[1][0];
+ const top5=order.slice(0,5).map(o=>`<div class="row"><span class="name">${R[o[1]][0].replace('The ','')}</span><span class="track"><span class="fill" style="display:block;width:${Math.round(o[0]/Q.length*100)}%"></span></span><span class="pct">${o[0]}/${Q.length} · ${Math.round(o[0]/Q.length*100)}%</span></div>`).join('');
+ try{localStorage.setItem('ismind:archetype-quiz:v2',JSON.stringify({top:top,second:second,shadow:shadow,score:score,at:new Date().toISOString()}));}catch(e){}
+ app.innerHTML=`<div class="meta">Your leading archetype${tiedTop?' (tied with '+r2[0]+' — both are telling the truth; start here)':''}</div>
+ <h1>${r[0]}</h1><p class="tag">${r[1]}</p>
+ <p>Walking beside you: <strong>${r2[0]}</strong> — ${r2[1]}</p>
+ <h2>Your blend, top five</h2>${top5}
+ <p class="meta">Percentages are your share of the 18 choices — a blend, not a verdict.</p>
+ <div class="bridge">
+  <div class="side"><h3>One side of the bridge · symbols</h3>
+   <p><strong>Your tarot card:</strong> ${m[0]} — ${m[1]}.</p>
+   <p><strong>Your manifestation method:</strong> ${m[2]} — ${m[3]}.</p>
+   <p><strong>Your feng shui focus:</strong> ${m[4]}.</p></div>
+  <div class="side"><h3>The other side · psychology</h3>
+   <p><strong>Your strength:</strong> ${r[2]}</p>
+   <p><strong>Your shadow side:</strong> ${r[3]}</p>
+   <p><strong>A small practice:</strong> ${r[4]}</p></div>
+ </div>
+ <h2>Your shadow archetype: ${rs[0]}</h2>
+ <p>${rs[0]} scored lowest${shadowIdxs.length>1?' (tied with '+shadowIdxs.slice(1).map(x=>R[x][0]).join(', ')+')':''} — read that as the part of you that gets the least airtime, not a flaw. ${rs[1]} Its gift, when you let it in: ${rs[2]}</p>
+ <p><strong>Seven-day shadow practice:</strong> ${rs[4]}</p>
+ <a class="btn" href="/psych/shadow-work/12-jungian-archetypes-intro/">Meet all 12 archetypes</a>
+ <a class="btn ghost" href="/shadow-mirror/">Try the Shadow Mirror</a>
+ <a class="btn ghost" href="/tools/daily-ritual/">Today's 5-minute ritual</a>
+ <a class="btn ghost" href="/tools/369-tracker/">369 Tracker</a>
+ <a class="btn ghost" href="/tools/manifestation-quiz/">Which manifestation method?</a>
+ <a class="btn ghost" href="/tools/room-audit/">Room feng shui audit</a>
+ <a class="btn ghost" href="${ORANUM_URL}" rel="sponsored nofollow noopener">Talk it through with a human reader</a>
+ <a class="btn ghost" href="https://link.amazon/B0aidtHBs">Jung books we recommend</a>
+ <button class="opt" style="margin-top:18px" onclick="copyShare()">Copy my result to share</button>
+ <p class="meta" id="copied" aria-live="polite"></p>
+ <button class="opt" onclick="restart()">Retake the quiz</button>
+ <p class="note">The twelve archetypes are Carol Pearson's system, rooted in Jung's ideas — lenses for reflection, not clinical diagnosis, and not a label you must live inside. Blends shift with the season of life. Your answers stay in your browser; only your result is saved on this device. Nothing is uploaded.</p>`;
+}
+function answer(a){score[a]++;history.push(a);i++;render();}
+function back(){const a=history.pop();if(a!==undefined)score[a]--;i--;render();}
+function restart(){i=0;score=new Array(12).fill(0);history=[];render();}
+function copyShare(){
+ const order=ranked(),top=order[0][1],second=order[1][1],shadow=order[11][1];
+ const text="My leading archetype is "+R[top][0]+" (beside me: "+R[second][0]+"; in my shadow: "+R[shadow][0]+"). My tarot card: "+M[top][0]+". Find your blend: is-mind.com";
+ const done=()=>{document.getElementById('copied').textContent='Copied. Paste it anywhere.';};
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done).catch(()=>fallback(text,done));}
+ else fallback(text,done);
+}
+function fallback(text,done){const t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();try{document.execCommand('copy');done();}catch(e){}document.body.removeChild(t);}
+render();
+</script>
+    </div>
+    <section class="tool-seo"><p>This quiz is the bridge at the heart of is-mind.com. Your result is read two ways: in the language of symbols — a tarot card, a manifestation method, a corner of your home — and in the language of psychology, with your strengths, your shadow side and a seven-day practice. The twelve archetypes come from Carol Pearson's system, rooted in Jung's ideas; treat the result as a mirror for reflection, not a diagnosis.</p></section>
+  </main>
+</BaseLayout>

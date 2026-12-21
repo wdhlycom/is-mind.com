@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import { urlFromId, kindFromId, sectionFromId } from '../utils/entry-url';
+import { isPublished } from '../utils/publish';
 import Article from '../layouts/Article.astro';
 import BasicPage from '../layouts/BasicPage.astro';
 import SectionList from '../layouts/SectionList.astro';
@@ -21,7 +22,7 @@ import LanguageHome from '../layouts/LanguageHome.astro';
 export async function getStaticPaths() {
   const all = await getCollection('pages');
   return all
-    .filter((e) => kindFromId(e.id) !== 'home')
+    .filter((e) => kindFromId(e.id) !== 'home' && isPublished(e))
     .map((e) => ({
       params: { slug: urlFromId(e.id).replace(/^\/|\/$/g, '') },
       props: { id: e.id },
@@ -52,7 +53,7 @@ let sec = entry && kind === 'section' ? sectionFromId(entry.id) : null;
 if (entry && kind === 'section') {
   const s = sectionFromId(entry.id)!;
   items = all
-    .filter((e) => sectionFromId(e.id) === s && kindFromId(e.id) === 'article')
+    .filter((e) => sectionFromId(e.id) === s && kindFromId(e.id) === 'article' && isPublished(e))
     .map((e) => ({
       title: e.data.title ?? e.id,
       url: urlFromId(e.id),
@@ -71,7 +72,7 @@ let psychSubs: { title: string; url: string; quote: string; icon: string; theme:
 let psychTheme = '';
 const psychArticlesOf = (prefix: string): Item[] =>
   all
-    .filter((e) => e.id.toLowerCase().startsWith(prefix.toLowerCase() + '/') && kindFromId(e.id) === 'article')
+    .filter((e) => e.id.toLowerCase().startsWith(prefix.toLowerCase() + '/') && kindFromId(e.id) === 'article' && isPublished(e))
     .map((x) => ({
       title: x.data.title ?? x.id,
       url: urlFromId(x.id),

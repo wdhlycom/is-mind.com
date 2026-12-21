@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import { urlFromId, kindFromId } from '../../utils/entry-url';
 import { slugify } from '../../utils/slugify';
+import { isPublished } from '../../utils/publish';
 import { SHELF_TAGS, MIN_ARTICLES_FOR_LANDING_PAGE, isShelfTag } from '../../config/tags';
 
 interface TagArticle { title: string; url: string; summary: string; }
@@ -16,7 +17,7 @@ export async function getStaticPaths() {
 
   const tagMap = new Map<string, { tag: string; articles: TagArticle[] }>();
   for (const entry of all) {
-    if (kindFromId(entry.id) !== 'article' || entry.data?.draft) continue;
+    if (kindFromId(entry.id) !== 'article' || entry.data?.draft || !isPublished(entry)) continue;
     const tags = (entry.data?.tags as unknown[]) ?? [];
     if (!Array.isArray(tags)) continue;
     for (const t of tags) {

@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import { urlFromId, kindFromId } from '../../utils/entry-url';
 import { slugify } from '../../utils/slugify';
+import { isPublished } from '../../utils/publish';
 
 interface TagInfo {
   tag: string;
@@ -17,7 +18,7 @@ const all = await getCollection('pages');
 // The key is the slugified tag so it matches /tags/[tag]/ exactly.
 const tagMap = new Map<string, { tag: string; titles: string[]; urls: string[] }>();
 for (const entry of all) {
-  if (kindFromId(entry.id) !== 'article' || entry.data?.draft) continue;
+  if (kindFromId(entry.id) !== 'article' || entry.data?.draft || !isPublished(entry)) continue;
   const tags = (entry.data?.tags as unknown[]) ?? [];
   if (!Array.isArray(tags)) continue;
   for (const t of tags) {

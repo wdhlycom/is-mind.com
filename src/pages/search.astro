@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import { urlFromId, kindFromId } from '../utils/entry-url';
+import { isPublished } from '../utils/publish';
 
 // Build a search index of every article at build time. We only index real
 // articles (kindFromId === 'article'), skip drafts, and capture the fields a
@@ -9,7 +10,7 @@ import { urlFromId, kindFromId } from '../utils/entry-url';
 const all = await getCollection('pages');
 
 const index = all
-  .filter((e) => kindFromId(e.id) === 'article' && !e.data.draft)
+  .filter((e) => kindFromId(e.id) === 'article' && !e.data.draft && isPublished(e))
   .map((e) => ({
     title: (e.data.title ?? '').toString(),
     summary: (e.data.summary ?? e.data.description ?? '').toString(),

@@ -1,0 +1,165 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { AFFILIATES } from '../../config/affiliates';
+const ORANUM_URL = AFFILIATES.oranum.home;
+---
+<BaseLayout title="Interactive Tools & Rituals" description="Free interactive tools: tarot pulls, manifestation quiz and 369 tracker, feng shui room audit, Jung archetype quiz and a daily ritual.">
+  <style is:global>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap');
+
+.tool-page{min-height:100vh;background:radial-gradient(ellipse at 50% -10%,#2B2254 0%,transparent 55%),radial-gradient(ellipse at 80% 110%,#322968 0%,transparent 50%),linear-gradient(180deg,#1A1534,#1A1534);padding:4.5rem 1.25rem 5rem;position:relative}
+.tool-page:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 12% 18%,rgba(255,255,255,.8),transparent),radial-gradient(1px 1px at 82% 12%,rgba(255,255,255,.6),transparent),radial-gradient(1.5px 1.5px at 68% 38%,rgba(255,255,255,.5),transparent),radial-gradient(1px 1px at 28% 62%,rgba(255,255,255,.55),transparent),radial-gradient(1.5px 1.5px at 90% 74%,rgba(255,255,255,.65),transparent),radial-gradient(1px 1px at 6% 86%,rgba(255,255,255,.5),transparent)}
+.tool-head{position:relative;z-index:2;text-align:center;max-width:760px;margin:0 auto 2rem}
+.tool-kicker{display:inline-block;font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;color:#E8A4B0;margin-bottom:.8rem}
+.tool-title{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:clamp(2rem,5.5vw,3.2rem);line-height:1.12;margin:0;background:linear-gradient(90deg,#e8d8b8,#F3E5AB,#c0a880);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.tool-wrap{position:relative;z-index:2}
+.tool-wrap .card{margin-top:0}
+.tool-seo{position:relative;z-index:2;max-width:680px;margin:2.6rem auto 0;color:rgba(233,224,203,.85);font-family:Georgia,serif;font-size:1.02rem;line-height:1.7}
+.tool-seo a{color:#F3E5AB}
+
+
+
+.wrap{max-width:1040px;margin:24px auto}
+.card{background:#fffdf8;border:1px solid #e3d9c6;border-radius:16px;padding:32px;box-shadow:0 8px 30px rgba(80,60,30,.08)}
+h1{font-size:32px;line-height:1.2;margin:6px 0 10px}
+.sub{color:#6b6252;font-style:italic;line-height:1.55;max-width:640px}
+.meta{color:#8a7d63;font-size:14px}
+.kicker{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#b98a3e}
+a:focus-visible,button:focus-visible{outline:2px solid #b98a3e;outline-offset:2px}
+/* featured daily ritual */
+.featured{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin:24px 0 8px;padding:22px;border:1px solid #e3d9c6;border-radius:16px;background:linear-gradient(135deg,#fbf6ea,#fff)}
+.featured .glyph{font-size:44px;line-height:1;color:#b98a3e}
+.featured .txt{flex:1;min-width:230px}
+.featured h2{margin:4px 0 6px;font-size:24px}
+.featured p{margin:0;line-height:1.55;color:#4a4438}
+a.btn{display:inline-block;padding:13px 20px;background:#2e2a24;color:#f7f2e9;border-radius:999px;text-decoration:none;min-height:24px}
+a.btn:hover{background:#b98a3e}
+/* filters */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 6px}
+.filters button{font:inherit;cursor:pointer;min-height:48px;padding:10px 18px;border:1px solid #ddd0b8;border-radius:999px;background:#fff;color:#2e2a24}
+.filters button:hover{border-color:#b98a3e;background:#fbf6ea}
+.filters button[aria-pressed="true"]{background:#2e2a24;border-color:#2e2a24;color:#f7f2e9}
+.count{color:#8a7d63;font-size:14px;margin:8px 2px 0}
+/* groups + cards */
+.group{margin-top:30px}
+.group h2{font-size:21px;margin:0 0 4px}
+.group .gdesc{color:#6b6252;font-style:italic;margin:0 0 14px;line-height:1.5}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.tool{display:flex;flex-direction:column;border:1px solid #e3d9c6;border-radius:14px;background:#fff;padding:18px;text-decoration:none;color:#2e2a24;transition:border-color .15s,transform .15s}
+.tool:hover{border-color:#b98a3e;transform:translateY(-2px)}
+.tool .top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.tool .glyph{font-size:28px;line-height:1;color:#b98a3e}
+.badge{font-size:11px;letter-spacing:1px;text-transform:uppercase;background:#b98a3e;color:#fff;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.tool h3{margin:10px 0 6px;font-size:19px;line-height:1.3}
+.tool p{margin:0 0 14px;line-height:1.55;color:#4a4438;flex:1}
+.tool .foot{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:#8a7d63;border-top:1px solid #eee3cf;padding-top:10px}
+.tool .go{color:#b98a3e}
+[hidden]{display:none!important}
+.privacy{color:#8a7d63;font-size:14px;font-style:italic;margin-top:34px;line-height:1.5}
+@media(max-width:480px){.card{padding:22px}h1{font-size:26px}.grid{grid-template-columns:1fr}.featured{padding:18px}}
+
+  </style>
+  <main class="tool-page">
+    <div class="tool-head">
+      <span class="tool-kicker">Interactive</span>
+      <h1 class="tool-title">Interactive Tools & Rituals</h1>
+    </div>
+    <div class="tool-wrap">
+
+<div class="wrap"><div class="card">
+  <div class="kicker">Interactive · Try it yourself</div>
+  <p class="sub">Reading tells you about the pattern. Doing shows you yours. Pick a tool, give it a few honest minutes, and see what it hands back.</p>
+
+  <section class="featured" aria-label="Daily ritual">
+    <div class="glyph" aria-hidden="true">☀</div>
+    <div class="txt">
+      <div class="kicker">Start here · Every day</div>
+      <h2>Your 5-Minute Daily Ritual</h2>
+      <p>Today's card, one manifestation sentence with a small action, and a single line of reflection. Same card for everyone today — come back tomorrow for the next.</p>
+    </div>
+    <a class="btn" href="/tools/daily-ritual/">Begin today's ritual →</a>
+  </section>
+
+  <nav class="filters" aria-label="Filter tools by what you need">
+    <button type="button" data-filter="all" aria-pressed="true">All</button>
+    <button type="button" data-filter="guidance" aria-pressed="false">Guidance</button>
+    <button type="button" data-filter="change" aria-pressed="false">Change</button>
+    <button type="button" data-filter="space" aria-pressed="false">Space &amp; Body</button>
+    <button type="button" data-filter="self" aria-pressed="false">Self</button>
+    <button type="button" data-filter="daily" aria-pressed="false">Daily</button>
+  </nav>
+  <p class="count" id="count" aria-live="polite"></p>
+
+  <div id="groups"></div>
+
+  <p class="privacy">Your answers stay in your browser. Nothing is uploaded. Tools marked “Daily” are built for a short visit every day — that is where they work best.</p>
+</div></div>
+
+<script is:inline define:vars={{ ORANUM_URL }}>
+/* Tool registry — mirrors src/data/tools.ts on the live site.
+   cats: guidance | change | space | self | daily (a tool can sit in several) */
+const GROUPS=[
+ {id:"guidance",title:"Guidance — Tarot & Astrology",desc:"“I need a sign, a reading, a nudge.”"},
+ {id:"change",title:"Change — Manifestation",desc:"“I want a different outcome, and I am willing to practice.”"},
+ {id:"space",title:"Space & Body — Feng Shui & Energy",desc:"“I want my home, and my state, to feel better.”"},
+ {id:"self",title:"Self — Mind & Psychology",desc:"“I want to understand why I keep doing this.”"},
+ {id:"daily",title:"Every Day — Interactive",desc:"“Give me five minutes that set the day.”"}
+];
+const TOOLS=[
+ /* Guidance */
+ {g:"guidance",name:"Daily Oracle",glyph:"✦",desc:"One card for today, with a short reading to carry into the day.",time:"1 min",tag:"Tarot & Oracle",daily:true,cats:["guidance","daily"],href:"/daily-oracle/"},
+ {g:"guidance",name:"Three-Card Reading",glyph:"🂡",desc:"Past, present, and what is quietly forming — draw three cards for one real question.",time:"3 min",tag:"Tarot & Oracle",cats:["guidance"],href:"/three-card-reading/"},
+ {g:"guidance",name:"Rune Cast",glyph:"ᚱ",desc:"Cast the runes for an older, blunter kind of answer.",time:"2 min",tag:"Tarot & Oracle",cats:["guidance"],href:"/rune-cast/"},
+ {g:"guidance",name:"Sign Compatibility",glyph:"♡",desc:"How two signs actually get along — communication, attraction, friction, growth.",time:"2 min",tag:"Astrology",cats:["guidance","self"],href:"/sign-compatibility/"},
+ {g:"guidance",name:"Zodiac Wheel",glyph:"☉",desc:"Explore the twelve signs on the wheel and find where yours sits.",time:"2 min",tag:"Astrology",cats:["guidance"],href:"/zodiac-wheel/"},
+ {g:"guidance",name:"Moon Calendar",glyph:"☾",desc:"Tonight's moon phase, and one small thing worth doing under it.",time:"1 min",tag:"Astrology",daily:true,cats:["guidance","daily"],href:"/moon-calendar/"},
+ {g:"guidance",name:"Numerology",glyph:"7",desc:"Your life-path number — and the season of life you are in this year.",time:"2 min",tag:"Astrology",cats:["guidance","self"],href:"/numerology/"},
+ /* Change */
+ {g:"change",name:"Which Manifestation Method Fits You?",glyph:"?",desc:"Eight honest questions that match you to 369, scripting, SATS, affirmations, or the law of assumption.",time:"2 min",tag:"Manifestation",cats:["change","self"],href:"/tools/manifestation-quiz/"},
+ {g:"change",name:"369 Tracker",glyph:"369",desc:"One affirmation, written 3-6-9 a day for 33 days. Tap each round, keep the streak.",time:"Daily · 33 days",tag:"Manifestation",daily:true,cats:["change","daily"],href:"/tools/369-tracker/"},
+ /* Space & Body */
+ {g:"space",name:"Feng Shui Room Audit",glyph:"⌂",desc:"Audit your bedroom, desk, entryway, or living room — light, clutter, flow, rest — and get fixes for the weakest spot.",time:"3 min",tag:"Feng Shui & Energy",cats:["space"],href:"/tools/room-audit/"},
+ {g:"space",name:"Aura Color",glyph:"◎",desc:"The colour of your current energy state — and what it is asking for.",time:"2 min",tag:"Feng Shui & Energy",cats:["space","self"],href:"/aura-color/"},
+ /* Self */
+ {g:"self",name:"Jungian Archetype Quiz",glyph:"♟",desc:"Which archetype runs your life — and which one waits in your shadow?",time:"4 min",tag:"Mind & Psychology",cats:["self"],href:"jung-archetype-/tools/manifestation-quiz/"},
+ {g:"self",name:"Shadow Mirror",glyph:"◐",desc:"Meet the part of you that you keep meeting in other people.",time:"3 min",tag:"Mind & Psychology",cats:["self"],href:"/shadow-mirror/"},
+ /* Every day */
+ {g:"daily",name:"Daily Ritual",glyph:"☀",desc:"Today's card, a manifestation sentence with one small action, and a line of reflection. Five minutes, every morning.",time:"5 min",tag:"Interactive",daily:true,cats:["daily","guidance","change"],href:"/tools/daily-ritual/"}
+];
+
+const groupsEl=document.getElementById("groups");
+const countEl=document.getElementById("count");
+const buttons=[...document.querySelectorAll(".filters button")];
+
+function cardHTML(t){
+  return `<a class="tool" href="${t.href}" data-cats="${t.cats.join(" ")}">
+    <span class="top"><span class="glyph" aria-hidden="true">${t.glyph}</span>${t.daily?'<span class="badge">Daily</span>':""}</span>
+    <h3>${t.name}</h3><p>${t.desc}</p>
+    <span class="foot"><span>${t.tag} · ${t.time}</span><span class="go">Try it →</span></span>
+  </a>`;
+}
+groupsEl.innerHTML=GROUPS.map(g=>`
+  <section class="group" data-group="${g.id}" aria-label="${g.title}">
+    <h2>${g.title}</h2><p class="gdesc">${g.desc}</p>
+    <div class="grid">${TOOLS.filter(t=>t.g===g.id).map(cardHTML).join("")}</div>
+  </section>`).join("");
+
+function applyFilter(f){
+  let shown=0;
+  document.querySelectorAll(".tool").forEach(card=>{
+    const show=f==="all"||card.dataset.cats.split(" ").includes(f);
+    card.hidden=!show; if(show)shown++;
+  });
+  document.querySelectorAll(".group").forEach(group=>{
+    group.hidden=![...group.querySelectorAll(".tool")].some(c=>!c.hidden);
+  });
+  buttons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.filter===f)));
+  countEl.textContent=shown+(shown===1?" tool":" tools")+(f==="all"?" — pick one and begin.":" in this path.");
+}
+buttons.forEach(b=>b.addEventListener("click",()=>applyFilter(b.dataset.filter)));
+applyFilter("all");
+</script>
+    </div>
+    <section class="tool-seo"><p>Every tool here is free and runs in your browser — nothing you type is uploaded. Pick by the question you arrived with: guidance from tarot and astrology, change through manifestation practice, a calmer space with feng shui, or a clearer look at yourself through Jungian psychology. Daily tools are marked, so you can build a five-minute ritual and come back tomorrow.</p></section>
+  </main>
+</BaseLayout>
