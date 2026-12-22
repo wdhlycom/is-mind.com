@@ -110,6 +110,14 @@ Before you move on, a few questions to run your own energy by:
 
 ---
 
+## The Same Territory, in Newer Language
+
+Part of what we hope this site becomes is a bridge between old traditions and modern psychology, and "energy" is a good place to see why. When we talk about your energy here, we mean things you can actually observe: your bodily state, your emotional weather, the atmosphere you bring into a room. Newer fields map that same territory with different words — interoception, for how well you read your own body signals; the nervous system shifting between alert and rest; breath as a lever on both; the way one person's mood quietly spreads to everyone nearby. The chakra map is an older map of strikingly similar ground: a throat tight with unsaid words, a chest heavy with grief, a belly braced against threat.
+
+Neither language has to cancel the other. Many people simply find the old map easier to act on. If you want the newer one too, our [psychology section](/psych/) is an open door.
+
+---
+
 ## Tools for Your Energy Practice
 **A grounding routine, not a gadget.** Bare feet, earth, and five minutes are the highest-quality tool you'll ever own. Everything else is optional.
 

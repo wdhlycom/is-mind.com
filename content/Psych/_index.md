@@ -1,5 +1,5 @@
 ---
 title: Mind & Psychology
-description: "Attachment, shadow work, Jungian archetypes and the psychology of belief — depth psychology made readable and practical."
-summary: "Attachment, shadow work, Jungian archetypes and the psychology of belief — depth psychology made readable and practical."
+description: "Shadow work, attachment, archetypes — the psychology side of the bridge we hope to build, where the symbols from every other section get explored."
+summary: "Shadow work, attachment, archetypes — the psychology side of the bridge we hope to build, where the symbols from every other section get explored."
 ---

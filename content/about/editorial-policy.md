@@ -7,7 +7,7 @@ description: "How is-mind.com researches, writes, and corrects its content."
 
 ## Our purpose
 
-is-mind.com exists to help people make sense of their inner life — using tarot, astrology, energy work, dream interpretation, and depth psychology as lenses, not as literal prophecy.
+is-mind.com exists to help people make sense of their inner life — using tarot, astrology, manifestation, feng shui, energy work, dream interpretation, and depth psychology as lenses, not as literal prophecy. We hope to become a bridge between these traditional practices and modern psychology: reading each tradition in its own language first, then exploring, where we honestly can, the psychological mechanisms underneath it.
 
 ## Our standards
 

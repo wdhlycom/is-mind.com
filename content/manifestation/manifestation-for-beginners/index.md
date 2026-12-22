@@ -84,9 +84,9 @@ Then keep going with one method for a full cycle — 33 days for the 369 method 
 
 ## Where Psychology Meets This Practice
 
-This site exists to build a bridge: traditional practices on one side, modern psychology on the other, and honest traffic between them. Manifestation crosses that bridge easily. What teachers call self-concept, Jung would have recognized as the identity you inhabit; what scripting does to attention, any journaling researcher would recognize too.
+Part of what we hope this site becomes is a bridge — traditional practices on one side, modern psychology on the other, and honest traffic between them. Manifestation crosses easily. What teachers call self-concept, Jung would have recognized as the identity you inhabit, and identity is a powerful thing: people quietly protect the story of who they are, and habits that fit that story tend to stick. What scripting and the 369 method do, in plain terms, is rehearse that identity a little every day, until your attention starts noticing the chances that fit it. And falling asleep inside an imagined scene, the way SATS teaches, is close to what athletes call mental rehearsal — a future you have already visited in imagination is easier to walk toward.
 
-If you want that side of the story, start with [self-concept and Jung's persona](/psych/) in our psychology section. If you would rather just practice, stay here — the methods work as practices whether or not you read the theory.
+Science hasn't settled everything about this practice, and some of it may always belong to mystery. But the parts above are real, and they may be part of why practitioners so often feel the first change in themselves — attention, confidence, choices — before anything outside moves. If you want that side of the story, our [psychology section](/psych/) is an open door. If you would rather just practice, stay here — the methods work as practices whether or not you read the theory.
 
 ---
 

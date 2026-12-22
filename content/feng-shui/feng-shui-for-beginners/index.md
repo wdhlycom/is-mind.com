@@ -89,9 +89,9 @@ Pick the room that matches the problem you actually have:
 
 ## Where Psychology Meets This Practice
 
-This site exists to build a bridge: traditional practices on one side, modern psychology on the other, and honest traffic between them. Feng shui crosses that bridge easily. Where the tradition speaks of qi pooling in clutter, environmental psychology speaks of cognitive load — a cluttered visual field literally taxes attention. Where feng shui asks for a solid wall behind your bed, psychology speaks of perceived safety and a nervous system quietly scanning for threat. Light, order, prospect, refuge: the vocabularies differ, but they keep pointing at the same rooms.
+Part of what we hope this site becomes is a bridge — traditional practices on one side, modern psychology on the other. Feng shui crosses easily, because so much of it is environmental psychology in older clothes. Where the tradition speaks of qi pooling in clutter, research on cognitive load finds that a cluttered visual field really does tax attention. Where feng shui asks for a solid wall behind your bed and a view of the door, psychology speaks of prospect and refuge — we settle more easily when we can see what's coming and feel covered from behind. Morning light, a dark quiet bedroom, a clear entryway: sleep and stress research keep arriving at the same rooms the tradition pointed to long ago.
 
-None of that makes feng shui "proven," and it does not need to be. The tradition was watching real effects and named them in the language it had. For that side, explore our [psychology section](/psych/); to just rearrange the bedroom, stay here.
+That doesn't explain everything feng shui claims, and it doesn't need to. The tradition was watching real effects and named them in the language it had — qi, flow, balance. Modern research names some of the same effects differently, and noticing where the two languages agree is part of the pleasure. For that side, explore our [psychology section](/psych/); to just rearrange the bedroom, stay here.
 
 ---
 

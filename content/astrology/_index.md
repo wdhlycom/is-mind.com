@@ -1,5 +1,5 @@
 ---
 title: Cosmic Astrology & Symbols
-description: "Sun, Moon and Rising signs, zodiac compatibility and planetary transits — astrology explained in plain English, with honest limits."
-summary: "Sun, Moon and Rising signs, zodiac compatibility and planetary transits — astrology explained in plain English, with honest limits."
+description: "Sun, Moon, Rising and the transits — astrology in plain English, and why Jung read the chart as a map of the self, not a sentence."
+summary: "Sun, Moon, Rising and the transits — astrology in plain English, and why Jung read the chart as a map of the self, not a sentence."
 ---

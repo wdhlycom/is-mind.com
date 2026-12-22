@@ -115,15 +115,19 @@ That's the whole entry point. Everything else — aspects, transits, progression
 
 ---
 
-## An honest note for the overthinkers
+## A note for the overthinkers
 
-I said I'd come back to this, so here it is — the part I can't skip, because I promised.
+If you're the kind of reader who asks "but is any of this real?" — good. That question belongs here too.
 
-Most of the reason horoscopes feel accurate is something psychologists call the **Forer effect**. In 1949 Bertram Forer published the results of a classroom exercise: he handed his students an identical, vague, flattering personality sketch and asked them to rate how well it described them. The average was 4.26 out of 5. In 1985 Shawn Carlson ran a careful test and found astrologers matched birth charts to personality profiles at about chance level.
+Psychology has its own explanations for why a reading can feel uncannily accurate. The best known is the **Forer effect**: in 1949, Bertram Forer gave his students an identical, general personality sketch, and most of them felt it described them personally. Later, Shawn Carlson tested whether astrologers could match birth charts to personality profiles under controlled conditions, and the results were far from conclusive. Skeptics cite studies like these, and they are worth knowing about.
 
-I'm not telling you this to talk you out of astrology. I'm telling you so you can use it without letting it use you. Read a horoscope the way you'd read a good friend's take on you: useful for spotting a pattern you're already living, not for making the decision for you.
+But it is worth holding them the way good scientists hold their own field: as part of a living conversation, not a final verdict. Psychology revises itself constantly — explanations that looked settled in one decade get reworked in the next — and a laboratory test measures one narrow claim at a time, while people have used these symbols for centuries to do something broader: name their patterns, time their decisions, understand themselves. The studies explain part of the experience. Whether they explain all of it is a question we prefer to leave open, and to explore rather than close.
+
+So read a horoscope the way you'd read a good friend's take on you: useful for spotting a pattern you're already living, not for making the decision for you.
 
 Astrology — like the chakra system or the enneagram — is a **diagnostic framework**, a set of lenses for naming what's already happening. It has lasted because it hands people a vocabulary for experience they were having anyway.
+
+That is also how Jung read it: not as a sentence handed down by the planets, but as a symbolic map of the self. Modern psychology would add that the stories we tell about who we are genuinely shape the choices we make — which may be part of why a chart, taken as a mirror rather than a verdict, can change how a person moves through their life. Part of what we hope this site becomes is a bridge between those two languages, the old symbols and the newer science of mind, for readers who want to walk between them.
 
 ![A classroom where every student reads an identical personality sketch and rates how accurately it describes them](astrology-101-sun-moon-rising-02.png)
 

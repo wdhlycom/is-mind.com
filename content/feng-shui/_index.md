@@ -8,4 +8,4 @@ Feng shui is the Chinese art of arranging space so that life flows well inside i
 
 Start with [Feng Shui for Beginners](/feng-shui/feng-shui-for-beginners/), then go room by room: [bedroom and sleep](/feng-shui/feng-shui-bedroom-sleep/), [desk and focus](/feng-shui/feng-shui-desk-focus/), [the entryway](/feng-shui/feng-shui-entryway/). For the body's side of the same language — chakras, morning rituals, the energy body — see our earlier [energy articles](/energy/).
 
-This site is a bridge: traditional practices on one side, modern psychology on the other. If you want to explore why light, clutter, order and ritual change how people feel and act, the [psychology section](/psych/) is an open door, whenever you want it.
+Part of what we hope this site becomes is a bridge: traditional practices on one side, modern psychology on the other. If you want to explore why light, clutter, order and ritual change how people feel and act, the [psychology section](/psych/) is an open door, whenever you want it.

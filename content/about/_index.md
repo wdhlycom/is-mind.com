@@ -19,11 +19,11 @@ Two things.
 
 First: **the inner world is real, and it's bigger than most of us have been told.** Over the last few centuries, the success of science and technology quietly convinced a lot of people that only what you can measure counts. We don't buy that. The spiritual traditions that have survived for thousands of years—tarot, astrology, energy work, dream interpretation—they're not superstition. They're different generations using the language they had to investigate the same fundamental questions: why we're here, how we make peace with ourselves, and what our relationship is with something larger than us.
 
-Second: **you can approach these things rationally.** We don't do blind faith. No "it only works if you believe." We're interested in using modern psychology as a framework, in language ordinary people can follow, to unpack what these ancient tools are actually doing. Jung used synchronicity to make sense of astrology. He used the collective unconscious to explain tarot. These are clues that spirituality and reason aren't opposites. They're different angles on the same thing.
+Second: **you can approach these things rationally.** We don't do blind faith. No "it only works if you believe." We're interested in using modern psychology as a framework, in language ordinary people can follow, to unpack what these ancient tools are actually doing. Jung used synchronicity to make sense of astrology. He used the collective unconscious to explain tarot. These are clues that spirituality and reason aren't opposites. They're different angles on the same thing. That is the direction we are walking: we hope this site can become a small bridge between the old traditions and what modern psychology and science can say about them — not claiming the two are the same, just letting them illuminate each other where they honestly can.
 
 ## What we explore
 
-Four sections. Four paths.
+Six sections. Six paths.
 
 **Tarot and Oracle.** Not fortune-telling. It's symbology—a tool for talking to yourself in a language your conscious mind doesn't usually use. A tarot deck contains centuries of narrative archetypes. Pull a card and you might not see the future, but you'll probably see yourself from an angle you wouldn't have chosen on your own.
 
@@ -32,6 +32,10 @@ Four sections. Four paths.
 **Energy and Chakras.** "Everything has a frequency" sounds abstract until you put it in psychological terms: one person's emotional state ripples out and affects everyone around them. The concept of energy is just another way of describing that. We focus on understanding your own internal state and staying steady when the external noise gets loud.
 
 **Astrology and Symbols.** Your zodiac sign isn't just small talk. It's an ancient classification system—one that sorts personality patterns, emotional tendencies, and behavioral drives into twelve narrative frameworks. We don't predict fate. We use it to understand ourselves.
+
+**Manifestation.** 369, scripting, SATS, the law of assumption — modern practices for rehearsing a future until it starts to feel like memory. We teach the methods plainly, and we are just as interested in what they do to identity, attention and habit.
+
+**Feng Shui and Energy.** The Chinese art of arranging a life by arranging a room. Light, clutter, order, the view from your bed — the tradition named these effects in its own language long before environmental psychology named some of them in another.
 
 ## What we're building
 

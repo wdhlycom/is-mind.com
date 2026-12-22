@@ -150,7 +150,7 @@ const isLangStub = /^(es|zh)\//i.test(id);
 {entry && kind === 'section' && isPsych && isPsychSub && (
   <PsychSection title={entry.data.title ?? ''} summary={entry.data.summary ?? entry.data.description} isParent={false} theme={psychTheme} items={items} />
 )}
-{entry && kind === 'section' && !isZhHome && !isEsHome && !isAboutParent && !isDailyOracle && !isRuneCast && !isSignCompat && !isThreeCard && !isTarot && !isPsych && !isEnergy && !isAstrology && !isReviews && <SectionList title={entry.data.title ?? ''} summary={entry.data.summary ?? entry.data.description} items={items} />}
+{entry && kind === 'section' && !isZhHome && !isEsHome && !isAboutParent && !isDailyOracle && !isRuneCast && !isSignCompat && !isThreeCard && !isTarot && !isPsych && !isEnergy && !isAstrology && !isReviews && <SectionList title={entry.data.title ?? ''} summary={entry.data.summary ?? entry.data.description} items={items} entry={entry} />}
 {entry && kind === 'basic' && isEditorialTeam && <EditorialTeam entry={entry} />}
 {entry && kind === 'basic' && !isEditorialTeam && <BasicPage entry={entry} lang={id.toLowerCase().startsWith('zh/') ? 'zh' : id.toLowerCase().startsWith('es/') ? 'es' : 'en'} noindex={isLangStub} />}
 {entry && kind === 'article' && <Article entry={entry} />}

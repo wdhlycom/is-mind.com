@@ -100,6 +100,14 @@ If you've never touched a tarot deck, ask yourself:
 
 ---
 
+## A Note on Why It Works on Us
+
+A tarot deck is, among other things, a cast of archetypes — the Fool, the Tower, the Lovers — the kind of figures Jung thought live in all of us. Psychology has plainer names for some of what a good reading does: the card you can't stop looking at often carries something of your own (projection, in the clinical word), and a spread turns a stuck situation into a story with a past, a tension and a next step — and stories are how minds find their next move. Even the randomness helps; a card you didn't choose breaks the loop of asking the same question the same way.
+
+You don't need any of that theory to pull a card. But if you ever wonder why the images land the way they do, our [psychology section](/psych/) explores that side — part of what we hope this site becomes is a bridge between the old symbols and the modern science of mind.
+
+---
+
 ## When You Want Guidance on What You Pull
 Pulling a card yourself is one experience. Having someone pull cards for you — someone trained to read the patterns you're too close to see — is another entirely.
 
